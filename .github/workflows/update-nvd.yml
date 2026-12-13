@@ -1,4 +1,4 @@
-Name: Update NVD recent CVEs
+name: Update NVD recent CVEs
 on:
   workflow_dispatch:
   schedule:
