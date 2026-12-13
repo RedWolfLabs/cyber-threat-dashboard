@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:19:33.030941+00:00",
+  "generatedAt": "2026-12-13T16:36:39.184179+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -526,7 +526,1637 @@
         "CVE-2026-129243",
         "CVE-2026-136716"
       ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "published": "Sun, 13 Dec 2026 11:44:43 +0530",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "published": "Sat, 12 Dec 2026 17:18:35 +0530",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published": "Sat, 12 Dec 2026 16:23:27 +0530",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published": "Sat, 12 Dec 2026 15:40:06 +0530",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published": "Sat, 12 Dec 2026 15:14:28 +0530",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "published": "Fri, 11 Dec 2026 22:11:37 +0530",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "cves": [
+        "CVE-2026-140097"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "published": "Fri, 11 Dec 2026 19:07:18 +0530",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+      "cves": [
+        "CVE-2026-145705"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "published": "Fri, 11 Dec 2026 18:10:00 +0530",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "published": "Fri, 11 Dec 2026 17:30:03 +0530",
+      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "published": "Fri, 11 Dec 2026 14:49:37 +0530",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "published": "Fri, 11 Dec 2026 13:43:21 +0530",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "published": "Fri, 11 Dec 2026 12:49:57 +0530",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "published": "Fri, 11 Dec 2026 12:36:30 +0530",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "published": "Fri, 11 Dec 2026 12:05:13 +0530",
+      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "published": "Fri, 11 Dec 2026 10:33:54 +0530",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+      "cves": [
+        "CVE-2026-105519"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "published": "Fri, 11 Dec 2026 00:14:25 +0530",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "cves": [
+        "CVE-2026-147577"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "published": "Thu, 10 Dec 2026 23:48:28 +0530",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+      "cves": [
+        "CVE-2026-0342"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "published": "Thu, 10 Dec 2026 23:37:02 +0530",
+      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "published": "Thu, 10 Dec 2026 23:13:18 +0530",
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "published": "Thu, 10 Dec 2026 21:53:21 +0530",
+      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "published": "Thu, 10 Dec 2026 19:30:57 +0530",
+      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "published": "Thu, 10 Dec 2026 16:49:29 +0530",
+      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "published": "Thu, 10 Dec 2026 16:15:54 +0530",
+      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "published": "Thu, 10 Dec 2026 12:57:01 +0530",
+      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "published": "Thu, 10 Dec 2026 12:11:22 +0530",
+      "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "published": "Thu, 10 Dec 2026 11:55:53 +0530",
+      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+      "cves": [
+        "CVE-2026-144435"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "published": "Thu, 10 Dec 2026 11:50:08 +0530",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "cves": [
+        "CVE-2026-131530"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "published": "Wed, 09 Dec 2026 22:58:54 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "published": "Wed, 09 Dec 2026 20:24:01 +0530",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+      "cves": [
+        "CVE-2026-136270"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "published": "Wed, 09 Dec 2026 19:57:04 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "published": "Wed, 09 Dec 2026 18:10:00 +0530",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0530",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "published": "Wed, 09 Dec 2026 16:56:24 +0530",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "published": "Wed, 09 Dec 2026 16:37:42 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "published": "Wed, 09 Dec 2026 12:34:21 +0530",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "published": "Sat, 12 Dec 2026 10:06:50 +0000",
+      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "published": "Fri, 11 Dec 2026 15:25:18 +0000",
+      "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+      "published": "Fri, 11 Dec 2026 14:15:00 +0000",
+      "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+      "published": "Fri, 11 Dec 2026 14:00:00 +0000",
+      "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "published": "Fri, 11 Dec 2026 13:32:50 +0000",
+      "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+      "published": "Fri, 11 Dec 2026 12:15:28 +0000",
+      "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Avant Data Breach Impacts Close to 11 Million People",
+      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+      "published": "Fri, 11 Dec 2026 11:54:55 +0000",
+      "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "published": "Fri, 11 Dec 2026 10:42:05 +0000",
+      "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-0342"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+      "published": "Fri, 11 Dec 2026 09:33:14 +0000",
+      "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel&#8217;s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "published": "Fri, 11 Dec 2026 08:56:38 +0000",
+      "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "published": "Fri, 11 Dec 2026 21:13:30 GMT",
+      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "published": "Fri, 11 Dec 2026 18:26:41 GMT",
+      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "published": "Fri, 11 Dec 2026 18:24:17 GMT",
+      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "published": "Thu, 10 Dec 2026 21:43:49 GMT",
+      "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Who Knew DNA Could Secure Data Storage?",
+      "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+      "published": "Thu, 10 Dec 2026 20:38:29 GMT",
+      "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+      "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+      "published": "Thu, 10 Dec 2026 19:38:50 GMT",
+      "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Emperador Ransomware Attack Spills From One Company to Another",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+      "published": "Thu, 10 Dec 2026 16:33:02 GMT",
+      "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+      "published": "Thu, 10 Dec 2026 11:20:00 GMT",
+      "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+      "published": "Wed, 09 Dec 2026 22:52:05 GMT",
+      "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "published": "Wed, 09 Dec 2026 21:14:07 GMT",
+      "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "published": "Wed, 09 Dec 2026 16:58:35 GMT",
+      "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "published": "Wed, 09 Dec 2026 15:41:45 GMT",
+      "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "published": "Wed, 09 Dec 2026 02:00:00 GMT",
+      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "published": "Tue, 08 Dec 2026 22:35:06 GMT",
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "published": "Tue, 08 Dec 2026 21:38:32 GMT",
+      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "published": "Tue, 08 Dec 2026 21:19:05 GMT",
+      "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+      "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "published": "Tue, 08 Dec 2026 18:37:33 GMT",
+      "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "published": "Tue, 08 Dec 2026 15:35:21 GMT",
+      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "published": "Mon, 07 Dec 2026 22:53:21 GMT",
+      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "published": "Mon, 07 Dec 2026 21:35:47 GMT",
+      "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+      "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+      "published": "Mon, 07 Dec 2026 18:20:28 GMT",
+      "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "published": "Mon, 07 Dec 2026 15:55:18 GMT",
+      "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "published": "Fri, 04 Dec 2026 20:39:25 GMT",
+      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+      "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "published": "Fri, 04 Dec 2026 18:59:17 GMT",
+      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "published": "Fri, 04 Dec 2026 18:15:04 GMT",
+      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "published": "Fri, 04 Dec 2026 16:25:19 GMT",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "published": "Fri, 04 Dec 2026 15:00:00 GMT",
+      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "published": "Fri, 04 Dec 2026 14:14:58 GMT",
+      "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+      "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+      "published": "Thu, 03 Dec 2026 22:51:31 GMT",
+      "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+      "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+      "published": "Thu, 03 Dec 2026 22:27:31 GMT",
+      "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "published": "Thu, 03 Dec 2026 21:47:22 GMT",
+      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
+      "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+      "published": "Thu, 03 Dec 2026 21:23:04 GMT",
+      "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "What We Missed: 1Password Breached Via GitHub Account",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+      "published": "Thu, 03 Dec 2026 20:50:06 GMT",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+      "published": "Thu, 03 Dec 2026 09:00:00 GMT",
+      "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+      "published": "Wed, 02 Dec 2026 21:57:23 GMT",
+      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+      "cves": []
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)",
+      "url": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
+      "published": "Thu, 05 Nov 2026 21:19:58 GMT",
+      "summary": "Yes, that&apos;s right! Today we&apos;re at the aquarium. Welcome back to yet another watchTowr Labs blog post. You can begin preparing your comments now. What Is A Barracuda, And Why? Must We? Barracuda&#x2019;s Email Security Gateway solution (ESG) is no stranger to love , for",
+      "cves": [
+        "CVE-2026-111560",
+        "CVE-2026-116606"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "Death By A Thousand PaperCuts (PaperCut Pre-Auth RCE Chain and Patch Bypasses WT-2026-0141-0144/CVE-2026-82077/CVE-2026-82078/CVE-2026-81578)",
+      "url": "https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/",
+      "published": "Fri, 09 Oct 2026 17:31:14 GMT",
+      "summary": "Before we begin, yes - it&apos;s confusing. There are more vulnerabilities with watchTowr IDs in this blog post than there are CVE IDs (assigned by PaperCut), due to PaperCut bundling vulnerabilities and then patch bypasses for those same vulnerabilities into singular CVE IDs. Paper! It still exists. We have",
+      "cves": [
+        "CVE-2026-81578",
+        "CVE-2026-82077",
+        "CVE-2026-82078"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "You Won’t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)",
+      "url": "https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
+      "published": "Tue, 06 Oct 2026 17:01:36 GMT",
+      "summary": "Welcome back to yet another episode of &quot;security was taken seriously&quot;. Being who we are (and constantly being exposed to what we see&#x2026;), we recognize we have been doomed to eternal damnation as we keep on watching security best practices crumble behind &#x201c;secure by design&#x201d;",
+      "cves": [
+        "CVE-2026-21589"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "Here We Go Again (Citrix NetScaler DTLS Preauth Memory Overflow CVE-2026-88772)",
+      "url": "https://labs.watchtowr.com/here-we-go-again-citrix-netscaler-dtls-preauth-memory-overflow-cve-2026-88772/",
+      "published": "Tue, 29 Sep 2026 13:55:35 GMT",
+      "summary": "Part 1 of this week&apos;s saga can be found here. This research is a glimpse into the capabilities that power our Preemptive Exposure Management solution, enabling organizations to rapidly react to emerging threats: the&#xa0; watchTowr Platform. What Is A Citrix NetScaler? NetScaler, from Citrix (now under Cloud",
+      "cves": [
+        "CVE-2026-88772"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "Oh Look, The Foot Gun Went Off Again (Citrix NetScaler PreAuth Command Injection CVE-2026-88771)",
+      "url": "https://labs.watchtowr.com/oh-look-the-foot-gun-went-off-again-citrix-netscaler-preauth-command-injection-cve-2026-88771/",
+      "published": "Mon, 28 Sep 2026 10:55:54 GMT",
+      "summary": "God damn it, we&apos;re back in the room again. Yes, that sound in your ears is screaming. The footgun has gone off again, shockingly, and we are yet again dealing with a situation where the entire world apparently knew about Citrix NetScaler CVEs before Citrix had woken up",
+      "cves": [
+        "CVE-2026-88771"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "Is This A Joke? In The Auth Header? (F5 BIG-IP UnAuth Heap-Overflow to RCE CVE-2026-94127)",
+      "url": "https://labs.watchtowr.com/is-this-a-joke-in-the-auth-header-f5-big-ip-unauth-heap-overflow-to-rce-cve-2026-94127/",
+      "published": "Wed, 23 Sep 2026 23:19:19 GMT",
+      "summary": "Well, well, well, well, well, well, well, well, well, well, well, well, well, well, well. We&apos;re back. Sorry. We&apos;ve been watching the onslaught of vulnerabilities flood the internet. Every man, dog, and their grandmas (apparently?) are now using LLMs to find and reproduce vulnerabilities - it&#x2019;",
+      "cves": [
+        "CVE-2026-94127"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "You’re Back In The Room (Citrix NetScaler Pre-Auth RCE CVE-2026-8452(?))",
+      "url": "https://labs.watchtowr.com/youre-back-in-the-room-citrix-netscaler-pre-auth-rce-cve-2026-8452/",
+      "published": "Fri, 14 Aug 2026 07:08:20 GMT",
+      "summary": "Suddenly, you&#x2019;re in a room. You look around - oh, you&#x2019;re surrounded by other new starters at your new job. Yes, it&#x2019;s Monday, and you&#x2019;re being onboarded. You know the drill - it&#x2019;s the typical enterprise &#x201c;please don&#x2019;t be",
+      "cves": [
+        "CVE-2026-8452"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "It’s 37oC, And All We Can Think About Is ColdFusion (Adobe ColdFusion Security Bulletin APSB26-68 CVE Bonanza)",
+      "url": "https://labs.watchtowr.com/its-37oc-and-all-we-can-think-about-is-coldfusion-adobe-coldfusion-security-bulletin-apsb26-68-cve-bonanza/",
+      "published": "Thu, 02 Jul 2026 16:38:28 GMT",
+      "summary": "We&#x2019;re back, melting - we&#x2019;ve tried shouting, screaming, and throwing things at the Sun, and it is just not working. Before we begin our analysis, we want to be clear - given the number of vulnerabilities fixed (and some not mentioned..), we&#x2019;ve struggled to have confidence",
+      "cves": []
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "CitrixBleed To Infinity And Beyond (Citrix NetScaler Pre-Auth Memory Overread CVE-2026-8451)",
+      "url": "https://labs.watchtowr.com/citrixbleed-to-infinity-and-beyond-citrix-netscaler-pre-auth-memory-overread-cve-2026-8451/",
+      "published": "Tue, 30 Jun 2026 19:35:58 GMT",
+      "summary": "Well, well, well - once again, the cat has dragged us in and spat us out. Today, we find ourselves questioning the reality we sit within. Must it be so predictable, and why us? &#x201c;But watchTowr, what do you mean?&#x201d; Well, if you&#x2019;re here, you likely fit",
+      "cves": [
+        "CVE-2026-8451"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "Enterprise Tech In, Shell Out (Progress Kemp LoadMaster Uninitialized Heap to Pre-Auth RCE CVE-2026-8037)",
+      "url": "https://labs.watchtowr.com/enterprise-tech-in-shell-out-progress-kemp-loadmaster-uninitialized-heap-to-pre-auth-rce-cve-2026-8037/",
+      "published": "Mon, 29 Jun 2026 19:24:54 GMT",
+      "summary": "Welcome back to another watchTowr Labs blog post. This time, we&apos;re looking at Progress Kemp LoadMaster, a load balancer that sits at the edge of a lot of enterprise networks. Edge appliances have a habit of becoming the way in rather than the thing keeping people out, and",
+      "cves": [
+        "CVE-2026-8037"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253 Pre-Auth RCE)",
+      "url": "https://labs.watchtowr.com/why-use-app-level-auth-when-every-database-has-auth-splunk-enterprise-cve-2026-20253-pre-auth-rce/",
+      "published": "Fri, 12 Jun 2026 20:35:13 GMT",
+      "summary": "Three posts? In three days? Are we insane? We&apos;re home alone, there&apos;s no one to stop us, and we&apos;re up past bedtime. So, we need to talk about Splunk. On June 10th, Splunk published this CVE-2026-20253 advisory : It has everything that we",
+      "cves": [
+        "CVE-2026-20253"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "Marking Your Own Homework (Check Point Remote Access VPN IKEv1 Authentication Bypass CVE-2026-50751)",
+      "url": "https://labs.watchtowr.com/marking-your-own-homework-check-point-remote-access-vpn-ikev1-authentication-bypass-cve-2026-50751/",
+      "published": "Fri, 12 Jun 2026 05:17:20 GMT",
+      "summary": "It is yet another day in this parallel universe of security, where the devices we bolt onto the edge of our networks to keep the bad people out are, with remarkable consistency, the exact thing that let the bad people in. While we&#x2019;ve seemingly had a breather from",
+      "cves": [
+        "CVE-2026-50751"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "More Evidence That Words Don't Mean What We Thought They Meant (Ivanti Sentry Pre-Auth OS Command Injection CVE-2026-10520)",
+      "url": "https://labs.watchtowr.com/more-evidence-that-words-dont-mean-what-we-thought-they-meant-ivanti-sentry-pre-auth-os-command-injection-cve-2026-10520/",
+      "published": "Wed, 10 Jun 2026 00:52:20 GMT",
+      "summary": "Today, Ivanti published an advisory. &#x201c;No way?&#x201d; we hear you say. &quot;Yes way!&quot; Today&#x2019;s advisory outlines two vulnerabilities in Ivanti&#x2019;s Sentry product, appealing directly to our inner desire for sophisticated server-side, pre-authenticated vulnerabilities. CVE-2026-10520 An OS Command Injection",
+      "cves": [
+        "CVE-2026-10520"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "The Internet Is Falling Down, Falling Down, Falling Down (cPanel & WHM Authentication Bypass CVE-2026-41940)",
+      "url": "https://labs.watchtowr.com/the-internet-is-falling-down-falling-down-falling-down-cpanel-whm-authentication-bypass-cve-2026-41940/",
+      "published": "Wed, 29 Apr 2026 17:19:19 GMT",
+      "summary": "Hello! Yes, it&apos;s all a disaster again! Let&apos;s get this party started: No comments today, so imagine this: We wrote something that we find very funny, Nobody else gets it, But everyone humors us Just like a typical watchTowr Labs blog introduction. As with all watchTowr",
+      "cves": [
+        "CVE-2026-41940"
+      ]
+    },
+    {
+      "source": "watchTowr Labs",
+      "title": "You’re Not Supposed To ShareFile With Everyone (Progress ShareFile Pre-Auth RCE Chain CVE-2026-2699 & CVE-2026-2701)",
+      "url": "https://labs.watchtowr.com/youre-not-supposed-to-sharefile-with-everyone-progress-sharefile-pre-auth-rce-chain-cve-2026-2699-cve-2026-2701/",
+      "published": "Thu, 02 Apr 2026 10:00:42 GMT",
+      "summary": "If you squint and look at the CISA KEV list, you might think it&apos;s made up exclusively of vulnerabilities in file transfer solutions. While this would be wrong (and you shouldn&#x2019;t squint, it&#x2019;s bad for your eyes), file transfer solutions do play a decent",
+      "cves": [
+        "CVE-2026-2699",
+        "CVE-2026-2701"
+      ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+      "url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero",
+      "published": "Fri, 11 Dec 2026 16:27:18 GMT",
+      "summary": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploi",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure",
+      "url": "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure",
+      "published": "Fri, 11 Dec 2026 14:00:00 GMT",
+      "summary": "As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerging vulnerabilities without creating unnecessary disruption. Rapid7’s 2027 Security Predictions webi",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You",
+      "url": "https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you",
+      "published": "Fri, 11 Dec 2026 09:59:24 GMT",
+      "summary": "The NSA’s December 2, 2026 Cybersecurity Advisory, “Immediate Actions to Push Toward Post-Quantum,” has moved post-quantum cryptography (PQC) readiness higher up the agenda for security leaders. The advisory calls on owners, operators, and vendors of National Security Systems (NSS), as defined in NIST SP 800-59, to immediately accelerate their transition to PQC and begin identifying where current ",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot",
+      "url": "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams",
+      "published": "Thu, 10 Dec 2026 18:00:00 GMT",
+      "summary": "This post isn’t really for cybersecurity professionals. You’ve seen all of this before, and you’ll probably spend half of December explaining it to relatives anyway. It’s for everyone else, because Christmas is better spent arguing over dinner plans than arguing with the bank after a very convincing “booking verification” message turns out to be fraud. Names, email addresses, phone numbers, loyalt",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "Put Your Security Data to Work in the AI Tools You Choose",
+      "url": "https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools",
+      "published": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "summary": "Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools. Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be the start of an account compromise. To tell the difference, an analyst needs to find the relevant records, check for rel",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+      "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3",
+      "published": "Thu, 10 Dec 2026 13:13:46 GMT",
+      "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part e",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+      "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+      "published": "Wed, 09 Dec 2026 10:44:57 GMT",
+      "summary": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An unauthenticated attacker can send a specially crafted HTTP request to an affected ",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "Patch Tuesday - December 2026",
+      "url": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
+      "published": "Tue, 08 Dec 2026 21:50:16 GMT",
+      "summary": "Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from the distant past. Nothing published today is known to be exploited, although Mic",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+      "url": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
+      "published": "Fri, 04 Dec 2026 15:31:28 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
+      "url": "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar",
+      "published": "Thu, 03 Dec 2026 15:23:40 GMT",
+      "summary": "Who is accountable when an AI agent acts on its own? How do you investigate an attack that uses legitimate accounts and shared tools? When new vulnerabilities surface faster than teams can assess them, where should you intervene first? Rapid7’s annual Security Predictions webinar returns on December 10 to take on those questions and set out what they mean for 2027 planning. Our panel brings togeth",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "url": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
+      "published": "Wed, 02 Dec 2026 14:31:13 GMT",
+      "summary": "Lisa Washburn is Senior Director, Product Management at Rapid7. We’re proud to share that Rapid7 has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems . As a Leader, Gartner has recognized Rapid7’s vision and execution in a category they define as “a converged technology approach to performing threat detection, investigation, and r",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+      "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
+      "published": "Wed, 02 Dec 2026 10:18:44 GMT",
+      "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have different patch and disclosure timelines. Part 1 , published in October, examined account compromise, email impersonation and unauthorized mailbox access. This second blog post covers nine vulnerabilitie",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
+      "url": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
+      "published": "Mon, 30 Nov 2026 14:00:00 GMT",
+      "summary": "Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two ",
+      "cves": [
+        "CVE-2026-125958"
+      ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",
+      "url": "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
+      "published": "Wed, 25 Nov 2026 13:48:40 GMT",
+      "summary": "Rapid7’s annual Security Predictions webinar returns on December 10, bringing our experts together to explore what the year ahead could hold for cybersecurity. Before sharing our predictions for 2027, we’re grading last year’s calls: that geopolitical tensions would reshape cyber threats, insider threats would dominate breach root causes, and context would become the new currency of cyber performa",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter",
+      "url": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter",
+      "published": "Wed, 25 Nov 2026 12:19:20 GMT",
+      "summary": "Overview On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903 , a critical authentication bypass in the VMware Directory Service component of vCenter. Broadcom assigned it a CVSSv3.1 score of 9.8 Critical . An attacker who can reach an affected vCenter’s VMware Directory Service (vmdir) over the network ca",
+      "cves": [
+        "CVE-2026-123903"
+      ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "How to compare MDR providers when every proposal looks promising",
+      "url": "https://www.rapid7.com/blog/post/dr-comparing-mdr-providers-scorecard",
+      "published": "Tue, 24 Nov 2026 15:51:25 GMT",
+      "summary": "Choosing a managed detection and response (MDR) provider means committing budget, connecting systems, and trusting another team to act when your organization is under pressure. Yet a proposal promising 24x7 coverage, expert analysts, and fast response can leave important questions unanswered. Which systems will actually be monitored? What will analysts investigate before contacting you? What happe",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)",
+      "url": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
+      "published": "Tue, 24 Nov 2026 13:01:25 GMT",
+      "summary": "Overview An unauthenticated attacker can retrieve the session key for an in-progress administrator login to VMware vCenter's directory service. The attacker then uses that key to complete the login without knowing the account's password. The vulnerable interface is exposed through DCE/RPC on TCP port 2012. The issue, tracked as CVE-2026-123890 , combines a Secure Remote Password (SRP) session-key ",
+      "cves": [
+        "CVE-2026-123890"
+      ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries",
+      "url": "https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-breaking-zimbra-s-identity-boundaries",
+      "published": "Fri, 20 Nov 2026 10:30:36 GMT",
+      "summary": "This release we have three pull requests from jburgess-r7 building out coverage for the identity-boundary issues detailed in Rapid7's Breaking Zimbra Identity Boundaries, Part One research. First up is a new shared mixin, Msf::Exploit::Remote::HTTP::Zimbra , which gives every current and future Zimbra module a common foundation for account/admin SOAP authentication, canonical identity resolution, ",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "CVE-2026-123890: Critical Authentication Bypass in VMware vCenter",
+      "url": "https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter",
+      "published": "Thu, 19 Nov 2026 21:06:24 GMT",
+      "summary": "Overview On November 19, 2026, Broadcom published VMware Security Advisory VMSA-2026-0009 , addressing five vulnerabilities in VMware products. The most severe of these, CVE-2026-123890 , is an authentication bypass using an alternate path or channel ( CWE-288 ) in the VMware Directory Service component of vCenter. Broadcom assigned the vulnerability a critical CVSSv3 score of 9.8 . A malicious ac",
+      "cves": [
+        "CVE-2026-123890"
+      ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "What Is Preemptive MDR? A Guide For Security Leaders",
+      "url": "https://www.rapid7.com/blog/post/dr-what-is-preemptive-mdr-security-leaders-guide",
+      "published": "Thu, 19 Nov 2026 15:58:53 GMT",
+      "summary": "When an MDR provider contains a compromised endpoint, your team needs to know whether the weakness that enabled the attack exists elsewhere and who is responsible for addressing it. Without that follow-through, the immediate incident may be resolved while another attacker still has a way in. Preemptive managed detection and response (MDR) is Rapid7's approach to connecting exposure context, threat",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/",
+      "published": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "summary": "Written by: Chris Eastwood, Jayson Frost, John Palmisano, Mike Hunhoff, Mike Stokkel, Nicole JeNaye, Paul Tarter, Tufail Ahmed Introduction Between July 2025 and July 2026, Google Threat Intelligence Group (GTIG) and Mandiant Consulting investigated multiple months-long intrusions conducted by a suspected People’s Republic of China (PRC)-nexus cyber espionage cluster PLUME CASTLE (formerly tracked",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "ARMORY CASTLE Exploits vSphere",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/",
+      "published": "Thu, 19 Nov 2026 14:00:00 +0000",
+      "summary": "Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John Palmisano, Steve Rasch, Daniel Sislo, John Wolfram Introduction On Oct. 15, 2026, Mandiant and Google Threat Intelligence Group (GTIG) published a blog post detailing recent activity in which the suspected PRC-nexus threat actor ARMORY CASTLE (formerly tracked as UNC5221) exploited CVE-2026-102764, a zero-day vulnerability in Be",
+      "cves": [
+        "CVE-2026-102764"
+      ]
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "COLD RELIC: A Case Study in Impersonation and Compromise",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/",
+      "published": "Tue, 17 Nov 2026 14:00:00 +0000",
+      "summary": "Written by: Josh Murchie, John Wolfram, Joseph Spero, Peter Ukhanov, Fernando Tomlinson, Jr., Wesley Shields Introduction Over the past year, Mandiant has responded to a series of linked intrusions demonstrating how Russian cyber espionage group COLD RELIC (formerly tracked as COLDRIVER and UNC4057; also known as Star Blizzard, Callisto, and Gossamer Bear) turns a single cloud compromise into a sp",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+      "published": "Mon, 16 Nov 2026 14:00:00 +0000",
+      "summary": "Written by: Aurora Blum, Kelli Vanderlee, Jess Xia, David Mainor Executive Summary As threat actors increasingly move beyond basic prompting to deploying autonomous multi-agent frameworks , automated vulnerability exploitation pipelines, and alternative monetization schemes like LLMJacking , the adversarial AI landscape has reached a critical inflection point. In this update, Google Threat Intelli",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
+      "published": "Mon, 02 Nov 2026 14:00:00 +0000",
+      "summary": "Written by: Christopher Romano, Codi Starks, Garrett Mahoney, John Wolfram, Josh Murchie, K Singh, Mathew Potaczek, Mike Lombardi, Rik Dolfing Introduction Mandiant responded to multiple incidents in 2026 in which threat actors hijacked enterprise access to Large Language Models (LLMs), a tactic known as \"LLMJacking.\" Spanning a variety of cloud and LLM providers, these intrusions impacted organiz",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Shutting the Door on the XCPE Botnet",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/",
+      "published": "Mon, 02 Nov 2026 14:00:00 +0000",
+      "summary": "Introduction Last week, Google and industry partners dismantled the XCPE backdoor which enrolled more than 1.3 million set-top boxes into a botnet. We assess with high confidence that the backdoor and botnet were intentionally developed, deployed, and operated for financial gain by Videostrong Technology Co., an Android Original Equipment Manufacturer (OEM) and Original Design Manufacturer (ODM). ",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/",
+      "published": "Fri, 30 Oct 2026 14:00:00 +0000",
+      "summary": "Written by: Aurora Blum, David Mainor, Rohit Nambiar, Omar ElAhdan, Matthew McWhirt, Will Silverstone, Bhavesh Dhake, Chris Busse Introduction Recent intrusions in which threat actors have been observed weaponizing agentic frameworks to execute highly-automated intrusions has put a spotlight on evolving adversarial use of LLMs. In our September 2026 report , Google Threat Intelligence Group (GTIG)",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "ARMORY CASTLE Exploits BeyondTrust",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/",
+      "published": "Thu, 15 Oct 2026 14:00:00 +0000",
+      "summary": "Written by: Jayson Frost, Bryce Greathouse, Brian Meyer, John Palmisano, Rajesh Rajeshirke, Steve Rasch, John Wolfram Introduction On October 15, BeyondTrust disclosed a vulnerability, CVE-2026-102764, impacting BeyondTrust Remote Support (formerly Bomgar) appliances. BeyondTrust Remote Support is an enterprise secure remote access solution that enables IT teams to securely access and troubleshoot",
+      "cves": [
+        "CVE-2026-102764"
+      ]
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Investigating Ephemeral Supply Chain Tampering",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering/",
+      "published": "Thu, 15 Oct 2026 11:00:00 +0000",
+      "summary": "Written by: Tyler McLellan On Nov. 30, 2026, we updated this blog to describe additional supply chain compromise activity affecting EaseUS Todo Backup that we attribute to UNC7017, based on corroborated telemetry. We also added remediation details reported by AOMEI Technology. The description of newly observed EaseUS activity is located in the \"UNC7017 Targets EaseUS Update Infrastructure\" section",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Vulnerability Discovery and Exploitation Trends in the AI Era",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/",
+      "published": "Wed, 30 Sep 2026 14:00:00 +0000",
+      "summary": "Written by: Robin Grunewald, Supriya Mazumdar, Kelli Vanderlee Introduction Google Threat Intelligence Group (GTIG) examines vulnerability disclosure and exploitation statistics to evaluate the impact of artificial intelligence (AI) on the vulnerability threat landscape. We found that AI is measurably changing not just the pace of vulnerability discovery and exploitation, but also the types and ty",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Defending Against Active Exploitation of Citrix NetScaler ADC and Gateway Appliances",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/",
+      "published": "Tue, 29 Sep 2026 14:00:00 +0000",
+      "summary": "Introduction In late September 2026, Mandiant Consulting and Google Threat Intelligence Group (GTIG) identified active, in-the-wild exploitation of a zero-day vulnerability (CVE-2026-88772) affecting Citrix NetScaler ADC and NetScaler Gateway appliances. We have observed evidence that organizations in North America and Europe in the government, financial services, technology, education, and legal ",
+      "cves": [
+        "CVE-2026-88772"
+      ]
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "ShinyHunters Renewed Mass Exploitation Campaign Targeting Oracle PeopleSoft",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft/",
+      "published": "Fri, 25 Sep 2026 14:00:00 +0000",
+      "summary": "Introduction As an update to the June 2026 post, ShinyHunters Targets Education Sector with Oracle PeopleSoft Exploit , Mandiant and Google Threat Intelligence Group (GTIG) have identified renewed mass exploitation of CVE-2026-35273 by UNC6240 (ShinyHunters), along with expanded global targeting across multiple sectors. In June, the threat actor exploited this vulnerability as a zero-day predomina",
+      "cves": [
+        "CVE-2026-35273"
+      ]
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Proactive Defense: Hardening Code Pipelines and CI/CD Infrastructure",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/hardening-code-pipelines-and-ci-cd-infrastructure/",
+      "published": "Thu, 24 Sep 2026 14:00:00 +0000",
+      "summary": "Introduction The landscape of software supply chain security has undergone a significant shift. Recent campaigns demonstrate that sophisticated threat actors are systematically targeting the engineering lifecycle by compromising trusted security and programming tools. These intrusions reveal three key tactics: Attackers target trusted security scanners, utility libraries, and AI developer tools to",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "GTIG AI Threat Tracker: From Prompting to Autonomy – The Evolution of Adversarial AI",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai/",
+      "published": "Tue, 08 Sep 2026 14:00:00 +0000",
+      "summary": "Executive Summary Since the release of our May 2026 report detailing adversarial misuse of artificial intelligence (AI), Google Threat Intelligence Group (GTIG) has observed forward leaning adversaries transition from basic prompting to agentic AI workflows and AI-enabled automation. In these operations, human-in-the-loop latency is dramatically reduced, compressing the traditional window for defe",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Financially Motivated Threat Actor BREEZE COMET Targets Brazil",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/",
+      "published": "Tue, 01 Sep 2026 14:00:00 +0000",
+      "summary": "Introduction Beginning in 2024 Mandiant investigated a string of compromises affecting Brazilian financial services, retail, and eCommerce organizations. Google Threat Intelligence Group (GTIG) tracks this activity as BREEZE COMET (formerly UNC5669), a financially motivated threat actor specializing in manipulating payment systems and banking software in Brazil to conduct fraudulent transfers. Thi",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Going with the Flow(s): Distinct Clusters Target Individuals of Interest to Russia",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/",
+      "published": "Thu, 20 Aug 2026 14:00:00 +0000",
+      "summary": "Written by: Gabby Roncone, Wesley Shields Overview Google Threat Intelligence Group (GTIG) is tracking three distinct suspected Russian cyber espionage threat clusters abusing legitimate authentication flows to target individuals working in academia, aerospace and defense, governments and think tanks across Europe, as well as academia and think tanks within the United States. Examples of these tec",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Staying Ahead of Adversarial AI Through Agentic Source Code Review",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/staying-ahead-of-adversarial-ai-through-agentic-source-code-review/",
+      "published": "Tue, 18 Aug 2026 14:00:00 +0000",
+      "summary": "Written by: Alex Tselevich, Michael Maturi Introduction Adversarial misuse of AI has increased the risk of data theft and extortion events, because when proprietary source code is exposed, defenders must scramble to identify and patch vulnerabilities while attackers deploy machine-speed AI tools against them. By structuring the analysis process, enforcing skeptical validation steps, and injecting ",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "UNC6671 Rebrands: Multi-Brand Vishing Extortion Targets Financial Services and Enterprise Cloud Environments",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments/",
+      "published": "Thu, 06 Aug 2026 14:00:00 +0000",
+      "summary": "Written by: Tyler McLellan, Austin Larsen Introduction Google Threat Intelligence Group (GTIG) continues to track UNC6671 actively conducting compromises leading to data theft extortion, despite the alleged announced retirement of the BlackFile extortion brand in May 2026. Telemetry and infrastructure analysis reveal that rather than disbanding, UNC6671 has diversified its operations across multip",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Batten Down Your Packages: Mitigation Guidance for Supply Chain Compromise",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/mitigation-guidance-for-supply-chain-compromise/",
+      "published": "Thu, 30 Jul 2026 14:00:00 +0000",
+      "summary": "Written by: Kelli Vanderlee, Stuart Carrera For years, the cybersecurity industry's understanding of software supply chain compromise has been anchored by a few watershed events, including Russian cyber espionage actor ICE RELIC’s (formerly known as APT29) 2020 compromise of SolarWinds and North Korean cyber espionage actor UNC4736's 2023 compromise of 3CX . However, Google Threat Intelligence Gro",
+      "cves": []
+    },
+    {
+      "source": "Google Threat Intelligence",
+      "title": "Updated Cyber Threat Actor Naming System",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/",
+      "published": "Fri, 24 Jul 2026 14:00:00 +0000",
+      "summary": "Update (July 30): A table listing the new names of select prominent threat actors was appended to this post. Introduction Today, Google Threat Intelligence Group (GTIG) will begin rolling out a unified naming schema for tracking threat actors. This new naming taxonomy represents an effort to standardize tracking across platforms and public reporting. Why are we Adopting a Different Naming System? ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+      "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+      "published": "Sun, 13 Dec 2026 09:00:12 +0000",
+      "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves t",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
+      "published": "Fri, 11 Dec 2026 13:10:05 +0000",
+      "summary": "AI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests. The games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack, promised a higher-privilege access key to any agent that won. That",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
+      "published": "Fri, 11 Dec 2026 12:38:00 +0000",
+      "summary": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team&#8217;s own infrastructure, and Grafana Gavel-1, a family of decision models that’s optimized to read AI agent conversations and judge whether the agent did what the user asked. Teams want agents t",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Sembi ASPM scans code and config files for exposed credentials",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
+      "published": "Fri, 11 Dec 2026 12:22:50 +0000",
+      "summary": "Sembi has announced Sembi ASPM, powered by Kiuwan, a new application security posture management platform. Adding to findings from Kiuwan&#8217;s existing static application security testing (SAST) and software composition analysis (SCA) solutions with a new Secrets Scanning capability, the platform provides software development and security teams with an additional view of exposed credentials to ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/",
+      "published": "Fri, 11 Dec 2026 12:13:38 +0000",
+      "summary": "TuxCare has announced the launch of TuxCare Pulse, a web workspace that works with the TuxCare command-line tool (CLI). The CLI scans a project&#8217;s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs. Most dependency scanners r",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "published": "Fri, 11 Dec 2026 10:30:49 +0000",
+      "summary": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access re",
+      "cves": [
+        "CVE-2026-105519"
+      ]
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
+      "published": "Fri, 11 Dec 2026 09:32:40 +0000",
+      "summary": "Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview. Source: Microsoft How Entra evaluates configuration changes Part of Microsoft Entra Tenant Governance, resource policy evaluates matching Microsoft Graph requests against rules a",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
+      "published": "Fri, 11 Dec 2026 07:30:11 +0000",
+      "summary": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) &#8220;A secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a head start,&#8221; wrote Dr. Isuru S",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "AI cyberattacks are getting cheaper, and security spending has to change",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
+      "published": "Fri, 11 Dec 2026 06:30:39 +0000",
+      "summary": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges. He also covers how CISOs can talk to boards a",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
+      "published": "Fri, 11 Dec 2026 06:00:11 +0000",
+      "summary": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are overstepping their boundaries Forty-one percent of organizations run more than 1,000 agents in production. Eighty-one percent experienced an agen",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT",
+      "url": "https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT",
+      "published": "Thu, 10 Dec 2026 14:00:00 +0000",
+      "summary": "FortiGuard Labs analyzes a phishing campaign that uses fake customer complaints to deliver Nvalt, a Python-based RMM tool, and the PureHVNC remote access trojan",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",
+      "url": "https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers",
+      "published": "Tue, 24 Nov 2026 14:00:00 +0000",
+      "summary": "FortiGuard Labs identified more than 4,400 malicious holiday-related domains. See how cybercriminals target shoppers and what retailers can do before peak season",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "T-SQL Being Abused to Deliver Malware on Compromised MS SQL Servers",
+      "url": "https://feeds.fortinet.com/~/972883538/0/fortinet/blog/threat-research~TSQL-Being-Abused-to-Deliver-Malware-on-Compromised-MS-SQL-Servers",
+      "published": "Thu, 12 Nov 2026 14:00:00 +0000",
+      "summary": "FortiGuard Labs analyzes a campaign that brute-forces Microsoft SQL Server logins and abuses T-SQL to deploy a Monero miner and Gh0st RAT",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "Analyzing an Illegal Android Gambling App Built with Flutter",
+      "url": "https://feeds.fortinet.com/~/972693755/0/fortinet/blog/threat-research~Analyzing-an-Illegal-Android-Gambling-App-Built-with-Flutter",
+      "published": "Mon, 9 Nov 2026 14:00:00 +0000",
+      "summary": "FortiGuard Labs analyzes TinstaPorn, an illegal Android gambling app built with Flutter that collects phone numbers, location data, and device information",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "BITTER Expands Its Arsenal with PapRAT",
+      "url": "https://feeds.fortinet.com/~/972208619/0/fortinet/blog/threat-research~BITTER-Expands-Its-Arsenal-with-PapRAT",
+      "published": "Mon, 2 Nov 2026 14:00:00 +0000",
+      "summary": "FortiGuard Labs examines a BITTER cyberespionage campaign targeting South Asian organizations through three attack chains and the PapRAT remote access trojan",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "ClingSTUN Linux Backdoor Abuses Public STUN Infrastructure",
+      "url": "https://feeds.fortinet.com/~/971007764/0/fortinet/blog/threat-research~ClingSTUN-Linux-Backdoor-Abuses-Public-STUN-Infrastructure",
+      "published": "Mon, 5 Oct 2026 13:00:00 +0000",
+      "summary": "FortiGuard Labs examines how ClingSTUN exploits vulnerable devices and abuses public STUN servers to support a Linux proxy backdoor.",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "Uncovering a SectopRAT Variant Embedded in Legitimate Software",
+      "url": "https://feeds.fortinet.com/~/969841961/0/fortinet/blog/threat-research~Uncovering-a-SectopRAT-Variant-Embedded-in-Legitimate-Software",
+      "published": "Thu, 24 Sep 2026 13:00:00 +0000",
+      "summary": "Analysis of a SectopRAT variant hidden in tampered legitimate software that steals credentials and enables remote system control",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "Casbaneiro: A Banking Trojan with Distributed Data-Receiving Servers",
+      "url": "https://feeds.fortinet.com/~/968920310/0/fortinet/blog/threat-research~Casbaneiro-A-Banking-Trojan-with-Distributed-DataReceiving-Servers",
+      "published": "Thu, 10 Sep 2026 13:00:00 +0000",
+      "summary": "FortiGuard Labs examines how a new Casbaneiro campaign targeting Latin America uses geofencing and distributed servers to evade analysis and detection",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "Someone Else Is Using Your AI",
+      "url": "https://feeds.fortinet.com/~/968521970/0/fortinet/blog/threat-research~Someone-Else-Is-Using-Your-AI",
+      "published": "Thu, 3 Sep 2026 13:00:00 +0000",
+      "summary": "FortiCNAPP analyzes an AWS LLMjacking incident involving a leaked administrator key and unauthorized access to Amazon Bedrock.",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
+      "title": "Multi-Functional Linux Botnet “Evooo1Bot”",
+      "url": "https://feeds.fortinet.com/~/967797734/0/fortinet/blog/threat-research~MultiFunctional-Linux-Botnet-EvoooBot",
+      "published": "Thu, 13 Aug 2026 13:00:00 +0000",
+      "summary": "FortiGuard Labs analyzes Evooo1Bot, a modular Linux botnet targeting internet-facing devices with DDoS, SSH attacks, CVE exploits, and SOCKS relays",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Concurrent execution using shared resource with improper synchronization in httpd",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-10 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Incorrect comparison in clusterd",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-293",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 8.2 An Incorrect Comparison vulnerability [CWE-697] in FortiManager, FortiAnalyzer, FortiManager Cloud, FortiAnalyzer Cloud may allow an unauthenticated remote attacker to perform a denial of service attack via http requests.Note that FortiManager and FortiManager Cloud are impacted only if FAZ features are enabled (faz-status set to enable). Revised on 2026-12-10 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Missing release of memory after effective lifetime in iked",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-291",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.5 A Missing Release of Memory after Effective Lifetime[CWE-401] vulnerability in FortiOS may allow an unauthenticated attacker to cause a denial-of-service (DoS) via tcp requests, if IKE-over-TLS is enabled (disabled by default) Revised on 2026-12-10 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Out-of-bound write",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.7 An Out-of-bounds Write vulnerability [CWE-787] in FortiMail, FortiVoice, FortiRecorder and FortiNDR may allow an unauthenticated attacker to execute arbitrary code or command via crafted HTTP requests. Revised on 2026-12-10 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Authentication bypass in administrative interface",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added ",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Denial of service in the SSLVPN",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 5.9 An excessive iteration vulnerability [CWE-834] in the FortiOS SSL VPN FTP proxy response parsing may allow a remote unauthenticated attacker to cause a Denial of Service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "HTTP/2 Bomb CVE-2026-49975",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-163",
+      "published": "Wed, 12 Aug 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 5.8 CVE-2026-49975Memory Allocation with Excessive Size Value vulnerability in Apache HTTP Server's mod_http leads to denial of service via malicious HTTP requests. This issue affects Apache HTTP Server: from 2.4.17 through 2.4.67. Revised on 2026-12-09 00:00:00",
+      "cves": [
+        "CVE-2026-49975"
+      ]
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Improper authentication in OFTP",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-294",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 8.3 An improper authentication vulnerability [CWE-287] in FortiManager, FortiAnalyzer may allow an unauthenticated attacker to authenticate to the oftp port via crafted oftp requests. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Improper input validation in Windows Agent Templates",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-286",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 2.2 An improper input validation vulnerability [CWE-20] in FortiSIEM Windows Agent templates may allow an authenticated attacker to submit invalid parameters via proxied requests. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Improper limitation of a pathname to a restricted directory in clusterd",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-295",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory [CWE-22] in FortiManager, FortiAnalyzer, FortiManager Cloud and FortiAnalyzer Cloud may allow an unauthenticated attacker to execute arbitrary code or commands via specially crafted packets. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Multiple Improper Access Control vulnerabilities inside API endpoints",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.5 Improper Access Control vulnerabilities [CWE-284] in FortiSIEM may allow an attacker to disclose confidential information via crafted requests. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "OS command injection in SNMP Trap",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-284",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 8.2 An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] in FortiSIEM may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted HTTP requests. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Out of Bound Write in capwap",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 5.0 Multiple Out-of-Bound Write vulnerabilities [CWE-787] in FortiOS may allow an unauthenticated attacker to crash the CAPWAP daemon via crafted UDP packets. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Path confusion vulnerability in GUI",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Session Hijacking via Global Scope Override in SSLVPN Portal JavaScript",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-287",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 4.9 Improperly Implemented Security Check for Standard vulnerability [CWE-358] in FortiOS Web-Mode SSLVPN may allow a remote unauthenticated attacker to hijack a user session via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to visit an attacker owned malicious server. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Stored XSS in administrative interface",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-285",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 4.2 An improper neutralization of script-related HTML tags in a web page vulnerability [CWE-80] in FortiSIEM may allow a privileged attacker to perform an XSS attack via crafted HTTP or HTTPS requests. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Unauthenticated resource exhaustion in GUI",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-282",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.3 An Excessive Platform Resource Consumption within a Loop vulnerability [CWE-1050] in FortiMail, FortiVoice, FortiRecorder and FortiNDR may allow an unauthenticated attacker to perform a DoS attack via crafted HTTP requests. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Weak password recovery mechanism for forgotten password",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-296",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.1 A Weak Password Recovery Mechanism for Forgotten Password [CWE-640] vulnerability may allow an unauthenticated attacker to gain unauthorized access to user accounts. Revised on 2026-12-09 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Java4Shell Vulnerability - CVE-2026-114938",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-278",
+      "published": "Wed, 18 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 8.1 CVE-2026-114938Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. ",
+      "cves": [
+        "CVE-2026-114938"
+      ]
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Double free in signal handler",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-182",
+      "published": "Tue, 13 Oct 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 2.1 A Double Free vulnerability [CWE-415] in FortiOS, FortiProxy and FortiSwitch may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands. Revised on 2026-12-04 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "NGINX vulnerabilities",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
+      "published": "Fri, 20 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 8.1 CVE-2026-123007 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.9.5 - 1.30.6.CVE-2026-123633 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.19.7 - 1.30.6.CVE-2026-121810 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.25.0 - 1.30.6.CVE-2026-123634 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.3",
+      "cves": [
+        "CVE-2026-121810",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634"
+      ]
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Improper certificate validation in RADIUS protocol",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-247",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.5 An Improper Certificate Validation vulnerability [CWE-295] in FortiSASE Sovereign, FortiManager, Fortianalyzer, FortiManager Cloud and FortiAnalyzer Cloud RADIUS protocol may allow a MITM attacker to impersonate the radius server via a rogue RADIUS server. Revised on 2026-11-24 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Improper neutralization of special elements used in a template engine i",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-225",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 8.4 An Improper Neutralization of Special Elements Used in a Template Engine vulnerability [CWE-1336] in FortiManager and FortiManager Cloud may allow a low privileged Device Manager admin to obtain super admin privilege on managed FortiGates via injecting malicious commands. Revised on 2026-11-24 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Improper neutralization of special elements used in an OS command",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-246",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.2 An improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability (CWE-78) in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud system-ha plugin may allow an authenticated attacker to execute unauthorized commands via a crafted HTTP request. Revised on 2026-11-24 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Improper neutralization of special elements used in an SQL command",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-221",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 8.8 An improper neutralization of special elements used in an SQL Command ('SQL Injection') vulnerability [CWE-89] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager and FortiManager Cloud may allow an authenticated attacker to execute unauthorized code or commands via crafted JSON-RPC requests. Revised on 2026-11-24 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Linux kernel RCE CVE-2026-98432",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-188",
+      "published": "Mon, 02 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.8 CVE-2026-98432:ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq-&gt;ireq_opt to the child socket (newinet-&gt;inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq",
+      "cves": [
+        "CVE-2026-98432"
+      ]
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Node2Shell CVEs",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-187",
+      "published": "Mon, 26 Oct 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.8 CVE-2026-105482 - (high)This vulnerability affects Node.js 26.x, 24.x, and 22.x.CVE-2026-105483 - (high)This vulnerability affects Node.js 26.x and 24.x.CVE-2026-106069 - (high)This vulnerability affects Node.js 26.x, 24.x, and 22.x.CVE-2026-111497 - (high)A flaw in Node.js can cause Node.js Brotli decoder out-of-bounds write permits remote code execution.This vulnerability affec",
+      "cves": [
+        "CVE-2026-105482",
+        "CVE-2026-105483",
+        "CVE-2026-106069",
+        "CVE-2026-111497"
+      ]
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Pre-authentication Denial of Service attack in OpenSSH - CVE-2025-26466",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-25-122",
+      "published": "Tue, 11 Mar 2025 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 5.7 CVE-2025-26466A flaw was found in the OpenSSH package. For each ping packet the SSH server receives, a pong packet is allocated in a memory buffer and stored in a queue of packages. It is only freed when the server/client key exchange has finished. A malicious client may keep sending such packages, leading to an uncontrolled increase in memory consumption on the server side. Cons",
+      "cves": [
+        "CVE-2025-26466"
+      ]
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Unauthenticated adjacent command execution via HA",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-273",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.0 A missing authentication for critical function vulnerability [CWE-306] in FortiOS may allow an unauthenticated attacker with HA FGSP + standalone-config-sync, or autoscale to execute command as super admin via crafted HA packets. Revised on 2026-11-16 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Numeric truncation error",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-268",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.6 A Numeric Truncation Error vulnerability [cwe-197] in FortiOS and FortiSASE bgp daemon may allow a configured ibgp neighbor to send malicious/malformed attributes to all connected routers via a specially crafted request Revised on 2026-11-13 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "SSLVPN Improper Certificate Validation",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-193",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.7 An improper certificate validation vulnerability [CWE-295] in FortiOS SSLVPN may allow a remote and unauthenticated attacker to perform a Man-in-the-Middle attack on the communication channel between the SSLVPN web portal and the backend destination website. Revised on 2026-11-12 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Allocation of resources without limits or throttling in fastapi",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-258",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.5 An Allocation of Resources Without Limits or Throttling vulnerability [CWE-770] in FortiAuthenticator may allow an unauthenticated attacker to exhaust system resources, potentially resulting in a denial of service (DoS). Revised on 2026-11-10 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Arbitrary file write and delete in JSON API",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-190",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 7.3 An improper limitation of a pathname to a restricted directory ('Path Traversal') vulnerability [CWE-22] in FortiManager and FortiAnalyzer API may allow an authenticated attacker whose profile only has read permission to write and delete files from the underlying filesystem via crafted HTTP or HTTPs requests. Revised on 2026-11-10 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Authentication bypass",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-271",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.0 A Use of Hard-coded Password [CWE-259] vulnerability in FortiAuthenticator may allow an unauthenticated attacker to bypass credential validation in certain circumstances outside of the attacker's control and gain unauthorized access. Revised on 2026-11-10 00:00:00",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Authentication bypass by primary weakness",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-267",
+      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.3 An Authentication Bypass by Primary Weakness vulnerability [cwe-305] in FortiOS and FortiSASE ospf daemon may allow an unauthenticated attacker to broadcast LSA via specially crafted request Revised on 2026-11-10 00:00:00",
+      "cves": []
     }
   ],
+  "sourceCounts": {
+    "BleepingComputer": 15,
+    "SANS Internet Storm Center": 10,
+    "CISA Advisories": 30,
+    "The Hacker News": 35,
+    "SecurityWeek": 10,
+    "Dark Reading": 35,
+    "watchTowr Labs": 15,
+    "Rapid7": 20,
+    "Google Threat Intelligence": 20,
+    "Help Net Security": 10,
+    "FortiGuard Labs": 10,
+    "Fortinet PSIRT": 35
+  },
   "errors": {}
 }
