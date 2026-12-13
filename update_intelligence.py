@@ -1,94 +1,85 @@
-"""Fetch four free intelligence sources for RedWolf Labs GitHub Pages."""
-import csv
-import datetime as dt
-import gzip
-import io
-import json
-import pathlib
-import re
-import urllib.request
-import xml.etree.ElementTree as ET
-
-ROOT = pathlib.Path(__file__).resolve().parent
-DATA = ROOT / 'data'
-DATA.mkdir(exist_ok=True)
-FEEDS = {
-    'BleepingComputer': 'https://www.bleepingcomputer.com/feed/',
-    'SANS Internet Storm Center': 'https://isc.sans.edu/rssfeed.xml',
-    'CISA Advisories': 'https://www.cisa.gov/cybersecurity-advisories/all.xml',
+"""RedWolf Labs: public RSS/Atom intelligence and FIRST EPSS enrichment."""
+import csv, datetime as dt, gzip, io, json, pathlib, re, urllib.request, xml.etree.ElementTree as ET
+ROOT=pathlib.Path(__file__).resolve().parent
+DATA=ROOT/'data'; DATA.mkdir(exist_ok=True)
+FEEDS={
+ 'BleepingComputer':'https://www.bleepingcomputer.com/feed/',
+ 'SANS Internet Storm Center':'https://isc.sans.edu/rssfeed.xml',
+ 'CISA Advisories':'https://www.cisa.gov/cybersecurity-advisories/all.xml',
+ 'The Hacker News':'https://thehackernews.com/feeds/posts/default?alt=rss',
+ 'SecurityWeek':'https://www.securityweek.com/feed/',
+ 'Dark Reading':'https://www.darkreading.com/rss.xml',
+ 'watchTowr Labs':'https://labs.watchtowr.com/rss/',
+ 'Rapid7':'https://www.rapid7.com/rss.xml',
+ 'Google Threat Intelligence':'https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/',
+ 'Help Net Security':'https://www.helpnetsecurity.com/feed/',
+ 'FortiGuard Labs':'https://feeds.fortinet.com/fortinet/blog/threat-research&x=1',
+ 'Fortinet PSIRT':'https://filestore.fortinet.com/fortiguard/rss/ir.xml',
 }
-HEADERS = {'User-Agent': 'RedWolfLabsThreatDashboard/4.0 (public-feed-reader)', 'Accept': 'application/rss+xml, application/xml, text/xml, */*'}
-
-
-def download(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=45) as resp:
-        return resp.read()
-
-
-def txt(node, tag):
-    return (node.findtext(tag) or '').strip()
-
-
-def collect_rss():
-    output = []
-    errors = {}
-    for source, url in FEEDS.items():
-        try:
-            root = ET.fromstring(download(url))
-            entries = root.findall('.//item')
-            if not entries:
-                raise ValueError('No RSS items found')
-            for item in entries[:35]:
-                title = txt(item, 'title')
-                link = txt(item, 'link')
-                if not link:
-                    link = txt(item, 'guid')
-                if not title or not link.startswith('https://'):
-                    continue
-                description = re.sub(r'<[^>]+>', ' ', txt(item, 'description'))
-                description = re.sub(r'\s+', ' ', description).strip()[:400]
-                output.append({'source': source, 'title': title[:250], 'url': link, 'published': txt(item, 'pubDate'), 'summary': description, 'cves': sorted(set(re.findall(r'CVE-\d{4}-\d{4,}', title + ' ' + description, re.I)))})
-            print(source, 'loaded', len(entries))
-        except Exception as exc:
-            errors[source] = str(exc)
-            print(source, 'unavailable:', exc)
-    path = DATA / 'intelligence_news.json'
-    if not output:
-        raise RuntimeError('No news sources loaded; previous data preserved')
-    path.write_text(json.dumps({'generatedAt': dt.datetime.now(dt.timezone.utc).isoformat(), 'items': output, 'errors': errors}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-
-
-def collect_epss():
-    nvd_path = DATA / 'nvd_recent.json'
-    if not nvd_path.exists():
-        print('NVD data not yet present; skipping EPSS enrichment')
-        return
-    nvd = json.loads(nvd_path.read_text(encoding='utf-8'))
-    cves = {v.get('id') for v in nvd.get('vulnerabilities', []) if v.get('id')}
-    kev_path = DATA / 'kev.json'
-    if kev_path.exists():
-        kev = json.loads(kev_path.read_text(encoding='utf-8'))
-        cves.update(v.get('cveID') for v in kev.get('vulnerabilities', []) if v.get('cveID'))
-    raw = download('https://epss.empiricalsecurity.com/epss_scores-current.csv.gz')
-    with gzip.GzipFile(fileobj=io.BytesIO(raw)) as zipped:
-        reader = csv.DictReader((line.decode('utf-8-sig') for line in zipped if not line.startswith(b'#')))
-        scores = {}
-        for row in reader:
-            if row.get('cve') in cves:
-                scores[row['cve']] = {'epss': float(row['epss']), 'percentile': float(row['percentile'])}
-    if not scores:
-        raise RuntimeError('No EPSS matches found; previous data preserved')
-    (DATA / 'epss.json').write_text(json.dumps({'generatedAt': dt.datetime.now(dt.timezone.utc).isoformat(), 'scores': scores}, separators=(',', ':')) + '\n', encoding='utf-8')
-    print('EPSS matched', len(scores), 'CVEs')
-
-
-if __name__ == '__main__':
-    failures = []
-    for fn in (collect_rss, collect_epss):
-        try:
-            fn()
-        except Exception as exc:
-            failures.append(str(exc))
-            print('ERROR:', exc)
-    if failures:
-        raise SystemExit('; '.join(failures))
+HEADERS={'User-Agent':'Mozilla/5.0 (compatible; RedWolfLabs/4.1; public-feed-reader)','Accept':'application/rss+xml,application/atom+xml,application/xml,text/xml,*/*'}
+def fetch(url):
+ with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=45) as r:return r.read()
+def field(node,name):
+ el=node.find(name)
+ return ''.join(el.itertext()).strip() if el is not None else ''
+def parse(source,url):
+ root=ET.fromstring(fetch(url)); items=[]
+ for el in root.findall('.//item'):
+  title=field(el,'title'); link=field(el,'link') or field(el,'guid'); summary=field(el,'description'); published=field(el,'pubDate')
+  items.append((title,link,summary,published))
+ if not items:
+  ns={'a':'http://www.w3.org/2005/Atom'}
+  for el in root.findall('.//a:entry',ns):
+   title=field(el,'{http://www.w3.org/2005/Atom}title'); summary=field(el,'{http://www.w3.org/2005/Atom}summary') or field(el,'{http://www.w3.org/2005/Atom}content')
+   published=field(el,'{http://www.w3.org/2005/Atom}published') or field(el,'{http://www.w3.org/2005/Atom}updated')
+   link=next((x.attrib.get('href','') for x in el.findall('a:link',ns) if x.attrib.get('rel','alternate')=='alternate'),'')
+   items.append((title,link,summary,published))
+ if not items:raise ValueError('No RSS/Atom entries')
+ output=[]
+ for title,link,summary,published in items[:35]:
+  if not title or not link.startswith('https://'):continue
+  summary=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',summary)).strip()[:400]
+  cves=sorted(set(re.findall(r'CVE-\d{4}-\d{4,}',title+' '+summary,re.I)))
+  output.append({'source':source,'title':title[:250],'url':link,'published':published,'summary':summary,'cves':cves})
+ if not output:raise ValueError('No usable HTTPS-linked entries')
+ return output
+def update_news():
+ output=[]; errors={}; counts={}
+ for source,url in FEEDS.items():
+  try:
+   records=parse(source,url);output.extend(records);counts[source]=len(records);print(source,len(records))
+  except Exception as e:errors[source]=str(e);print('Unavailable:',source,e)
+ if not output:raise RuntimeError('No usable news sources; existing snapshot preserved')
+ # Preserve records from temporarily unavailable sources where possible.
+ path=DATA/'intelligence_news.json'
+ if path.exists():
+  try:
+   previous=json.loads(path.read_text(encoding='utf-8'))
+   for item in previous.get('items',[]):
+    if item.get('source') in errors:output.append(item)
+  except Exception:pass
+ seen=set();unique=[]
+ for item in output:
+  key=item['url'].rstrip('/')
+  if key not in seen:seen.add(key);unique.append(item)
+ path.write_text(json.dumps({'generatedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'items':unique,'sourceCounts':counts,'errors':errors},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+def update_epss():
+ nvd_path=DATA/'nvd_recent.json'
+ if not nvd_path.exists():print('No NVD snapshot; skipping EPSS');return
+ nvd=json.loads(nvd_path.read_text(encoding='utf-8'));ids={v.get('id') for v in nvd.get('vulnerabilities',[]) if v.get('id')}
+ kev_path=DATA/'kev.json'
+ if kev_path.exists():
+  kev=json.loads(kev_path.read_text(encoding='utf-8'));ids.update(v.get('cveID') for v in kev.get('vulnerabilities',[]) if v.get('cveID'))
+ raw=fetch('https://epss.empiricalsecurity.com/epss_scores-current.csv.gz');scores={}
+ with gzip.GzipFile(fileobj=io.BytesIO(raw)) as z:
+  reader=csv.DictReader((line.decode('utf-8-sig') for line in z if not line.startswith(b'#')))
+  for row in reader:
+   if row.get('cve') in ids:scores[row['cve']]={'epss':float(row['epss']),'percentile':float(row['percentile'])}
+ if not scores:raise RuntimeError('No matching EPSS scores; prior snapshot preserved')
+ (DATA/'epss.json').write_text(json.dumps({'generatedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'scores':scores},separators=(',',':'))+'\n',encoding='utf-8')
+if __name__=='__main__':
+ failures=[]
+ for fn in (update_news,update_epss):
+  try:fn()
+  except Exception as e:failures.append(str(e));print('ERROR',e)
+ if failures:raise SystemExit('; '.join(failures))
