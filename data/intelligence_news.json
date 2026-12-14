@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-14T19:30:46.453322+00:00",
+  "generatedAt": "2026-12-14T22:13:47.450312+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "published": "Mon, 14 Dec 2026 16:56:54 -0500",
+      "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Official Windows Mailbird installer compromised to push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "published": "Mon, 14 Dec 2026 15:59:49 -0500",
+      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "published": "Mon, 14 Dec 2026 14:32:22 -0500",
+      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
@@ -95,30 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "published": "Fri, 11 Dec 2026 15:16:48 -0500",
       "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "published": "Fri, 11 Dec 2026 14:28:28 -0500",
-      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "published": "Fri, 11 Dec 2026 13:20:25 -0500",
-      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "published": "Fri, 11 Dec 2026 12:48:35 -0500",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
       "cves": []
     },
     {
@@ -903,6 +903,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "published": "Mon, 14 Dec 2026 20:49:59 GMT",
+      "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
       "published": "Mon, 14 Dec 2026 15:33:19 GMT",
@@ -1173,14 +1181,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
       "published": "Thu, 03 Dec 2026 20:50:06 GMT",
       "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-      "published": "Thu, 03 Dec 2026 09:00:00 GMT",
-      "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
       "cves": []
     },
     {
