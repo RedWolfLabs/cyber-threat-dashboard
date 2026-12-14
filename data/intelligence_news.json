@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:46:43.603196+00:00",
+  "generatedAt": "2026-12-14T04:55:05.201777+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33620",
+      "published": "Mon, 14 Dec 2026 02:00:02 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
       "url": "https://isc.sans.edu/diary/rss/33618",
       "published": "Sun, 13 Dec 2026 15:02:32 GMT",
@@ -195,14 +203,6 @@
       "url": "https://isc.sans.edu/diary/rss/33592",
       "published": "Wed, 09 Dec 2026 18:20:17 GMT",
       "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33594",
-      "published": "Wed, 09 Dec 2026 18:12:08 GMT",
-      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd;",
       "cves": []
     },
     {
