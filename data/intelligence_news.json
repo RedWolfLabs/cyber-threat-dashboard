@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-14T08:26:15.094838+00:00",
+  "generatedAt": "2026-12-14T10:58:52.593527+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "published": "Mon, 14 Dec 2026 05:40:07 -0500",
+      "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "published": "Mon, 14 Dec 2026 03:44:29 -0500",
+      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
       "published": "Fri, 11 Dec 2026 04:34:17 -0500",
       "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "published": "Fri, 11 Dec 2026 03:23:15 -0500",
-      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "published": "Fri, 11 Dec 2026 02:04:46 -0500",
-      "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
       "cves": []
     },
     {
@@ -529,6 +529,43 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "published": "Mon, 14 Dec 2026 15:33:00 +0530",
+      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "published": "Mon, 14 Dec 2026 14:58:23 +0530",
+      "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "published": "Mon, 14 Dec 2026 13:27:25 +0530",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+      "cves": [
+        "CVE-2026-140097"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "published": "Mon, 14 Dec 2026 13:18:35 +0530",
+      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
       "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
       "published": "Sun, 13 Dec 2026 11:44:43 +0530",
@@ -794,37 +831,19 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-      "published": "Wed, 09 Dec 2026 17:00:00 +0530",
-      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+      "source": "SecurityWeek",
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "published": "Mon, 14 Dec 2026 09:26:25 +0000",
+      "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "published": "Wed, 09 Dec 2026 16:56:24 +0530",
-      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-      "published": "Wed, 09 Dec 2026 16:37:42 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-      "published": "Wed, 09 Dec 2026 12:34:21 +0530",
-      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+      "source": "SecurityWeek",
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "published": "Mon, 14 Dec 2026 09:02:47 +0000",
+      "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -892,22 +911,6 @@
       "cves": [
         "CVE-2026-0342"
       ]
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-      "published": "Fri, 11 Dec 2026 09:33:14 +0000",
-      "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel&#8217;s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-      "published": "Fri, 11 Dec 2026 08:56:38 +0000",
-      "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
-      "cves": []
     },
     {
       "source": "Dark Reading",
@@ -1685,6 +1688,14 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
+      "published": "Mon, 14 Dec 2026 10:05:56 +0000",
+      "summary": "The UK&#8217;s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country&#8217;s national fusion energy research laboratory and leads the development of fusion as a sustainable energy source. &#8220;We can confirm that following a cyber security incident, ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
       "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
       "published": "Mon, 14 Dec 2026 08:10:25 +0000",
@@ -1753,14 +1764,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
       "published": "Fri, 11 Dec 2026 12:38:00 +0000",
       "summary": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team&#8217;s own infrastructure, and Grafana Gavel-1, a family of decision models that’s optimized to read AI agent conversations and judge whether the agent did what the user asked. Teams want agents t",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Sembi ASPM scans code and config files for exposed credentials",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
-      "published": "Fri, 11 Dec 2026 12:22:50 +0000",
-      "summary": "Sembi has announced Sembi ASPM, powered by Kiuwan, a new application security posture management platform. Adding to findings from Kiuwan&#8217;s existing static application security testing (SAST) and software composition analysis (SCA) solutions with a new Secrets Scanning capability, the platform provides software development and security teams with an additional view of exposed credentials to ",
       "cves": []
     },
     {
@@ -1841,6 +1844,14 @@
       "url": "https://feeds.fortinet.com/~/967797734/0/fortinet/blog/threat-research~MultiFunctional-Linux-Botnet-EvoooBot",
       "published": "Thu, 13 Aug 2026 13:00:00 +0000",
       "summary": "FortiGuard Labs analyzes Evooo1Bot, a modular Linux botnet targeting internet-facing devices with DDoS, SSH attacks, CVE exploits, and SOCKS relays",
+      "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "Path confusion vulnerability in GUI",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-14 00:00:00",
       "cves": []
     },
     {
@@ -1947,14 +1958,6 @@
       "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-289",
       "published": "Wed, 09 Dec 2026 00:00:00 -0700",
       "summary": "CVSSv3 Score: 5.0 Multiple Out-of-Bound Write vulnerabilities [CWE-787] in FortiOS may allow an unauthenticated attacker to crash the CAPWAP daemon via crafted UDP packets. Revised on 2026-12-09 00:00:00",
-      "cves": []
-    },
-    {
-      "source": "Fortinet PSIRT",
-      "title": "Path confusion vulnerability in GUI",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
-      "published": "Wed, 09 Dec 2026 00:00:00 -0700",
-      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00",
       "cves": []
     },
     {
