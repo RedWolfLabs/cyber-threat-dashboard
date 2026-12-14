@@ -1,0 +1,52 @@
+/* RedWolf Labs 6.2.1: AI Risk Register layout maintenance patch.
+   Loaded after soc.html's embedded styles to override generic input flex rules. */
+#ai .grid2 > .panel { min-width: 0; }
+#ai .fields61 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+#ai .fields61 label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  width: 100%;
+  font-size: 12px;
+  color: #b7c8df;
+}
+#ai .fields61 input,
+#ai .fields61 select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0;
+  flex: none;
+  box-sizing: border-box;
+}
+#ai label.label {
+  display: block;
+  width: 100%;
+  margin: 16px 0 7px;
+  line-height: 1.5;
+}
+#ai #aiScenario,
+#ai #aiEvidence {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  flex: none;
+  box-sizing: border-box;
+  margin: 0 0 12px;
+}
+#ai .actions61 { clear: both; }
+#ai .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1000px) {
+  #ai .fields61 { grid-template-columns: 1fr; }
+}
+@media (max-width: 800px) {
+  #ai .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
