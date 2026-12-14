@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:55:05.201777+00:00",
+  "generatedAt": "2026-12-14T08:26:15.094838+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+      "url": "https://isc.sans.edu/diary/rss/33622",
+      "published": "Mon, 14 Dec 2026 06:30:32 GMT",
+      "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
       "url": "https://isc.sans.edu/diary/rss/33620",
       "published": "Mon, 14 Dec 2026 02:00:02 GMT",
@@ -195,14 +203,6 @@
       "url": "https://isc.sans.edu/diary/rss/33598",
       "published": "Thu, 10 Dec 2026 10:35:11 GMT",
       "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "url": "https://isc.sans.edu/diary/rss/33592",
-      "published": "Wed, 09 Dec 2026 18:20:17 GMT",
-      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
       "cves": []
     },
     {
@@ -1685,6 +1685,54 @@
     },
     {
       "source": "Help Net Security",
+      "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+      "published": "Mon, 14 Dec 2026 08:10:25 +0000",
+      "summary": "LiteLLM has raised $24.7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon. The funding comes as LiteLLM looks to expand its role in enterprise AI infrastructure, helping platform teams manage increasingly complex AI ecosystems. LiteLLM CEO Krrish Dholakia said he and CTO Ishaan Jaffer started the project in 2023 w",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "AiSOC: Open-source AI security operations center",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
+      "published": "Mon, 14 Dec 2026 07:00:23 +0000",
+      "summary": "AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules. It groups related alerts into incidents and hands each incident to an AI age",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Digital identity bribery is possible with EU wallet credentials, researchers show",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
+      "published": "Mon, 14 Dec 2026 06:30:18 +0000",
+      "summary": "Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other. The people exposed are wallet hol",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Job seekers hesitate to ask the questions that could protect them from scams",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
+      "published": "Mon, 14 Dec 2026 06:00:07 +0000",
+      "summary": "Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job Search Guide. The FBI&#8217;s Internet Crime Complaint Center (IC3), which collects reports of online fraud, received employment scam complaints in 2025 with reported losses in the hundreds of millions of dollars. The Better ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Product showcase: Trustd Mobile monitors network risks and device security",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
+      "published": "Mon, 14 Dec 2026 05:30:41 +0000",
+      "summary": "Trustd Mobile Security is an iOS security app that combines device security checks, Wi-Fi threat detection, and malicious website blocking. It is available for personal and business use. Getting started When I opened the app, Trustd asked whether I was connecting to an organization. Business users can connect through an organization link or sign in with Microsoft. I selected the personal use optio",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Healthcare’s median ransom payment hits $1.5 million",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
+      "published": "Mon, 14 Dec 2026 05:00:12 +0000",
+      "summary": "Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos’s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders whose organizations had experienced ransomware attacks in the previous year. “Identity-based vectors, including malicious ema",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
       "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
       "published": "Sun, 13 Dec 2026 09:00:12 +0000",
@@ -1713,56 +1761,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/",
       "published": "Fri, 11 Dec 2026 12:22:50 +0000",
       "summary": "Sembi has announced Sembi ASPM, powered by Kiuwan, a new application security posture management platform. Adding to findings from Kiuwan&#8217;s existing static application security testing (SAST) and software composition analysis (SCA) solutions with a new Secrets Scanning capability, the platform provides software development and security teams with an additional view of exposed credentials to ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/",
-      "published": "Fri, 11 Dec 2026 12:13:38 +0000",
-      "summary": "TuxCare has announced the launch of TuxCare Pulse, a web workspace that works with the TuxCare command-line tool (CLI). The CLI scans a project&#8217;s open source dependencies once and sends the list of packages and versions to Pulse. Pulse keeps that scan, checks it against every new vulnerability, and shows how to fix each finding on the version the team already runs. Most dependency scanners r",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
-      "published": "Fri, 11 Dec 2026 10:30:49 +0000",
-      "summary": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access re",
-      "cves": [
-        "CVE-2026-105519"
-      ]
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
-      "published": "Fri, 11 Dec 2026 09:32:40 +0000",
-      "summary": "Microsoft Entra resource policy lets organizations block certain identity configuration changes before they take effect, including the accidental deletion of an active Conditional Access policy. The feature is in preview. Source: Microsoft How Entra evaluates configuration changes Part of Microsoft Entra Tenant Governance, resource policy evaluates matching Microsoft Graph requests against rules a",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
-      "published": "Fri, 11 Dec 2026 07:30:11 +0000",
-      "summary": "Stolen passwords and API keys would expire within minutes during an attack under VERIMORPH, a proposed security framework that shortens the life of secrets as the threat level climbs. VERIMORPH architecture (Source: Research paper) &#8220;A secret that never changes gives the attacker unlimited time; a system that reacts only after an alert gives the attacker a head start,&#8221; wrote Dr. Isuru S",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "AI cyberattacks are getting cheaper, and security spending has to change",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/eyal-sela-gambit-security-ai-cyberattacks/",
-      "published": "Fri, 11 Dec 2026 06:30:39 +0000",
-      "summary": "In this interview with Help Net Security, Eyal Sela, Director of Threat Intelligence at Gambit Security, explains what changes for security teams as AI makes attacks cheaper and faster. He says defenders should focus on malicious behavior instead of specific tools, rank vulnerabilities by exploitability and business impact, and cut standing privileges. He also covers how CISOs can talk to boards a",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
-      "published": "Fri, 11 Dec 2026 06:00:11 +0000",
-      "summary": "AI agents with access to production systems write code, move data and take actions. A single misstep can expose customer data or disrupt financial systems before anyone notices, according to Harness’ The State of AI Agent Security 2026 report. Agents are overstepping their boundaries Forty-one percent of organizations run more than 1,000 agents in production. Eighty-one percent experienced an agen",
       "cves": []
     },
     {
