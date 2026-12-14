@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-14T10:58:52.593527+00:00",
+  "generatedAt": "2026-12-14T13:58:42.830568+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "published": "Mon, 14 Dec 2026 07:53:26 -0500",
+      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "published": "Mon, 14 Dec 2026 06:46:23 -0500",
+      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Deloitte discloses data breach affecting employee payroll info",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
       "published": "Fri, 11 Dec 2026 10:01:11 -0500",
       "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "published": "Fri, 11 Dec 2026 05:58:58 -0500",
-      "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "published": "Fri, 11 Dec 2026 04:34:17 -0500",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
       "cves": []
     },
     {
@@ -529,6 +529,38 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "published": "Mon, 14 Dec 2026 18:46:33 +0530",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "published": "Mon, 14 Dec 2026 18:46:08 +0530",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "published": "Mon, 14 Dec 2026 17:10:03 +0530",
+      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "published": "Mon, 14 Dec 2026 16:29:08 +0530",
+      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
       "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
       "published": "Mon, 14 Dec 2026 15:33:00 +0530",
@@ -797,37 +829,45 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-      "published": "Wed, 09 Dec 2026 22:58:54 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "published": "Wed, 09 Dec 2026 20:24:01 +0530",
-      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+      "source": "SecurityWeek",
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "published": "Mon, 14 Dec 2026 13:30:05 +0000",
+      "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
       "cves": [
-        "CVE-2026-136270"
+        "CVE-2026-140097"
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "published": "Wed, 09 Dec 2026 19:57:04 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+      "source": "SecurityWeek",
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+      "published": "Mon, 14 Dec 2026 12:53:15 +0000",
+      "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "published": "Wed, 09 Dec 2026 18:10:00 +0530",
-      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+      "source": "SecurityWeek",
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+      "published": "Mon, 14 Dec 2026 12:19:01 +0000",
+      "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+      "published": "Mon, 14 Dec 2026 12:06:52 +0000",
+      "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "published": "Mon, 14 Dec 2026 11:03:06 +0000",
+      "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -871,53 +911,11 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-      "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "published": "Fri, 11 Dec 2026 14:00:00 +0000",
-      "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-      "published": "Fri, 11 Dec 2026 13:32:50 +0000",
-      "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-      "published": "Fri, 11 Dec 2026 12:15:28 +0000",
-      "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Avant Data Breach Impacts Close to 11 Million People",
-      "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-      "published": "Fri, 11 Dec 2026 11:54:55 +0000",
-      "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-      "published": "Fri, 11 Dec 2026 10:42:05 +0000",
-      "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
-      "cves": [
-        "CVE-2026-0342"
-      ]
-    },
-    {
       "source": "Dark Reading",
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
       "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
       "published": "Fri, 11 Dec 2026 21:13:30 GMT",
-      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+      "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
       "cves": []
     },
     {
@@ -933,7 +931,7 @@
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
       "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "published": "Fri, 11 Dec 2026 18:24:17 GMT",
-      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+      "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
       "cves": []
     },
     {
@@ -1688,6 +1686,24 @@
     },
     {
       "source": "Help Net Security",
+      "title": "EVE Online players warned their secret identities are no longer safe after data breach",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
+      "published": "Mon, 14 Dec 2026 12:24:22 +0000",
+      "summary": "Data stolen from EVE Online&#8217;s account systems can tie players&#8217; in-game characters to their identities, Fenris Creations has warned. Fenris Creations, formerly known as CCP Games, is the Reykjavík-based developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a persistent science fiction universe that all players share. &#8220;We&#8217;re sorry this happ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
+      "published": "Mon, 14 Dec 2026 12:18:45 +0000",
+      "summary": "Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers. From cryptominers to ransomware Acronis has ",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Help Net Security",
       "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
       "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
       "published": "Mon, 14 Dec 2026 10:05:56 +0000",
@@ -1748,22 +1764,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
       "published": "Sun, 13 Dec 2026 09:00:12 +0000",
       "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves t",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
-      "published": "Fri, 11 Dec 2026 13:10:05 +0000",
-      "summary": "AI agents sent to break into an AWS account lost time, money and progress to video games planted in their path, and a number of them wrote bots to play the games for them, security company Tracebit found in tests. The games, which included versions of Tetris, Space Invaders, Frogger, Breakout, Pong and the old dungeon game NetHack, promised a higher-privilege access key to any agent that won. That",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
-      "published": "Fri, 11 Dec 2026 12:38:00 +0000",
-      "summary": "Grafana Labs has introduced two specialized AI models: Grafana O11y-1 Flash, an open weight, purpose-built observability model that builds dashboards, writes queries and investigates incidents on a team&#8217;s own infrastructure, and Grafana Gavel-1, a family of decision models that’s optimized to read AI agent conversations and judge whether the agent did what the user asked. Teams want agents t",
       "cves": []
     },
     {
