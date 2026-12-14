@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-14T13:58:42.830568+00:00",
+  "generatedAt": "2026-12-14T16:45:47.452095+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "published": "Mon, 14 Dec 2026 11:36:17 -0500",
+      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "published": "Mon, 14 Dec 2026 10:01:11 -0500",
+      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "published": "Mon, 14 Dec 2026 09:04:56 -0500",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Microsoft: Windows Server 2016 reaches end of support next month",
@@ -95,30 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
       "published": "Fri, 11 Dec 2026 12:48:35 -0500",
       "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "published": "Fri, 11 Dec 2026 12:30:58 -0500",
-      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "published": "Fri, 11 Dec 2026 12:09:20 -0500",
-      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "published": "Fri, 11 Dec 2026 10:01:11 -0500",
-      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
       "cves": []
     },
     {
@@ -830,6 +830,22 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+      "published": "Mon, 14 Dec 2026 14:27:10 +0000",
+      "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+      "published": "Mon, 14 Dec 2026 14:20:20 +0000",
+      "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
       "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
       "published": "Mon, 14 Dec 2026 13:30:05 +0000",
@@ -872,6 +888,14 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+      "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+      "published": "Mon, 14 Dec 2026 11:00:00 +0000",
+      "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
       "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
       "published": "Mon, 14 Dec 2026 09:26:25 +0000",
@@ -887,27 +911,11 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-      "published": "Sat, 12 Dec 2026 10:06:50 +0000",
-      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-      "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-      "published": "Fri, 11 Dec 2026 15:25:18 +0000",
-      "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-      "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-      "published": "Fri, 11 Dec 2026 14:15:00 +0000",
-      "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "published": "Mon, 14 Dec 2026 15:33:19 GMT",
+      "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
       "cves": []
     },
     {
@@ -1182,14 +1190,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
       "published": "Thu, 03 Dec 2026 09:00:00 GMT",
       "summary": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-      "published": "Wed, 02 Dec 2026 21:57:23 GMT",
-      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
       "cves": []
     },
     {
@@ -1686,6 +1686,38 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
+      "published": "Mon, 14 Dec 2026 14:51:36 +0000",
+      "summary": "Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday. Seizure notice (Source: Europol) The 9 December operation seized or disrupted over 300 servers and domains and led to the arrest in Romania of a suspect who allegedly provided ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
+      "published": "Mon, 14 Dec 2026 14:32:29 +0000",
+      "summary": "RSA has announced that RSA ID Plus Sovereign will be generally available in January 2027. The new deployment option will enable organizations to run the complete RSA ID Plus identity and access management platform in their own private cloud, data center or air-gapped network, operated by their people and governed by their own laws. At general availability, the solution will align with NIST’s curre",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+      "published": "Mon, 14 Dec 2026 14:12:50 +0000",
+      "summary": "PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization&#8217;s security data, then checks the results. The platform helps investigators reconstruct how attackers got in, how long they stayed, which systems they reached an",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
+      "published": "Mon, 14 Dec 2026 14:12:04 +0000",
+      "summary": "Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers. What happened? In a sample data breach notification letter dated December 11 and filed with the California Attorney General&#8217;s office, the firm says an unauthorized third party got into &#8220;certain internal data relating ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "EVE Online players warned their secret identities are no longer safe after data breach",
       "url": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
       "published": "Mon, 14 Dec 2026 12:24:22 +0000",
@@ -1732,38 +1764,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
       "published": "Mon, 14 Dec 2026 06:30:18 +0000",
       "summary": "Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other. The people exposed are wallet hol",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Job seekers hesitate to ask the questions that could protect them from scams",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/job-seekers-scams-linkedin-survey/",
-      "published": "Mon, 14 Dec 2026 06:00:07 +0000",
-      "summary": "Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job Search Guide. The FBI&#8217;s Internet Crime Complaint Center (IC3), which collects reports of online fraud, received employment scam complaints in 2025 with reported losses in the hundreds of millions of dollars. The Better ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Product showcase: Trustd Mobile monitors network risks and device security",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/product-showcase-trustd-mobile/",
-      "published": "Mon, 14 Dec 2026 05:30:41 +0000",
-      "summary": "Trustd Mobile Security is an iOS security app that combines device security checks, Wi-Fi threat detection, and malicious website blocking. It is available for personal and business use. Getting started When I opened the app, Trustd asked whether I was connecting to an organization. Business users can connect through an organization link or sign in with Microsoft. I selected the personal use optio",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Healthcare’s median ransom payment hits $1.5 million",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
-      "published": "Mon, 14 Dec 2026 05:00:12 +0000",
-      "summary": "Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos’s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders whose organizations had experienced ransomware attacks in the previous year. “Identity-based vectors, including malicious ema",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
-      "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
-      "published": "Sun, 13 Dec 2026 09:00:12 +0000",
-      "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves t",
       "cves": []
     },
     {
@@ -1853,6 +1853,16 @@
       "published": "Wed, 09 Dec 2026 00:00:00 -0700",
       "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-14 00:00:00",
       "cves": []
+    },
+    {
+      "source": "Fortinet PSIRT",
+      "title": "SSHole password authentication bypass (CVE-2026-123158)",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+      "published": "Mon, 14 Dec 2026 00:00:00 -0700",
+      "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is A",
+      "cves": [
+        "CVE-2026-123158"
+      ]
     },
     {
       "source": "Fortinet PSIRT",
@@ -2134,14 +2144,6 @@
       "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-271",
       "published": "Tue, 10 Nov 2026 00:00:00 -0700",
       "summary": "CVSSv3 Score: 9.0 A Use of Hard-coded Password [CWE-259] vulnerability in FortiAuthenticator may allow an unauthenticated attacker to bypass credential validation in certain circumstances outside of the attacker's control and gain unauthorized access. Revised on 2026-11-10 00:00:00",
-      "cves": []
-    },
-    {
-      "source": "Fortinet PSIRT",
-      "title": "Authentication bypass by primary weakness",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-267",
-      "published": "Tue, 10 Nov 2026 00:00:00 -0700",
-      "summary": "CVSSv3 Score: 9.3 An Authentication Bypass by Primary Weakness vulnerability [cwe-305] in FortiOS and FortiSASE ospf daemon may allow an unauthenticated attacker to broadcast LSA via specially crafted request Revised on 2026-11-10 00:00:00",
       "cves": []
     }
   ],
