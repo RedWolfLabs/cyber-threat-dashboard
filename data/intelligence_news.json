@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:44:54.056949+00:00",
+  "generatedAt": "2026-12-15T04:43:21.063502+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33624",
+      "published": "Tue, 15 Dec 2026 02:00:03 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
       "url": "https://isc.sans.edu/diary/rss/33622",
       "published": "Mon, 14 Dec 2026 06:30:32 GMT",
@@ -196,14 +204,6 @@
       "cves": [
         "CVE-2026-142748"
       ]
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33598",
-      "published": "Thu, 10 Dec 2026 10:35:11 GMT",
-      "summary": "",
-      "cves": []
     },
     {
       "source": "CISA Advisories",
