@@ -1,0 +1,9 @@
+.cis-overview-label{cursor:pointer;border:1px solid transparent;transition:background .15s,border-color .15s}
+.cis-overview-label:hover,.cis-overview-label:focus-visible,.cis-overview-selected{background:#28466a;border-color:#7cb3ef!important;outline:none}
+.cis-overview-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.cis-overview-card{background:#1e3855;border:1px solid #426384;border-radius:10px;padding:13px;display:flex;flex-direction:column;gap:7px}
+.cis-overview-card strong{font-size:13px}.cis-overview-score{font-size:23px;font-weight:800;color:#dceeff}.cis-overview-card small{font-size:11px;color:#bad0e8}
+.cis-overview-scroll{overflow-x:auto}.cis-overview-table{width:100%;border-collapse:collapse;min-width:680px}
+.cis-overview-table th,.cis-overview-table td{border-bottom:1px solid #38516d;text-align:left;padding:10px;font-size:12px;vertical-align:top}
+.cis-overview-table th{color:#d5e6fa}.cis-overview-table td{color:#c0d4eb}
+@media(max-width:600px){.cis-overview-cards{grid-template-columns:1fr}}
