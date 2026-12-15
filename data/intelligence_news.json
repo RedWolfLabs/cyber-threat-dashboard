@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-15T04:43:21.063502+00:00",
+  "generatedAt": "2026-12-15T07:59:44.188870+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "published": "Tue, 15 Dec 2026 02:29:12 -0500",
+      "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
       "published": "Sat, 12 Dec 2026 09:10:19 -0500",
       "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "published": "Fri, 11 Dec 2026 15:16:48 -0500",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
       "cves": []
     },
     {
@@ -527,7 +527,7 @@
       "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
       "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
       "published": "Mon, 14 Dec 2026 22:31:55 +0530",
-      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
       "cves": []
     },
     {
@@ -1677,6 +1677,62 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Fig wants to make SecOps as Code the new standard for cybersecurity engineering",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code/",
+      "published": "Tue, 15 Dec 2026 07:42:35 +0000",
+      "summary": "Cybersecurity investments are often measured by the tools an organization deploys, the threats it detects, and the incidents it manages to prevent. But there is another factor that can determine whether those investments actually deliver results: the reliability of the infrastructure connecting everything together. A detection platform might be configured correctly, a data pipeline might appear op",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/",
+      "published": "Tue, 15 Dec 2026 07:30:30 +0000",
+      "summary": "In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn&#8217;t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "The critical need to update open-source security defenses",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/",
+      "published": "Tue, 15 Dec 2026 07:00:42 +0000",
+      "summary": "Today, nearly 85% of all enterprise software is open source, and that also means most software risk lies outside any single organization&#8217;s direct control. For years, expert-level skill and weeks of focused effort were needed to find a serious vulnerability in a project widely using open-source. Now today, AI technology scans open-source projects and can discover multiple vulnerabilities, inc",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/",
+      "published": "Tue, 15 Dec 2026 06:30:23 +0000",
+      "summary": "Vigilo is CERT-EU&#8217;s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove. Vigilo works in two modes. In white-box mode you hand over the source code. A team of agents reads it, confirms each bug against a running copy of the application, and writes a fi",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "AI’s benefits in cybersecurity depend on your rank",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/isc2-cybersecurity-job-outlook-report/",
+      "published": "Tue, 15 Dec 2026 06:00:29 +0000",
+      "summary": "Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide. Staffing cuts raise concerns about breach risk 71% of respondents believe that cutting cybersecurity staff signific",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Half of GitHub’s popular new hacking tools are built to use or break AI",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/hack-the-box-offensive-security-research-trends-report/",
+      "published": "Tue, 15 Dec 2026 05:30:40 +0000",
+      "summary": "Hack The Box researchers analyzed 6,055 cybersecurity research publications from 646 sources and found that supply chain compromise was the most studied attack technique in the first 10 months of 2026, followed by phishing. Exploitation of public-facing applications was the fastest-growing research topic, accounting for 22.8% of offensive security research in October, up from 8.8% in the first hal",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Cybersecurity jobs available right now: December 15, 2026",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/cybersecurity-jobs-available-right-now-december-15-2026/",
+      "published": "Tue, 15 Dec 2026 05:00:54 +0000",
+      "summary": "Cloud Security Engineer Quantum Systems &#124; Germany &#124; On-site &#8211; View job details As a Cloud Security Engineer, you will assess cloud architectures, review infrastructure changes and validate security before deployment. You will conduct red and purple team exercises, maintain security monitoring and improve threat detection. You will lead incident response, investigations and forensic",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Police disrupt over 300 servers and domains used by Akira ransomware",
       "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
       "published": "Mon, 14 Dec 2026 14:51:36 +0000",
@@ -1697,64 +1753,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
       "published": "Mon, 14 Dec 2026 14:12:50 +0000",
       "summary": "PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization&#8217;s security data, then checks the results. The platform helps investigators reconstruct how attackers got in, how long they stayed, which systems they reached an",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Deloitte breach exposes employees’ bank account numbers, compensation details",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
-      "published": "Mon, 14 Dec 2026 14:12:04 +0000",
-      "summary": "Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers. What happened? In a sample data breach notification letter dated December 11 and filed with the California Attorney General&#8217;s office, the firm says an unauthorized third party got into &#8220;certain internal data relating ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "EVE Online players warned their secret identities are no longer safe after data breach",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/",
-      "published": "Mon, 14 Dec 2026 12:24:22 +0000",
-      "summary": "Data stolen from EVE Online&#8217;s account systems can tie players&#8217; in-game characters to their identities, Fenris Creations has warned. Fenris Creations, formerly known as CCP Games, is the Reykjavík-based developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a persistent science fiction universe that all players share. &#8220;We&#8217;re sorry this happ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/",
-      "published": "Mon, 14 Dec 2026 12:18:45 +0000",
-      "summary": "Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also says its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers. From cryptominers to ransomware Acronis has ",
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/",
-      "published": "Mon, 14 Dec 2026 10:05:56 +0000",
-      "summary": "The UK&#8217;s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country&#8217;s national fusion energy research laboratory and leads the development of fusion as a sustainable energy source. &#8220;We can confirm that following a cyber security incident, ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
-      "published": "Mon, 14 Dec 2026 08:10:25 +0000",
-      "summary": "LiteLLM has raised $24.7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon. The funding comes as LiteLLM looks to expand its role in enterprise AI infrastructure, helping platform teams manage increasingly complex AI ecosystems. LiteLLM CEO Krrish Dholakia said he and CTO Ishaan Jaffer started the project in 2023 w",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "AiSOC: Open-source AI security operations center",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
-      "published": "Mon, 14 Dec 2026 07:00:23 +0000",
-      "summary": "AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules. It groups related alerts into incidents and hands each incident to an AI age",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Digital identity bribery is possible with EU wallet credentials, researchers show",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
-      "published": "Mon, 14 Dec 2026 06:30:18 +0000",
-      "summary": "Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other. The people exposed are wallet hol",
       "cves": []
     },
     {
