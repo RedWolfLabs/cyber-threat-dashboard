@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-15T19:29:59.899328+00:00",
+  "generatedAt": "2026-12-15T22:23:20.223413+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "published": "Tue, 15 Dec 2026 15:53:52 -0500",
+      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "published": "Tue, 15 Dec 2026 15:00:03 -0500",
+      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
@@ -105,22 +121,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
       "published": "Mon, 14 Dec 2026 10:01:11 -0500",
       "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "published": "Mon, 14 Dec 2026 09:04:56 -0500",
-      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "published": "Mon, 14 Dec 2026 07:53:26 -0500",
-      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
       "cves": []
     },
     {
@@ -872,6 +872,22 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "published": "Tue, 15 Dec 2026 22:06:45 GMT",
+      "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "published": "Tue, 15 Dec 2026 21:06:58 GMT",
+      "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
       "published": "Tue, 15 Dec 2026 17:46:26 GMT",
@@ -1134,22 +1150,6 @@
       "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
       "published": "Thu, 03 Dec 2026 22:51:31 GMT",
       "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-      "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-      "published": "Thu, 03 Dec 2026 22:27:31 GMT",
-      "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-      "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-      "published": "Thu, 03 Dec 2026 21:47:22 GMT",
-      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
       "cves": []
     },
     {
