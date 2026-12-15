@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-15T07:59:44.188870+00:00",
+  "generatedAt": "2026-12-15T10:51:59.284009+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "published": "Tue, 15 Dec 2026 04:54:27 -0500",
+      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "published": "Tue, 15 Dec 2026 03:55:30 -0500",
+      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "published": "Tue, 15 Dec 2026 03:47:51 -0500",
+      "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Barnes & Noble discloses data breach exposing customer info",
@@ -95,30 +121,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
       "published": "Sun, 13 Dec 2026 10:26:13 -0500",
       "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "published": "Sat, 12 Dec 2026 12:50:56 -0500",
-      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "published": "Sat, 12 Dec 2026 10:16:54 -0500",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "published": "Sat, 12 Dec 2026 09:10:19 -0500",
-      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
       "cves": []
     },
     {
@@ -524,6 +526,24 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "published": "Tue, 15 Dec 2026 14:57:30 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "published": "Tue, 15 Dec 2026 14:16:42 +0530",
+      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
       "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
       "published": "Mon, 14 Dec 2026 22:31:55 +0530",
@@ -804,19 +824,11 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-      "published": "Thu, 10 Dec 2026 16:15:54 +0530",
-      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "published": "Thu, 10 Dec 2026 12:57:01 +0530",
-      "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
+      "source": "SecurityWeek",
+      "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+      "published": "Tue, 15 Dec 2026 07:56:38 +0000",
+      "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -891,14 +903,6 @@
       "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
       "published": "Mon, 14 Dec 2026 09:26:25 +0000",
       "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Five European Airlines Disclose Customer Data Breaches",
-      "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
-      "published": "Mon, 14 Dec 2026 09:02:47 +0000",
-      "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -1677,6 +1681,22 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Malware slipped into official Mailbird installers and updates for Windows",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
+      "published": "Tue, 15 Dec 2026 10:38:47 +0000",
+      "summary": "Some copies of the Windows installer and in-app update for Mailbird Next version 4.38.2 carried malware that could give an attacker access to infected computers. Mailbird is a desktop email client that lets people read and send email from several accounts in one inbox, similar to Mozilla Thunderbird and Microsoft Outlook. &#8220;Windows x64 installation and update packages distributed as version 4",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Apple 27.3 updates expand Siri AI’s reach into personal data",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/",
+      "published": "Tue, 15 Dec 2026 10:06:47 +0000",
+      "summary": "Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data. Siri AI can now perform more complex tasks across Apple apps, including Calendar, Messages, Mail, Safari, Ph",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Fig wants to make SecOps as Code the new standard for cybersecurity engineering",
       "url": "https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code/",
       "published": "Tue, 15 Dec 2026 07:42:35 +0000",
@@ -1737,22 +1757,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
       "published": "Mon, 14 Dec 2026 14:51:36 +0000",
       "summary": "Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday. Seizure notice (Source: Europol) The 9 December operation seized or disrupted over 300 servers and domains and led to the arrest in Romania of a suspect who allegedly provided ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
-      "published": "Mon, 14 Dec 2026 14:32:29 +0000",
-      "summary": "RSA has announced that RSA ID Plus Sovereign will be generally available in January 2027. The new deployment option will enable organizations to run the complete RSA ID Plus identity and access management platform in their own private cloud, data center or air-gapped network, operated by their people and governed by their own laws. At general availability, the solution will align with NIST’s curre",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
-      "published": "Mon, 14 Dec 2026 14:12:50 +0000",
-      "summary": "PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work. FORENSEEK writes and executes SQL queries, Python programs and statistical analyses against an organization&#8217;s security data, then checks the results. The platform helps investigators reconstruct how attackers got in, how long they stayed, which systems they reached an",
       "cves": []
     },
     {
