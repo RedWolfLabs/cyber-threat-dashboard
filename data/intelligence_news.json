@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:13:47.450312+00:00",
+  "generatedAt": "2026-12-15T01:44:54.056949+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -903,6 +903,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "published": "Mon, 14 Dec 2026 22:32:08 GMT",
+      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
       "published": "Mon, 14 Dec 2026 20:49:59 GMT",
@@ -1173,14 +1181,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
       "published": "Thu, 03 Dec 2026 21:23:04 GMT",
       "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "What We Missed: 1Password Breached Via GitHub Account",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-      "published": "Thu, 03 Dec 2026 20:50:06 GMT",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
       "cves": []
     },
     {
