@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:23:20.223413+00:00",
+  "generatedAt": "2026-12-16T01:19:16.398752+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -125,6 +125,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33628",
+      "published": "Wed, 16 Dec 2026 00:11:40 GMT",
+      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
       "url": "https://isc.sans.edu/diary/rss/33626",
       "published": "Tue, 15 Dec 2026 13:33:19 GMT",
@@ -195,14 +203,6 @@
       "url": "https://isc.sans.edu/diary/rss/33606",
       "published": "Fri, 11 Dec 2026 02:00:03 GMT",
       "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33602",
-      "published": "Fri, 11 Dec 2026 00:04:25 GMT",
-      "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s earlier diary. &#xd;",
       "cves": []
     },
     {
@@ -872,6 +872,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "published": "Tue, 15 Dec 2026 22:27:20 GMT",
+      "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
       "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
       "published": "Tue, 15 Dec 2026 22:06:45 GMT",
@@ -892,6 +900,14 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
       "published": "Tue, 15 Dec 2026 17:46:26 GMT",
       "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "published": "Tue, 15 Dec 2026 13:00:00 GMT",
+      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
       "cves": []
     },
     {
@@ -1134,22 +1150,6 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
       "published": "Fri, 04 Dec 2026 15:00:00 GMT",
       "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-      "published": "Fri, 04 Dec 2026 14:14:58 GMT",
-      "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-      "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-      "published": "Thu, 03 Dec 2026 22:51:31 GMT",
-      "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
       "cves": []
     },
     {
