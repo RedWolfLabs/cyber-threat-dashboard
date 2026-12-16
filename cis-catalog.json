@@ -1,0 +1,789 @@
+{
+  "controlDescriptions": {
+    "1": "Inventory and Control of Enterprise Assets",
+    "2": "Inventory and Control of Software Assets",
+    "3": "Data Protection",
+    "4": "Secure Configuration of Enterprise Assets and Software",
+    "5": "Account Management",
+    "6": "Access Control Management",
+    "7": "Continuous Vulnerability Management",
+    "8": "Audit Log Management",
+    "9": "Email and Web Browser Protections",
+    "10": "Malware Defenses",
+    "11": "Data Recovery",
+    "12": "Network Infrastructure Management",
+    "13": "Network Monitoring and Defense",
+    "14": "Security Awareness and Skills Training",
+    "15": "Service Provider Management",
+    "16": "Application Software Security",
+    "17": "Incident Response Management",
+    "18": "Penetration Testing"
+  },
+  "safeguards": {
+    "1.1": {
+      "title": "Safeguard 1.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "1.2": {
+      "title": "Safeguard 1.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "1.3": {
+      "title": "Safeguard 1.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "1.4": {
+      "title": "Safeguard 1.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "1.5": {
+      "title": "Safeguard 1.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "2.1": {
+      "title": "Safeguard 2.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "2.2": {
+      "title": "Safeguard 2.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "2.3": {
+      "title": "Safeguard 2.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "2.4": {
+      "title": "Safeguard 2.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "2.5": {
+      "title": "Safeguard 2.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "2.6": {
+      "title": "Safeguard 2.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "2.7": {
+      "title": "Safeguard 2.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.1": {
+      "title": "Safeguard 3.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.2": {
+      "title": "Safeguard 3.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.3": {
+      "title": "Safeguard 3.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.4": {
+      "title": "Safeguard 3.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.5": {
+      "title": "Safeguard 3.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.6": {
+      "title": "Safeguard 3.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.7": {
+      "title": "Safeguard 3.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.8": {
+      "title": "Safeguard 3.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.9": {
+      "title": "Safeguard 3.9",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.10": {
+      "title": "Safeguard 3.10",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.11": {
+      "title": "Safeguard 3.11",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.12": {
+      "title": "Safeguard 3.12",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.13": {
+      "title": "Safeguard 3.13",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "3.14": {
+      "title": "Safeguard 3.14",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.1": {
+      "title": "Safeguard 4.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.2": {
+      "title": "Safeguard 4.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.3": {
+      "title": "Safeguard 4.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.4": {
+      "title": "Safeguard 4.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.5": {
+      "title": "Safeguard 4.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.6": {
+      "title": "Safeguard 4.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.7": {
+      "title": "Safeguard 4.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.8": {
+      "title": "Safeguard 4.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.9": {
+      "title": "Safeguard 4.9",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.10": {
+      "title": "Safeguard 4.10",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.11": {
+      "title": "Safeguard 4.11",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "4.12": {
+      "title": "Safeguard 4.12",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "5.1": {
+      "title": "Safeguard 5.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "5.2": {
+      "title": "Safeguard 5.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "5.3": {
+      "title": "Safeguard 5.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "5.4": {
+      "title": "Safeguard 5.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "5.5": {
+      "title": "Safeguard 5.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "5.6": {
+      "title": "Safeguard 5.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "6.1": {
+      "title": "Safeguard 6.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "6.2": {
+      "title": "Safeguard 6.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "6.3": {
+      "title": "Safeguard 6.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "6.4": {
+      "title": "Safeguard 6.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "6.5": {
+      "title": "Safeguard 6.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "6.6": {
+      "title": "Safeguard 6.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "6.7": {
+      "title": "Safeguard 6.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "6.8": {
+      "title": "Safeguard 6.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "7.1": {
+      "title": "Safeguard 7.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "7.2": {
+      "title": "Safeguard 7.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "7.3": {
+      "title": "Safeguard 7.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "7.4": {
+      "title": "Safeguard 7.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "7.5": {
+      "title": "Safeguard 7.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "7.6": {
+      "title": "Safeguard 7.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "7.7": {
+      "title": "Safeguard 7.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.1": {
+      "title": "Safeguard 8.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.2": {
+      "title": "Safeguard 8.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.3": {
+      "title": "Safeguard 8.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.4": {
+      "title": "Safeguard 8.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.5": {
+      "title": "Safeguard 8.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.6": {
+      "title": "Safeguard 8.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.7": {
+      "title": "Safeguard 8.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.8": {
+      "title": "Safeguard 8.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.9": {
+      "title": "Safeguard 8.9",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.10": {
+      "title": "Safeguard 8.10",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.11": {
+      "title": "Safeguard 8.11",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "8.12": {
+      "title": "Safeguard 8.12",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "9.1": {
+      "title": "Safeguard 9.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "9.2": {
+      "title": "Safeguard 9.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "9.3": {
+      "title": "Safeguard 9.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "9.4": {
+      "title": "Safeguard 9.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "9.5": {
+      "title": "Safeguard 9.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "9.6": {
+      "title": "Safeguard 9.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "9.7": {
+      "title": "Safeguard 9.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "10.1": {
+      "title": "Safeguard 10.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "10.2": {
+      "title": "Safeguard 10.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "10.3": {
+      "title": "Safeguard 10.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "10.4": {
+      "title": "Safeguard 10.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "10.5": {
+      "title": "Safeguard 10.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "10.6": {
+      "title": "Safeguard 10.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "10.7": {
+      "title": "Safeguard 10.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "11.1": {
+      "title": "Safeguard 11.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "11.2": {
+      "title": "Safeguard 11.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "11.3": {
+      "title": "Safeguard 11.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "11.4": {
+      "title": "Safeguard 11.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "11.5": {
+      "title": "Safeguard 11.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "12.1": {
+      "title": "Safeguard 12.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "12.2": {
+      "title": "Safeguard 12.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "12.3": {
+      "title": "Safeguard 12.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "12.4": {
+      "title": "Safeguard 12.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "12.5": {
+      "title": "Safeguard 12.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "12.6": {
+      "title": "Safeguard 12.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "12.7": {
+      "title": "Safeguard 12.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "12.8": {
+      "title": "Safeguard 12.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.1": {
+      "title": "Safeguard 13.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.2": {
+      "title": "Safeguard 13.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.3": {
+      "title": "Safeguard 13.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.4": {
+      "title": "Safeguard 13.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.5": {
+      "title": "Safeguard 13.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.6": {
+      "title": "Safeguard 13.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.7": {
+      "title": "Safeguard 13.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.8": {
+      "title": "Safeguard 13.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.9": {
+      "title": "Safeguard 13.9",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.10": {
+      "title": "Safeguard 13.10",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "13.11": {
+      "title": "Safeguard 13.11",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.1": {
+      "title": "Safeguard 14.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.2": {
+      "title": "Safeguard 14.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.3": {
+      "title": "Safeguard 14.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.4": {
+      "title": "Safeguard 14.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.5": {
+      "title": "Safeguard 14.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.6": {
+      "title": "Safeguard 14.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.7": {
+      "title": "Safeguard 14.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.8": {
+      "title": "Safeguard 14.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "14.9": {
+      "title": "Safeguard 14.9",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "15.1": {
+      "title": "Safeguard 15.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "15.2": {
+      "title": "Safeguard 15.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "15.3": {
+      "title": "Safeguard 15.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "15.4": {
+      "title": "Safeguard 15.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "15.5": {
+      "title": "Safeguard 15.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "15.6": {
+      "title": "Safeguard 15.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "15.7": {
+      "title": "Safeguard 15.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.1": {
+      "title": "Safeguard 16.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.2": {
+      "title": "Safeguard 16.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.3": {
+      "title": "Safeguard 16.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.4": {
+      "title": "Safeguard 16.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.5": {
+      "title": "Safeguard 16.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.6": {
+      "title": "Safeguard 16.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.7": {
+      "title": "Safeguard 16.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.8": {
+      "title": "Safeguard 16.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.9": {
+      "title": "Safeguard 16.9",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.10": {
+      "title": "Safeguard 16.10",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.11": {
+      "title": "Safeguard 16.11",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.12": {
+      "title": "Safeguard 16.12",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.13": {
+      "title": "Safeguard 16.13",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "16.14": {
+      "title": "Safeguard 16.14",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.1": {
+      "title": "Safeguard 17.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.2": {
+      "title": "Safeguard 17.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.3": {
+      "title": "Safeguard 17.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.4": {
+      "title": "Safeguard 17.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.5": {
+      "title": "Safeguard 17.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.6": {
+      "title": "Safeguard 17.6",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.7": {
+      "title": "Safeguard 17.7",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.8": {
+      "title": "Safeguard 17.8",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "17.9": {
+      "title": "Safeguard 17.9",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "18.1": {
+      "title": "Safeguard 18.1",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "18.2": {
+      "title": "Safeguard 18.2",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "18.3": {
+      "title": "Safeguard 18.3",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "18.4": {
+      "title": "Safeguard 18.4",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    },
+    "18.5": {
+      "title": "Safeguard 18.5",
+      "description": "Official description not bundled. Refer to your existing detailed CIS assessment or import an authorized catalog.",
+      "descriptionType": "placeholder"
+    }
+  }
+}
