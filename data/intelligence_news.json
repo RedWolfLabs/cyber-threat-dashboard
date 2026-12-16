@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:19:16.398752+00:00",
+  "generatedAt": "2026-12-16T03:47:41.818683+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -595,7 +595,7 @@
     },
     {
       "source": "The Hacker News",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
       "published": "Mon, 14 Dec 2026 18:46:08 +0530",
       "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
