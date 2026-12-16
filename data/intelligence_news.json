@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-16T09:56:49.411451+00:00",
+  "generatedAt": "2026-12-16T12:58:11.132815+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "published": "Wed, 16 Dec 2026 05:54:04 -0500",
+      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Allstate blames service disruptions on AI-driven cyberattacks",
@@ -113,14 +121,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
       "published": "Mon, 14 Dec 2026 16:56:54 -0500",
       "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "published": "Mon, 14 Dec 2026 15:59:49 -0500",
-      "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
       "cves": []
     },
     {
@@ -495,6 +495,34 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Rebuild the planet",
+      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "published": "Wed, 16 Dec 2026 17:16:04 +0530",
+      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "published": "Wed, 16 Dec 2026 16:54:34 +0530",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+      "cves": [
+        "CVE-2026-151084"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "published": "Wed, 16 Dec 2026 15:54:02 +0530",
+      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+      "cves": [
+        "CVE-2026-120017"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
       "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
       "published": "Wed, 16 Dec 2026 12:44:09 +0530",
@@ -765,27 +793,37 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "published": "Fri, 11 Dec 2026 13:43:21 +0530",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+      "source": "SecurityWeek",
+      "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "published": "Wed, 16 Dec 2026 12:30:20 +0000",
+      "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "published": "Fri, 11 Dec 2026 12:49:57 +0530",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
+      "source": "SecurityWeek",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "published": "Wed, 16 Dec 2026 11:31:30 +0000",
+      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "published": "Fri, 11 Dec 2026 12:36:30 +0530",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+      "source": "SecurityWeek",
+      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "published": "Wed, 16 Dec 2026 11:18:31 +0000",
+      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-120017"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+      "published": "Wed, 16 Dec 2026 11:08:31 +0000",
+      "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -834,38 +872,6 @@
       "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
       "published": "Tue, 15 Dec 2026 13:19:29 +0000",
       "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-      "published": "Tue, 15 Dec 2026 12:54:33 +0000",
-      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-      "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-      "published": "Tue, 15 Dec 2026 12:28:46 +0000",
-      "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Webinar Today: Testing and Verifying AI Agents",
-      "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-      "published": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-      "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-      "published": "Tue, 15 Dec 2026 11:37:57 +0000",
-      "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -1644,6 +1650,48 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Aurascape extends security policies to shadow AI and autonomous agents",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
+      "published": "Wed, 16 Dec 2026 11:46:15 +0000",
+      "summary": "Aurascape has unveiled the Zero Bypass AI Security Platform, built so that no user or AI agent can evade enterprise AI security policy. The platform secures the AI applications and agents enterprises use and build. The company also announced $55 million in Series B funding co-led by new investor Seligman Ventures and existing investor Mayfield, with continued participation from Menlo Ventures, Cel",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
+      "published": "Wed, 16 Dec 2026 11:40:32 +0000",
+      "summary": "Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel &#038; WHM, a control panel, to manage Linux servers and websites. Acronis’ plugin connects it to the company’s cloud platform so that admins can back up their servers and restore individual sites",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/",
+      "published": "Wed, 16 Dec 2026 11:36:03 +0000",
+      "summary": "HarborMind has announced the release of its patent-pending Private Console and Neural Fleet. Together they let security teams find their sensitive data, see who has access to it, and trace the attack paths that lead to it, across AWS, Azure, Microsoft 365, GitHub and Google Workspace. Every component runs inside the customer&#8217;s own environment, so no vendor ever holds a map of the routes to t",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Airia automates routine AI assessments and flags overdue reviews",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/",
+      "published": "Wed, 16 Dec 2026 11:26:25 +0000",
+      "summary": "Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to resolve them. Teams address their most pressing risks first while automating routine assessments. AI inventories are growing faster than governance teams can review them. Teams must register AI assets, assess risks, assign",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+      "published": "Wed, 16 Dec 2026 11:04:57 +0000",
+      "summary": "Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro&#8217;s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners&#8217; first and last names, company names, email addresses, usernames, and partner portal login passwords. The disclosure was published on Tuesday on Trend Micro&#8217;s Jap",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Help Net Security",
       "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
       "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
       "published": "Wed, 16 Dec 2026 09:45:54 +0000",
@@ -1680,46 +1728,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/",
       "published": "Wed, 16 Dec 2026 07:00:57 +0000",
       "summary": "0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. &#8220;Confirmed&#8221; sounds final, but it only means the agent, which is a large language model, looked at the bug and decided it was real. &#8220;Verified&#8221; means 0sec",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/",
-      "published": "Wed, 16 Dec 2026 06:30:10 +0000",
-      "summary": "Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google&#8217;s enterprise accounts. Companies that approved one AI tool and assume their staff stick to it are the ones exposed. When an employee p",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "How to secure employee-built AI apps without banning them",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
-      "published": "Wed, 16 Dec 2026 06:00:47 +0000",
-      "summary": "In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test. Crumbaugh says banning employee-built apps ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Cyberattack attribution has a consistency problem",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/",
-      "published": "Wed, 16 Dec 2026 05:30:47 +0000",
-      "summary": "Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor&#8217;s attribution hard to line up with another&#8217;s, according to a joint report by the Cyber Threat Alliance (CTA) and the Stimson Center. The CTA is a group of cybersecurity companies that share t",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
-      "published": "Wed, 16 Dec 2026 05:00:17 +0000",
-      "summary": "AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the monitored enterprise endpoints, performing tasks ranging from software installation and file management ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "RADCOM Neura automates network troubleshooting with packet-level analysis",
-      "url": "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/",
-      "published": "Tue, 15 Dec 2026 14:24:40 +0000",
-      "summary": "RADCOM hasn announced that RADCOM Neura, its agentic AI suite for telecom operators, is introducing Automated End-to-End Root Cause Analysis (RCA), helping operators cut investigation time, turn a flood of alarms into one investigation per real issue, and give every engineer packet-level expertise once limited to a few specialists. Neura&#8217;s AI agents investigate network issues in progressive ",
       "cves": []
     },
     {
