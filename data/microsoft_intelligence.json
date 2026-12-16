@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-16T19:09:56.031219+00:00",
+  "generatedAt": "2026-12-16T22:00:23.928034+00:00",
   "items": [
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "Chromium CVE-2026-134401: Improper input validation",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+      "published": "Wed, 16 Dec 2026 08:00:00 -0800",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "cves": [
+        "CVE-2026-134401"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "Chromium CVE-2026-126882: Information leak",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+      "published": "Wed, 16 Dec 2026 08:00:00 -0800",
+      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "cves": [
+        "CVE-2026-126882"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
+      "published": "Wed, 16 Dec 2026 08:00:00 -0800",
+      "summary": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later.",
+      "cves": [
+        "CVE-2026-118740"
+      ]
+    },
     {
       "source": "Microsoft Security Response Center",
       "title": "CVE-2026-142720 Windows Workstation Service Security Feature Bypass Vulnerability",
@@ -669,36 +699,6 @@
       "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
       "cves": [
         "CVE-2026-148071"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147876: Information leak in Autofill in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147876",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147876"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147877: Use after free in Media in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147877",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147877"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147878: Uninitialized resource in ANGLE in Google Chrome on on Windows",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147878",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147878"
       ]
     },
     {
