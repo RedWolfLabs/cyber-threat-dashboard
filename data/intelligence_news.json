@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-16T15:46:19.710988+00:00",
+  "generatedAt": "2026-12-16T18:49:38.571614+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "published": "Wed, 16 Dec 2026 13:15:05 -0500",
+      "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "published": "Wed, 16 Dec 2026 11:46:07 -0500",
+      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
@@ -104,24 +120,6 @@
       "published": "Tue, 15 Dec 2026 06:14:19 -0500",
       "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
       "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "published": "Tue, 15 Dec 2026 04:54:27 -0500",
-      "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "published": "Tue, 15 Dec 2026 03:55:30 -0500",
-      "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-      "cves": [
-        "CVE-2026-142748"
-      ]
     },
     {
       "source": "SANS Internet Storm Center",
@@ -495,6 +493,30 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "published": "Wed, 16 Dec 2026 22:30:55 +0530",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "published": "Wed, 16 Dec 2026 22:26:17 +0530",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "published": "Wed, 16 Dec 2026 20:46:11 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "published": "Wed, 16 Dec 2026 18:24:08 +0530",
@@ -767,32 +789,6 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "published": "Fri, 11 Dec 2026 19:07:18 +0530",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-      "cves": [
-        "CVE-2026-145705"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "published": "Fri, 11 Dec 2026 18:10:00 +0530",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "published": "Fri, 11 Dec 2026 17:30:03 +0530",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
       "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
@@ -874,6 +870,14 @@
       "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
       "published": "Tue, 15 Dec 2026 17:26:33 +0000",
       "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "published": "Wed, 16 Dec 2026 15:48:55 GMT",
+      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
       "cves": []
     },
     {
@@ -1151,14 +1155,6 @@
       "cves": []
     },
     {
-      "source": "Dark Reading",
-      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-      "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-      "published": "Fri, 04 Dec 2026 18:15:04 GMT",
-      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
-      "cves": []
-    },
-    {
       "source": "watchTowr Labs",
       "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)",
       "url": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
@@ -1308,6 +1304,16 @@
       "cves": [
         "CVE-2026-2699",
         "CVE-2026-2701"
+      ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+      "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
+      "published": "Wed, 16 Dec 2026 17:31:30 GMT",
+      "summary": "Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524 , a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software. Cisco’s Product Security Incident Response Team (PSIRT) learned of the exploitation in November 2026. CVE",
+      "cves": [
+        "CVE-2026-131524"
       ]
     },
     {
@@ -1471,14 +1477,6 @@
       "cves": [
         "CVE-2026-123890"
       ]
-    },
-    {
-      "source": "Rapid7",
-      "title": "Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries",
-      "url": "https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-breaking-zimbra-s-identity-boundaries",
-      "published": "Fri, 20 Nov 2026 10:30:36 GMT",
-      "summary": "This release we have three pull requests from jburgess-r7 building out coverage for the identity-boundary issues detailed in Rapid7's Breaking Zimbra Identity Boundaries, Part One research. First up is a new shared mixin, Msf::Exploit::Remote::HTTP::Zimbra , which gives every current and future Zimbra module a common foundation for account/admin SOAP authentication, canonical identity resolution, ",
-      "cves": []
     },
     {
       "source": "Google Threat Intelligence",
@@ -1650,6 +1648,16 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+      "published": "Wed, 16 Dec 2026 16:36:21 +0000",
+      "summary": "Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today. The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they&#8217;ve seen from this vantage point. A bypass of a",
+      "cves": [
+        "CVE-2026-142383"
+      ]
+    },
+    {
+      "source": "Help Net Security",
       "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
       "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
       "published": "Wed, 16 Dec 2026 15:05:35 +0000",
@@ -1722,14 +1730,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/16/askeal-starter/",
       "published": "Wed, 16 Dec 2026 09:08:17 +0000",
       "summary": "As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions. To address this challenge, Askeal has developed a platform that combines artifici",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/",
-      "published": "Wed, 16 Dec 2026 08:11:43 +0000",
-      "summary": "Artificial intelligence is changing how software gets built. AI coding agents can now write code, install software, execute commands, and modify applications with increasingly limited human intervention. Tasks that once required years of engineering experience can now be completed through natural language instructions and automated workflows. But as development accelerates, cybersecurity is facing",
       "cves": []
     },
     {
