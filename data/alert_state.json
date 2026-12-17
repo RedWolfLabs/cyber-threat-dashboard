@@ -1130,6 +1130,7 @@
     "EPSS_HIGH:CVE-2026-123158",
     "EPSS_HIGH:CVE-2026-123903",
     "EPSS_HIGH:CVE-2026-1281",
+    "EPSS_HIGH:CVE-2026-132165",
     "EPSS_HIGH:CVE-2026-133968",
     "EPSS_HIGH:CVE-2026-1340",
     "EPSS_HIGH:CVE-2026-142748",
@@ -3066,5 +3067,15 @@
     "KEV_ADDED:CVE-2026-96951",
     "KEV_ADDED:CVE-2026-97229"
   ],
-  "history": []
+  "history": [
+    {
+      "key": "EPSS_HIGH:CVE-2026-132165",
+      "cve": "CVE-2026-132165",
+      "rule": "EPSS_HIGH",
+      "severity": "High",
+      "detail": "EPSS 77.3% (threshold 70%)",
+      "source": "FIRST EPSS",
+      "detectedAt": "2026-12-17T16:01:48.261865+00:00"
+    }
+  ]
 }
