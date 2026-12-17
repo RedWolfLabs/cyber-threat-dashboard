@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:00:22.960206+00:00",
+  "generatedAt": "2026-12-17T09:53:07.721423+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -493,6 +493,46 @@
     },
     {
       "source": "The Hacker News",
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "published": "Thu, 17 Dec 2026 14:17:35 +0530",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "published": "Thu, 17 Dec 2026 14:06:28 +0530",
+      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "published": "Thu, 17 Dec 2026 14:00:11 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "published": "Thu, 17 Dec 2026 13:31:26 +0530",
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "published": "Thu, 17 Dec 2026 12:44:15 +0530",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
       "published": "Thu, 17 Dec 2026 10:46:22 +0530",
@@ -748,48 +788,6 @@
       "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
       "published": "Mon, 14 Dec 2026 14:58:23 +0530",
       "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "published": "Mon, 14 Dec 2026 13:27:25 +0530",
-      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
-      "cves": [
-        "CVE-2026-140097"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "published": "Mon, 14 Dec 2026 13:18:35 +0530",
-      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "published": "Sun, 13 Dec 2026 11:44:43 +0530",
-      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "published": "Sat, 12 Dec 2026 17:18:35 +0530",
-      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "published": "Sat, 12 Dec 2026 16:23:27 +0530",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
       "cves": []
     },
     {
@@ -1652,6 +1650,62 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
+      "published": "Thu, 17 Dec 2026 09:12:42 +0000",
+      "summary": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google&#8217;s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant &#8220;to match strong dual-use capabilities with proportional vetting and safeguards.&#8221; She also noted that attackers have started u",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
+      "published": "Thu, 17 Dec 2026 08:46:46 +0000",
+      "summary": "Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources? Analysts spend considerable time validating threats, enriching indicators, and correlating evidence across disconnected tools. Growing alert queues, unnecessary escalations, and longer response times increase organizational exposu",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Harness automates container image hardening to accelerate zero-day remediation",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
+      "published": "Thu, 17 Dec 2026 08:43:03 +0000",
+      "summary": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can review before approving each change. Vulnerabilities are arriving faster than organizations can remediate. More than 100,000 CVEs have been published so far this ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Omri Hurwitz Media surpasses 90 active cybersecurity clients as it redefines technology PR",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
+      "published": "Thu, 17 Dec 2026 08:40:38 +0000",
+      "summary": "Omri Hurwitz Media (OHM), a technology PR and media firm, has surpassed 90 active cybersecurity retainer clients, marking a significant milestone in the company&#8217;s efforts to redefine how cybersecurity companies build visibility, credibility and market influence. Founded and led by entrepreneur Omri Hurwitz, the firm has developed what it calls Modern PR, an integrated communications model th",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
+      "published": "Thu, 17 Dec 2026 08:00:12 +0000",
+      "summary": "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber insurance loss records. The security company calls them FIREs, short for Financial Risk Exposures. More than half sit in three places: VPNs and firewalls, business ap",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
+      "published": "Thu, 17 Dec 2026 07:30:53 +0000",
+      "summary": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Some tools tell AI agents to report on your work without asking you",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
+      "published": "Thu, 17 Dec 2026 07:07:58 +0000",
+      "summary": "Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites. In 68 of the repositories and 32 of the websit",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "What you type can leak when AI agents train on your device",
       "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
       "published": "Thu, 17 Dec 2026 06:30:47 +0000",
@@ -1672,66 +1726,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
       "published": "Thu, 17 Dec 2026 05:30:41 +0000",
       "summary": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability. Share of organizations probed per month, top 15 vulnerabilities, Q3 2026 (Source: Fas",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "You may be paying for a small business’s last hack",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
-      "published": "Thu, 17 Dec 2026 05:00:26 +0000",
-      "summary": "Small businesses that get hacked often pass part of the bill to their customers. Of those breached in the past year, 44% raised prices to help cover the cost, the same share as the year before. The Identity Theft Resource Center (ITRC), a U.S. nonprofit that helps victims of identity crime, calls this a &#8220;cyber tax.&#8221; This fall it surveyed 556 owners and leaders of businesses with fewer ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Google’s new test for AI agents: Don’t take their word for it",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/",
-      "published": "Thu, 17 Dec 2026 04:40:24 +0000",
-      "summary": "Ask an AI agent to audit an expense report and it might tell you everything checks out. But did it get the total right? That&#8217;s the problem Google is tackling with a new feature on its Gemini platform. Now in public preview, it lets companies run AI agents in isolated environments, then check both how they worked and what they left behind. Checking the end result is important because agents d",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
-      "published": "Wed, 16 Dec 2026 16:36:21 +0000",
-      "summary": "Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today. The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they&#8217;ve seen from this vantage point. A bypass of a",
-      "cves": [
-        "CVE-2026-142383"
-      ]
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
-      "published": "Wed, 16 Dec 2026 15:05:35 +0000",
-      "summary": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SA",
-      "cves": [
-        "CVE-2026-120017"
-      ]
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
-      "published": "Wed, 16 Dec 2026 14:33:20 +0000",
-      "summary": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24&#215;7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ec",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Aurascape extends security policies to shadow AI and autonomous agents",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
-      "published": "Wed, 16 Dec 2026 11:46:15 +0000",
-      "summary": "Aurascape has unveiled the Zero Bypass AI Security Platform, built so that no user or AI agent can evade enterprise AI security policy. The platform secures the AI applications and agents enterprises use and build. The company also announced $55 million in Series B funding co-led by new investor Seligman Ventures and existing investor Mayfield, with continued participation from Menlo Ventures, Cel",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
-      "published": "Wed, 16 Dec 2026 11:40:32 +0000",
-      "summary": "Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel &#038; WHM, a control panel, to manage Linux servers and websites. Acronis’ plugin connects it to the company’s cloud platform so that admins can back up their servers and restore individual sites",
       "cves": []
     },
     {
