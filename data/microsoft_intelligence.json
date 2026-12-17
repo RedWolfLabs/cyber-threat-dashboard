@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-17T16:00:23.320144+00:00",
+  "generatedAt": "2026-12-17T19:13:01.829770+00:00",
   "items": [
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-109500"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-110054 Microsoft Office Word Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-110054"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-112720"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-119987 Microsoft Windows App Store Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-119987"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-118732 Microsoft Office Excel Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-118732"
+      ]
+    },
     {
       "source": "Microsoft Security Response Center",
       "title": "Chromium CVE-2026-134401: Improper input validation",
@@ -649,56 +699,6 @@
       "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
       "cves": [
         "CVE-2026-148003"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-148004: Missing authorization in GuestView in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148004",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-148004"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147928: Information leak in Viz in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147928",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147928"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147873: Uninitialized resource in WebXR in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147873",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147873"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147874: Uninitialized resource in GPU in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147874",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147874"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-148071: Incorrect authorization in Chromecast in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148071",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-148071"
       ]
     },
     {
