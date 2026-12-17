@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-17T09:53:07.721423+00:00",
+  "generatedAt": "2026-12-17T12:56:33.271981+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "published": "Thu, 17 Dec 2026 07:21:42 -0500",
+      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "published": "Thu, 17 Dec 2026 06:19:46 -0500",
+      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
+      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -98,27 +122,11 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "published": "Wed, 16 Dec 2026 04:34:00 -0500",
-      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "published": "Wed, 16 Dec 2026 03:29:14 -0500",
-      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "published": "Wed, 16 Dec 2026 02:19:18 -0500",
-      "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+      "source": "SANS Internet Storm Center",
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "published": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "summary": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
       "cves": []
     },
     {
@@ -191,14 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33618",
       "published": "Sun, 13 Dec 2026 15:02:32 GMT",
       "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems. &#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-      "url": "https://isc.sans.edu/diary/rss/33616",
-      "published": "Fri, 11 Dec 2026 18:57:58 GMT",
-      "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.&#xd;",
       "cves": []
     },
     {
@@ -792,6 +792,42 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "published": "Thu, 17 Dec 2026 12:34:51 +0000",
+      "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "published": "Thu, 17 Dec 2026 11:53:15 +0000",
+      "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-145705"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "published": "Thu, 17 Dec 2026 10:54:33 +0000",
+      "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "published": "Thu, 17 Dec 2026 10:37:49 +0000",
+      "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-131524"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
       "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
       "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
       "published": "Thu, 17 Dec 2026 05:31:30 +0000",
@@ -838,40 +874,6 @@
       "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
       "published": "Wed, 16 Dec 2026 11:31:30 +0000",
       "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-      "published": "Wed, 16 Dec 2026 11:18:31 +0000",
-      "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "cves": [
-        "CVE-2026-120017"
-      ]
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-      "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-      "published": "Wed, 16 Dec 2026 11:08:31 +0000",
-      "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-      "published": "Wed, 16 Dec 2026 09:30:43 +0000",
-      "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-      "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-      "published": "Wed, 16 Dec 2026 08:18:44 +0000",
-      "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -1650,6 +1652,16 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
+      "published": "Thu, 17 Dec 2026 12:30:04 +0000",
+      "summary": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. &#8220;This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an ",
+      "cves": [
+        "CVE-2026-131524"
+      ]
+    },
+    {
+      "source": "Help Net Security",
       "title": "Google opens its new zero-day hunting AI to vetted defenders only",
       "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
       "published": "Thu, 17 Dec 2026 09:12:42 +0000",
@@ -1718,14 +1730,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
       "published": "Thu, 17 Dec 2026 06:00:44 +0000",
       "summary": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The remediation deadline is not the hard part. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your e",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Security advisories aren’t always the starting gun for exploitation",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
-      "published": "Thu, 17 Dec 2026 05:30:41 +0000",
-      "summary": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability. Share of organizations probed per month, top 15 vulnerabilities, Q3 2026 (Source: Fas",
       "cves": []
     },
     {
