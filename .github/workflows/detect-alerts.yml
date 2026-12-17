@@ -1,0 +1,31 @@
+name: RedWolf 7.0A alert detection
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: redwolf-alert-detection
+  cancel-in-progress: false
+jobs:
+  detect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify snapshots and detect new alerts
+        run: python detect_alerts.py
+      - name: Commit alert records only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/alerts.json data/alert_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update RedWolf alert detection state'
+            git push
+          fi
