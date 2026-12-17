@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:13:40.210895+00:00",
+  "generatedAt": "2026-12-17T21:58:59.511871+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -7,12 +7,21 @@
     "epss_min": 0.7
   },
   "sourceCounts": {
-    "kev": 1852,
+    "kev": 1853,
     "nvd": 4596,
-    "epss": 6069
+    "epss": 6018
   },
-  "newAlerts": 56,
+  "newAlerts": 1,
   "history": [
+    {
+      "key": "KEV_ADDED:CVE-2026-133146",
+      "cve": "CVE-2026-133146",
+      "rule": "KEV_ADDED",
+      "severity": "Critical",
+      "detail": "Listed in CISA Known Exploited Vulnerabilities",
+      "source": "CISA KEV",
+      "detectedAt": "2026-12-17T21:58:59.511871+00:00"
+    },
     {
       "key": "CVSS_CRITICAL:CVE-2026-103947",
       "cve": "CVE-2026-103947",

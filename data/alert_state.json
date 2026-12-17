@@ -2913,6 +2913,7 @@
     "KEV_ADDED:CVE-2026-131914",
     "KEV_ADDED:CVE-2026-132165",
     "KEV_ADDED:CVE-2026-132224",
+    "KEV_ADDED:CVE-2026-133146",
     "KEV_ADDED:CVE-2026-133275",
     "KEV_ADDED:CVE-2026-133303",
     "KEV_ADDED:CVE-2026-133311",
@@ -3124,6 +3125,15 @@
     "KEV_ADDED:CVE-2026-97229"
   ],
   "history": [
+    {
+      "key": "KEV_ADDED:CVE-2026-133146",
+      "cve": "CVE-2026-133146",
+      "rule": "KEV_ADDED",
+      "severity": "Critical",
+      "detail": "Listed in CISA Known Exploited Vulnerabilities",
+      "source": "CISA KEV",
+      "detectedAt": "2026-12-17T21:58:59.511871+00:00"
+    },
     {
       "key": "CVSS_CRITICAL:CVE-2026-103947",
       "cve": "CVE-2026-103947",
