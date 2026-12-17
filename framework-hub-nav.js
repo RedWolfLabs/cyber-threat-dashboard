@@ -1,11 +1,24 @@
-/* RedWolf Labs 7.1: additive navigation; no nested frames */
-(()=>{'use strict';if(document.getElementById('redwolf-framework-hub-link'))return;
-const target='./framework-hub.html';
-const candidates=[...document.querySelectorAll('aside,nav,[class*="sidebar"],[id*="sidebar"]')];
-let host=candidates.find(el=>el.querySelector('a[href]')&&el.getBoundingClientRect().height>100);
-if(!host){const links=[...document.querySelectorAll('a[href]')];const old=links.find(a=>/client management|framework mapping|cis v8/i.test(a.textContent));host=old?.parentElement||document.body;}
-const anchor=document.createElement('a');anchor.id='redwolf-framework-hub-link';anchor.href=target;anchor.textContent='▣ Framework Assessment & Analytics';anchor.setAttribute('aria-label','Framework Assessment and Analytics Hub');
-const sample=host.querySelector('a[href]');if(sample&&sample!==anchor){anchor.className=sample.className;anchor.style.cssText=sample.getAttribute('style')||'';}
-anchor.style.display='block';anchor.style.padding=anchor.style.padding||'11px 12px';anchor.style.margin='4px 0';anchor.style.color=anchor.style.color||'#b7d8ff';anchor.style.textDecoration='none';anchor.style.borderRadius='8px';
-const existing=[...host.querySelectorAll('a')].find(a=>/client management/i.test(a.textContent));if(existing)existing.insertAdjacentElement('afterend',anchor);else host.appendChild(anchor);
+/* RedWolf Labs 7.1 sidebar placement fix */
+(()=>{'use strict';
+const id='redwolf-framework-hub-link';
+const existing=document.getElementById(id);if(existing)existing.remove();
+const nodes=[...document.querySelectorAll('a,button,[role="button"]')];
+const normalize=s=>(s||'').replace(/\s+/g,' ').trim().toLowerCase();
+const client=nodes.find(el=>normalize(el.textContent).includes('client management'));
+const framework=nodes.find(el=>normalize(el.textContent).includes('frameworks & controls'));
+const ref=client||framework;
+if(!ref){console.warn('RedWolf Framework Hub: sidebar reference not found');return;}
+const link=document.createElement('a');link.id=id;link.href='./framework-hub.html';link.textContent='▣ Framework Assessment & Analytics';
+link.className=ref.className;link.setAttribute('aria-label','Framework Assessment and Analytics');
+link.style.cssText=ref.getAttribute('style')||'';
+link.style.display='block';link.style.textDecoration='none';
+if(!link.style.padding)link.style.padding='12px 10px';
+if(!link.style.color)link.style.color='#b9d8ff';
+if(!link.style.borderRadius)link.style.borderRadius='8px';
+const parent=ref.parentElement;
+// If reference is inside a one-link wrapper, clone the wrapper's structure.
+if(parent && parent.children.length===1 && parent.parentElement && !['NAV','ASIDE'].includes(parent.tagName)){
+ const wrap=parent.cloneNode(false);wrap.appendChild(link);parent.insertAdjacentElement('afterend',wrap);
+}else ref.insertAdjacentElement('afterend',link);
 })();
+
