@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:45:42.432003+00:00",
+  "generatedAt": "2026-12-17T07:00:22.960206+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -493,6 +493,16 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "published": "Thu, 17 Dec 2026 10:46:22 +0530",
+      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+      "cves": [
+        "CVE-2026-142383"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
       "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "published": "Thu, 17 Dec 2026 00:56:51 +0530",
@@ -783,11 +793,11 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "published": "Sat, 12 Dec 2026 15:40:06 +0530",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "source": "SecurityWeek",
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "published": "Thu, 17 Dec 2026 05:31:30 +0000",
+      "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -867,11 +877,11 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-      "published": "Tue, 15 Dec 2026 17:26:33 +0000",
-      "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "published": "Thu, 17 Dec 2026 06:00:00 GMT",
+      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
       "cves": []
     },
     {
@@ -1146,14 +1156,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
       "published": "Mon, 07 Dec 2026 18:20:28 GMT",
       "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-      "published": "Mon, 07 Dec 2026 15:55:18 GMT",
-      "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
       "cves": []
     },
     {
@@ -1650,6 +1652,46 @@
     },
     {
       "source": "Help Net Security",
+      "title": "What you type can leak when AI agents train on your device",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
+      "published": "Thu, 17 Dec 2026 06:30:47 +0000",
+      "summary": "AI agents that learn from people&#8217;s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn&#8217;t predict stuck. Secrets shown only on a screen did not. The agents were train",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+      "published": "Thu, 17 Dec 2026 06:00:44 +0000",
+      "summary": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The remediation deadline is not the hard part. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your e",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Security advisories aren’t always the starting gun for exploitation",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/",
+      "published": "Thu, 17 Dec 2026 05:30:41 +0000",
+      "summary": "Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability. Share of organizations probed per month, top 15 vulnerabilities, Q3 2026 (Source: Fas",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "You may be paying for a small business’s last hack",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
+      "published": "Thu, 17 Dec 2026 05:00:26 +0000",
+      "summary": "Small businesses that get hacked often pass part of the bill to their customers. Of those breached in the past year, 44% raised prices to help cover the cost, the same share as the year before. The Identity Theft Resource Center (ITRC), a U.S. nonprofit that helps victims of identity crime, calls this a &#8220;cyber tax.&#8221; This fall it surveyed 556 owners and leaders of businesses with fewer ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Google’s new test for AI agents: Don’t take their word for it",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/google-ai-agent-testing/",
+      "published": "Thu, 17 Dec 2026 04:40:24 +0000",
+      "summary": "Ask an AI agent to audit an expense report and it might tell you everything checks out. But did it get the total right? That&#8217;s the problem Google is tackling with a new feature on its Gemini platform. Now in public preview, it lets companies run AI agents in isolated environments, then check both how they worked and what they left behind. Checking the end result is important because agents d",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",
       "url": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
       "published": "Wed, 16 Dec 2026 16:36:21 +0000",
@@ -1690,48 +1732,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/",
       "published": "Wed, 16 Dec 2026 11:40:32 +0000",
       "summary": "Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software. Web hosts and server administrators use cPanel &#038; WHM, a control panel, to manage Linux servers and websites. Acronis’ plugin connects it to the company’s cloud platform so that admins can back up their servers and restore individual sites",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/",
-      "published": "Wed, 16 Dec 2026 11:36:03 +0000",
-      "summary": "HarborMind has announced the release of its patent-pending Private Console and Neural Fleet. Together they let security teams find their sensitive data, see who has access to it, and trace the attack paths that lead to it, across AWS, Azure, Microsoft 365, GitHub and Google Workspace. Every component runs inside the customer&#8217;s own environment, so no vendor ever holds a map of the routes to t",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Airia automates routine AI assessments and flags overdue reviews",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/",
-      "published": "Wed, 16 Dec 2026 11:26:25 +0000",
-      "summary": "Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to resolve them. Teams address their most pressing risks first while automating routine assessments. AI inventories are growing faster than governance teams can review them. Teams must register AI assets, assess risks, assign",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
-      "published": "Wed, 16 Dec 2026 11:04:57 +0000",
-      "summary": "Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro&#8217;s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners&#8217; first and last names, company names, email addresses, usernames, and partner portal login passwords. The disclosure was published on Tuesday on Trend Micro&#8217;s Jap",
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
-      "published": "Wed, 16 Dec 2026 09:45:54 +0000",
-      "summary": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Askeal Starter brings AI and curated OSINT to security teams",
-      "url": "https://www.helpnetsecurity.com/2026/12/16/askeal-starter/",
-      "published": "Wed, 16 Dec 2026 09:08:17 +0000",
-      "summary": "As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions. To address this challenge, Askeal has developed a platform that combines artifici",
       "cves": []
     },
     {
