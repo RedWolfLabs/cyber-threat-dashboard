@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-17T01:00:22.838879+00:00",
+  "generatedAt": "2026-12-17T03:45:42.432003+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "published": "Wed, 16 Dec 2026 20:34:34 -0500",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -114,11 +122,11 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "published": "Tue, 15 Dec 2026 15:53:52 -0500",
-      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33634",
+      "published": "Thu, 17 Dec 2026 02:55:12 GMT",
+      "summary": "",
       "cves": []
     },
     {
@@ -192,16 +200,6 @@
       "published": "Fri, 11 Dec 2026 18:57:58 GMT",
       "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.&#xd;",
       "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-      "url": "https://isc.sans.edu/diary/rss/33604",
-      "published": "Fri, 11 Dec 2026 12:37:07 GMT",
-      "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner &#x5b;1&#x5d;. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to e",
-      "cves": [
-        "CVE-2024-12847"
-      ]
     },
     {
       "source": "CISA Advisories",
