@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-17T12:56:33.271981+00:00",
+  "generatedAt": "2026-12-17T15:45:27.592736+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "published": "Thu, 17 Dec 2026 10:29:51 -0500",
+      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "published": "Thu, 17 Dec 2026 10:01:11 -0500",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "published": "Thu, 17 Dec 2026 09:27:54 -0500",
+      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "published": "Thu, 17 Dec 2026 08:24:48 -0500",
+      "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -87,38 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
       "published": "Wed, 16 Dec 2026 11:46:07 -0500",
       "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "published": "Wed, 16 Dec 2026 10:28:51 -0500",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "published": "Wed, 16 Dec 2026 10:00:10 -0500",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "published": "Wed, 16 Dec 2026 08:01:09 -0500",
-      "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "published": "Wed, 16 Dec 2026 05:54:04 -0500",
-      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
       "cves": []
     },
     {
@@ -493,6 +493,62 @@
     },
     {
       "source": "The Hacker News",
+      "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "published": "Thu, 17 Dec 2026 20:25:00 +0530",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "published": "Thu, 17 Dec 2026 20:19:19 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "published": "Thu, 17 Dec 2026 19:54:20 +0530",
+      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "published": "Thu, 17 Dec 2026 19:21:19 +0530",
+      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "published": "Thu, 17 Dec 2026 18:27:41 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "published": "Thu, 17 Dec 2026 18:10:00 +0530",
+      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp; On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "published": "Thu, 17 Dec 2026 17:00:39 +0530",
+      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
       "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
       "published": "Thu, 17 Dec 2026 14:17:35 +0530",
@@ -732,62 +788,11 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "published": "Mon, 14 Dec 2026 21:07:39 +0530",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "published": "Mon, 14 Dec 2026 18:46:33 +0530",
-      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "published": "Mon, 14 Dec 2026 18:46:08 +0530",
-      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "published": "Mon, 14 Dec 2026 17:10:03 +0530",
-      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-      "published": "Mon, 14 Dec 2026 16:29:08 +0530",
-      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "published": "Mon, 14 Dec 2026 15:33:00 +0530",
-      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-      "cves": [
-        "CVE-2026-142748",
-        "CVE-2026-145705"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-      "published": "Mon, 14 Dec 2026 14:58:23 +0530",
-      "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+      "source": "SecurityWeek",
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "published": "Thu, 17 Dec 2026 14:41:17 +0000",
+      "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -866,14 +871,6 @@
       "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
       "published": "Wed, 16 Dec 2026 12:30:20 +0000",
       "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-      "published": "Wed, 16 Dec 2026 11:31:30 +0000",
-      "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -1312,6 +1309,22 @@
     },
     {
       "source": "Rapid7",
+      "title": "Your 2027 Security Priorities: A Plan for the First 90 Days",
+      "url": "https://www.rapid7.com/blog/post/it-2027-security-priorities-first-90-days",
+      "published": "Thu, 17 Dec 2026 14:32:53 GMT",
+      "summary": "Your team may be responsible for controlling AI access, investigating suspicious activity, and fixing exposures, while the authority to approve changes sits elsewhere in the business. Making progress in the first quarter means getting the right people involved, agreeing what they can deliver, and deciding how you’ll test whether it works. In Rapid7’s 2027 Security Predictions webinar , now viewabl",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
+      "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+      "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+      "published": "Thu, 17 Dec 2026 10:28:42 GMT",
+      "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Part 1 covered account compromise, email impersonation and unauthorized mailbox access, while Part 2 followed malicious email into the signed-in web client. Part 3 examined Zimbra's document services and reached command execution as the Unix account zimbra . This final post continues fr",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
       "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
       "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
       "published": "Wed, 16 Dec 2026 17:31:30 GMT",
@@ -1462,24 +1475,6 @@
       "summary": "Overview On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903 , a critical authentication bypass in the VMware Directory Service component of vCenter. Broadcom assigned it a CVSSv3.1 score of 9.8 Critical . An attacker who can reach an affected vCenter’s VMware Directory Service (vmdir) over the network ca",
       "cves": [
         "CVE-2026-123903"
-      ]
-    },
-    {
-      "source": "Rapid7",
-      "title": "How to compare MDR providers when every proposal looks promising",
-      "url": "https://www.rapid7.com/blog/post/dr-comparing-mdr-providers-scorecard",
-      "published": "Tue, 24 Nov 2026 15:51:25 GMT",
-      "summary": "Choosing a managed detection and response (MDR) provider means committing budget, connecting systems, and trusting another team to act when your organization is under pressure. Yet a proposal promising 24x7 coverage, expert analysts, and fast response can leave important questions unanswered. Which systems will actually be monitored? What will analysts investigate before contacting you? What happe",
-      "cves": []
-    },
-    {
-      "source": "Rapid7",
-      "title": "Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)",
-      "url": "https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890",
-      "published": "Tue, 24 Nov 2026 13:01:25 GMT",
-      "summary": "Overview An unauthenticated attacker can retrieve the session key for an in-progress administrator login to VMware vCenter's directory service. The attacker then uses that key to complete the login without knowing the account's password. The vulnerable interface is exposed through DCE/RPC on TCP port 2012. The issue, tracked as CVE-2026-123890 , combines a Secure Remote Password (SRP) session-key ",
-      "cves": [
-        "CVE-2026-123890"
       ]
     },
     {
@@ -1652,6 +1647,30 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
+      "published": "Thu, 17 Dec 2026 14:39:18 +0000",
+      "summary": "Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees&#8217; own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on em",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+      "published": "Thu, 17 Dec 2026 14:14:07 +0000",
+      "summary": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers&#8217; radar in mid-Ma",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+      "url": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+      "published": "Thu, 17 Dec 2026 14:00:05 +0000",
+      "summary": "Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security. Approval at deployment, however, settles only part of the risk. The harder ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
       "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
       "published": "Thu, 17 Dec 2026 12:30:04 +0000",
@@ -1709,27 +1728,11 @@
       "cves": []
     },
     {
-      "source": "Help Net Security",
-      "title": "Some tools tell AI agents to report on your work without asking you",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/",
-      "published": "Thu, 17 Dec 2026 07:07:58 +0000",
-      "summary": "Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites. In 68 of the repositories and 32 of the websit",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "What you type can leak when AI agents train on your device",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/",
-      "published": "Thu, 17 Dec 2026 06:30:47 +0000",
-      "summary": "AI agents that learn from people&#8217;s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn&#8217;t predict stuck. Secrets shown only on a screen did not. The agents were train",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "The real challenge isn’t the deadline, it’s knowing your exposure",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
-      "published": "Thu, 17 Dec 2026 06:00:44 +0000",
-      "summary": "When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow. The remediation deadline is not the hard part. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your e",
+      "source": "FortiGuard Labs",
+      "title": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
+      "url": "https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign",
+      "published": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "summary": "FortiGuard Labs analyzes a campaign exploiting Tenda routers and DCN gateways to deploy VShell and m12-agent backdoors to gain file access, remote execution, and screen capture",
       "cves": []
     },
     {
@@ -1802,14 +1805,6 @@
       "url": "https://feeds.fortinet.com/~/968521970/0/fortinet/blog/threat-research~Someone-Else-Is-Using-Your-AI",
       "published": "Thu, 3 Sep 2026 13:00:00 +0000",
       "summary": "FortiCNAPP analyzes an AWS LLMjacking incident involving a leaked administrator key and unauthorized access to Amazon Bedrock.",
-      "cves": []
-    },
-    {
-      "source": "FortiGuard Labs",
-      "title": "Multi-Functional Linux Botnet “Evooo1Bot”",
-      "url": "https://feeds.fortinet.com/~/967797734/0/fortinet/blog/threat-research~MultiFunctional-Linux-Botnet-EvoooBot",
-      "published": "Thu, 13 Aug 2026 13:00:00 +0000",
-      "summary": "FortiGuard Labs analyzes Evooo1Bot, a modular Linux botnet targeting internet-facing devices with DDoS, SSH attacks, CVE exploits, and SOCKS relays",
       "cves": []
     },
     {
