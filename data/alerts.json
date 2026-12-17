@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:06:34.876729+00:00",
+  "generatedAt": "2026-12-17T07:31:02.888341+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -8,7 +8,7 @@
   },
   "sourceCounts": {
     "kev": 1850,
-    "nvd": 4576,
+    "nvd": 4411,
     "epss": 5564
   },
   "newAlerts": 0,
