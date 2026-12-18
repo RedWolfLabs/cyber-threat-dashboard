@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:00:04.048563+00:00",
+  "generatedAt": "2026-12-18T03:51:45.630142+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,22 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33640",
+      "published": "Fri, 18 Dec 2026 03:05:10 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "published": "Fri, 18 Dec 2026 01:04:20 GMT",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s) are flooded with variations of the same message from senior leadership: \"Saw this",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
       "url": "https://isc.sans.edu/diary/rss/33596",
       "published": "Thu, 17 Dec 2026 11:41:08 GMT",
@@ -183,22 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33622",
       "published": "Mon, 14 Dec 2026 06:30:32 GMT",
       "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-      "url": "https://isc.sans.edu/diary/rss/33620",
-      "published": "Mon, 14 Dec 2026 02:00:02 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "url": "https://isc.sans.edu/diary/rss/33618",
-      "published": "Sun, 13 Dec 2026 15:02:32 GMT",
-      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems. &#xd;",
       "cves": []
     },
     {
