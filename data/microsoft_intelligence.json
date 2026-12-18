@@ -1,6 +1,96 @@
 {
-  "generatedAt": "2026-12-17T21:58:03.123061+00:00",
+  "generatedAt": "2026-12-18T01:29:35.685109+00:00",
   "items": [
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
+      "cves": [
+        "CVE-2026-109489"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+      "cves": [
+        "CVE-2026-122186"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+      "cves": [
+        "CVE-2026-124115"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+      "cves": [
+        "CVE-2026-124132"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
+      "cves": [
+        "CVE-2026-116716"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
+      "cves": [
+        "CVE-2026-125457"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+      "cves": [
+        "CVE-2026-125148"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+      "cves": [
+        "CVE-2026-139928"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-136560 Azure Synapse Spoofing Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560",
+      "published": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.",
+      "cves": [
+        "CVE-2026-136560"
+      ]
+    },
     {
       "source": "Microsoft Security Response Center",
       "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
@@ -612,96 +702,6 @@
       ]
     },
     {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-148069: Improper input validation in Network in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148069",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-148069"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147927: Buffer overflow in CrashReporting in Google Chrome on on Windows",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147927",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147927"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147868: Use after free in PDFium in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147868",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147868"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147869: Incorrect authorization in Network in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147869",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147869"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147870: Use after free in Images in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147870",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147870"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-148070: Missing authorization in Frames in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148070",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-148070"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147871: Incorrect authorization in Paint in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147871",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147871"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-147872: Incorrect authorization in DevTools in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-147872",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-147872"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-148003: Improper input validation in WebAppInstalls in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-148003",
-      "published": "Tue, 15 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-148003"
-      ]
-    },
-    {
       "source": "Microsoft Threat Intelligence",
       "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
@@ -782,6 +782,14 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
       "published": "Tue, 17 Nov 2026 00:08:41 +0000",
       "summary": "Microsoft Threat Intelligence observed a high-volume phishing campaign using Microsoft 365 outage-themed lures to target organizations across multiple sectors worldwide. The post High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors appeared first on Microsoft Security Blog .",
+      "cves": []
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "published": "Thu, 17 Dec 2026 21:07:16 +0000",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
       "cves": []
     },
     {
