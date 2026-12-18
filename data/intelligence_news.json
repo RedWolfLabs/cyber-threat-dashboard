@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:44:16.596904+00:00",
+  "generatedAt": "2026-12-18T01:00:04.048563+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -287,8 +287,10 @@
       "title": "Tycon Systems TPDIN-SC48-20",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 () CVSS Vendor Equipme",
-      "cves": []
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 (CVE-2026-149932, CVE-",
+      "cves": [
+        "CVE-2026-149932"
+      ]
     },
     {
       "source": "CISA Advisories",
@@ -316,10 +318,10 @@
       "title": "Oxford Instruments Imaris Viewer",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bound",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bo",
       "cves": [
-        "CVE-2026-1234",
-        "CVE-2026-12345"
+        "CVE-2026-155310",
+        "CVE-2026-155311"
       ]
     },
     {
@@ -874,6 +876,22 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "published": "Thu, 17 Dec 2026 22:35:32 GMT",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "published": "Thu, 17 Dec 2026 21:30:07 GMT",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
       "published": "Thu, 17 Dec 2026 06:00:00 GMT",
@@ -1136,22 +1154,6 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
       "published": "Mon, 07 Dec 2026 22:53:21 GMT",
       "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-      "published": "Mon, 07 Dec 2026 21:35:47 GMT",
-      "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-      "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-      "published": "Mon, 07 Dec 2026 18:20:28 GMT",
-      "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
       "cves": []
     },
     {
