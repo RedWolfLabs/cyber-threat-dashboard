@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:29:33.475923+00:00",
+  "generatedAt": "2026-12-18T04:13:04.532170+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,9 +9,9 @@
   "sourceCounts": {
     "kev": 1853,
     "nvd": 4588,
-    "epss": 6018
+    "epss": 5762
   },
-  "newAlerts": 51,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2022-51036",
