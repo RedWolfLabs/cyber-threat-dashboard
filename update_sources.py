@@ -5,7 +5,7 @@ and a part that fails keeps its previous values, so one outage never blanks the 
 
 - ransomware: leak-site posts per ransomware group over the last 30 days, from RansomLook
   (CC BY 4.0, credit "RansomLook"). Only counts per group are kept, never victim names.
-- vulncheck_kev: VulnCheck KEV entries added in the last 90 days. Needs the free community
+- vulncheck_kev: VulnCheck KEV entries added in the last 35 days. Needs the free community
   token in the VULNCHECK_TOKEN secret; skipped without it. Credit "VulnCheck KEV" is required.
 - breaches: breaches added to Have I Been Pwned in the last 60 days, from its free breach list
   (commercial use allowed with visible credit and a link to haveibeenpwned.com).
@@ -77,7 +77,7 @@ def vulncheck_kev():
         raise ValueError('VulnCheck backup gave no download link')
     z = zipfile.ZipFile(io.BytesIO(get(url, raw=True, timeout=180)))
     rows = json.loads(z.read(next(n for n in z.namelist() if n.endswith('.json'))))
-    cut, out = since(90), []
+    cut, out = since(35), []
     for r in rows:
         added = day(r.get('date_added'))
         if added < cut:
@@ -100,7 +100,7 @@ def breaches():
 
 
 def sec_incidents():
-    agent = os.getenv('SEC_USER_AGENT')
+    agent = ' '.join(os.getenv('SEC_USER_AGENT', '').split())  # one line: line breaks are not allowed in a header
     if not agent:
         raise LookupError('SEC_USER_AGENT not set; skipped')
     q = urllib.parse.urlencode({'q': '"Item 1.05"', 'forms': '8-K', 'startdt': since(30), 'enddt': NOW.strftime('%Y-%m-%d')})
