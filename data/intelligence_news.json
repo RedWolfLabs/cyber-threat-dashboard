@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:26:17.190223+00:00",
+  "generatedAt": "2026-12-18T18:53:21.106677+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -494,6 +494,24 @@
     },
     {
       "source": "The Hacker News",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "cves": [
+        "CVE-2026-146888"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "published": "Fri, 18 Dec 2026 17:32:23 +0530",
@@ -773,24 +791,6 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "published": "Wed, 16 Dec 2026 15:54:02 +0530",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
-      "cves": [
-        "CVE-2026-120017"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "published": "Wed, 16 Dec 2026 12:44:09 +0530",
-      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
       "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
@@ -876,6 +876,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "published": "Fri, 18 Dec 2026 18:38:26 GMT",
+      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
       "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
       "published": "Fri, 18 Dec 2026 15:00:00 GMT",
@@ -893,7 +901,7 @@
     {
       "source": "Dark Reading",
       "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
       "published": "Thu, 17 Dec 2026 22:55:02 GMT",
       "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
       "cves": []
@@ -1146,14 +1154,6 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
       "published": "Tue, 08 Dec 2026 21:38:32 GMT",
       "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-      "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-      "published": "Tue, 08 Dec 2026 21:19:05 GMT",
-      "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
       "cves": []
     },
     {
@@ -3455,6 +3455,14 @@
     },
     {
       "source": "Canadian Centre for Cyber Security",
+      "title": "Google security advisory (AV26-1287)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287",
+      "published": "2026-12-18T18:43:28Z",
+      "summary": "Serial Number: AV26-1287 Date: December 18, 2026 As of December 17, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.112/.113 (Windows/Mac), and 159.0.8154.112 (Linux) The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Google Chrome ",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
       "title": "Nodejs security advisory (AV26-1286)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
       "published": "2026-12-18T13:56:34Z",
@@ -3738,16 +3746,6 @@
       "published": "2026-12-11T13:37:02Z",
       "summary": "Serial number: AV26-1260 Date: December 10, 2026 Updated: December 11, 2026 As of December 10, 2026, Microsoft is affected by a vulnerability in the following products: Windows 10 Version 1607 Prior to 10.0.14393.9784 Windows 10 Version 1809 Prior to 10.0.17763.9625 Windows 10 Version 21H2 Prior to 10.0.19044.7943 Windows 10 Version 22H2 Prior to 10.0.19045.7943 Windows 11 Version 24H2 Prior to 10",
       "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
-      "published": "2026-12-11T00:26:44Z",
-      "summary": "Number: AL26-031 Date: December 10, 2026 Audience This Alert is intended for IT professionals and managers. Purpose An Alert is used to raise awareness of a recently identified cyber threat that may impact cyber information assets, and to provide additional detection and mitigation advice to recipients. The Canadian Centre for Cyber Security (\"Cyber Centre\") is also available to provide additional",
-      "cves": [
-        "CVE-2026-105519"
-      ]
     },
     {
       "source": "Australian Cyber Security Centre",
@@ -4041,6 +4039,14 @@
     },
     {
       "source": "The Record",
+      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+      "url": "https://therecord.media/italy-social-media-ban-children",
+      "published": "Fri, 18 Dec 2026 18:32:00 GMT",
+      "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
       "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
       "published": "Fri, 18 Dec 2026 15:22:00 GMT",
@@ -4071,14 +4077,6 @@
       "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
       "published": "Fri, 18 Dec 2026 11:26:00 GMT",
       "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-      "published": "Fri, 18 Dec 2026 09:17:00 GMT",
-      "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
       "cves": []
     },
     {
