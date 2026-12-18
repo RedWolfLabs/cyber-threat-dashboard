@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:42:48.581272+00:00",
+  "generatedAt": "2026-12-18T17:26:17.190223+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -202,7 +202,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Inductive Automation Ignition",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Lantronix Inc. EDS5000",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "DPS Telecom NetGuardian832-G5",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -240,7 +240,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Crebri Technologies ERP",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -250,7 +250,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Tenda Technology Co. HG15",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -273,7 +273,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -283,7 +283,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Tycon Systems TPDIN-SC48-20",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -293,7 +293,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "OFFIS DCMTK",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -304,7 +304,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Netis Systems MW5360",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -314,7 +314,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Oxford Instruments Imaris Viewer",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -325,7 +325,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "LPD-MAX LPD-503",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
@@ -348,7 +348,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens WIBU CodeMeter Runtime",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -356,7 +356,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Mitsubishi Electric GX Works3",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -364,7 +364,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens Polarion",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -372,7 +372,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens SICAM FCM Configurator",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -391,7 +391,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens SIMATIC S7-1500",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -399,7 +399,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens Private Mendix Platform",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -409,7 +409,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens SIMATIC S7 PLCs Web Server",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -417,7 +417,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens debsbom",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -425,7 +425,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Schneider Electric PowerLogic Engineering Suite",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -433,7 +433,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens Tecnomatix Plant Simulation",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -441,7 +441,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Advance Care IP Nurse Call System",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -451,7 +451,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens Building X Access for Android/iOS",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -459,7 +459,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens SIMATIC S7 PLCs Web Server",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -467,7 +467,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -477,7 +477,7 @@
       ]
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Schneider Electric Google Brotli Decoder",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -485,7 +485,7 @@
       "cves": []
     },
     {
-      "source": "CISA Advisories",
+      "source": "CISA ICS Advisories",
       "title": "Siemens SCALANCE LPE9403 and LPE9423",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
@@ -892,6 +892,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+      "published": "Thu, 17 Dec 2026 22:55:02 GMT",
+      "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
       "published": "Thu, 17 Dec 2026 22:35:32 GMT",
@@ -1146,14 +1154,6 @@
       "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
       "published": "Tue, 08 Dec 2026 21:19:05 GMT",
       "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
-      "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-      "published": "Tue, 08 Dec 2026 18:37:33 GMT",
-      "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
       "cves": []
     },
     {
@@ -1811,7 +1811,7 @@
       "title": "Path confusion vulnerability in GUI",
       "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
       "published": "Wed, 09 Dec 2026 00:00:00 -0700",
-      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.This vulnerability is currently under active exploitation with the following indicators of compromise: IP:23.165.56.13745.148.124.127 Revised on 2026-12-18 00:00:",
+      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.This vulnerability is currently under active exploitation with the following indicators of compromise: IP:23.165.56.13745.148.124.127144.124.230.104116.202.171.16",
       "cves": []
     },
     {
@@ -2105,12 +2105,2148 @@
       "published": "Tue, 10 Nov 2026 00:00:00 -0700",
       "summary": "CVSSv3 Score: 9.0 A Use of Hard-coded Password [CWE-259] vulnerability in FortiAuthenticator may allow an unauthenticated attacker to bypass credential validation in certain circumstances outside of the attacker's control and gain unauthorized access. Revised on 2026-11-10 00:00:00",
       "cves": []
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "BengalSEO Part 1: Anatomy of the Operation",
+      "url": "https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/",
+      "published": "Mon, 24 Aug 2026 14:28:41 +0000",
+      "summary": "Key Takeaways The DFIR Report Offerings Check out our Products here and our Services here. Want a demo, more information on our services, pricing or just want to chat? Get in Touch Contact us&#160;today for pricing or a demo! Case Summary In March 2026, our team identified an SEO poisoning campaign leading to malware deployment [&#8230;] The post BengalSEO Part 1: Anatomy of the Operation appeared",
+      "cves": []
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira",
+      "url": "https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/",
+      "published": "Mon, 29 Jun 2026 13:07:17 +0000",
+      "summary": "Key Takeaways This case was first reported to customers in a threat brief released in July 2025 and in a public flash alert in August 2025 in partnership with Swisscom B2B CSIRT, which observed another intrusion tied to the same campaign. This report contains data from both intrusions. We plan to release a DFIR Labs [&#8230;] The post From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver",
+      "cves": []
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "Flash Alert: EtherRat and TukTuk C2 End in The Gentleman Ransomware",
+      "url": "https://thedfirreport.com/2026/05/11/flash-alert-etherrat-and-tuktuk-c2-end-in-the-gentleman-ransomware/",
+      "published": "Mon, 11 May 2026 14:05:04 +0000",
+      "summary": "The EtherRAT malware family was first reported by Sysdig back in December 2025. At that time, the initial access vector was exploitation of CVE-2025-55182 (React2Shell) targeting Linux servers. In March 2026, a Windows variant campaign was reported by Atos, with their investigation showing evidence of activity going back to the previous December. In April, we [&#8230;] The post Flash Alert: EtherR",
+      "cves": [
+        "CVE-2025-55182"
+      ]
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "Bissa Scanner Exposed: AI-Assisted Mass Exploitation and Credential Harvesting",
+      "url": "https://thedfirreport.com/2026/04/22/bissa-scanner-exposed-ai-assisted-mass-exploitation-and-credential-harvesting/",
+      "published": "Wed, 22 Apr 2026 14:51:21 +0000",
+      "summary": "Key Takeaways We identified an exposed server that provided unusual visibility into a large-scale, multi-victim exploitation and collection operation. Artifacts on the host showed that Claude Code and OpenClaw were embedded in the operator’s day-to-day workflow, supporting troubleshooting, orchestration, and refinement of the collection pipeline. This AI-assisted workflow resulted in the modular p",
+      "cves": []
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "Apache ActiveMQ Exploit Leads to LockBit Ransomware",
+      "url": "https://thedfirreport.com/2026/02/23/apache-activemq-exploit-leads-to-lockbit-ransomware/",
+      "published": "Mon, 23 Feb 2026 14:09:43 +0000",
+      "summary": "Key Takeaways An audio version of this report can be found on&#160;Spotify,&#160;Apple,&#160;YouTube,&#160;Audible, &#38;&#160;Amazon.&#160; This intrusion began in mid-February 2024 after a threat actor exploited a vulnerability (CVE-2023-46604) on an exposed Apache ActiveMQ server. The threat actor was able to perform remote code execution (RCE) by using a Java Spring class and a custom Java Spr",
+      "cves": [
+        "CVE-2023-46604"
+      ]
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "Cat’s Got Your Files: Lynx Ransomware",
+      "url": "https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/",
+      "published": "Wed, 17 Dec 2025 19:07:07 +0000",
+      "summary": "Key Takeaways The DFIR Report Services Contact us today for pricing or a demo! The intrusion began in early March 2025 with a single successful Remote Desktop Protocol (RDP) logon to an internet-exposed system. Notably, there was no evidence of credential stuffing, brute forcing, or other failed authentication attempts from the source IP, indicating the [&#8230;] The post Cat’s Got Your Files: Lyn",
+      "cves": []
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "From a Single Click: How Lunar Spider Enabled a Near Two-Month Intrusion",
+      "url": "https://thedfirreport.com/2025/09/29/from-a-single-click-how-lunar-spider-enabled-a-near-two-month-intrusion/",
+      "published": "Mon, 29 Sep 2025 14:30:06 +0000",
+      "summary": "Key Takeaways Private Threat Briefs: 20+ private DFIR reports annually. &#160; Contact us today for pricing or a demo! &#160; Table of Contents: Case Summary Analysts Initial Access Execution Persistence Privilege Escalation Defense Evasion Credential Access Discovery Lateral Movement Command and Control Exfiltration Impact Timeline Diamond Model Indicators Detections MITRE ATT&#38;CK Case Summary",
+      "cves": []
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "Blurring the Lines: Intrusion Shows Connection With Three Major Ransomware Gangs",
+      "url": "https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/",
+      "published": "Mon, 08 Sep 2025 14:20:31 +0000",
+      "summary": "Key Takeaways Private Threat Briefs: 20+ private DFIR reports annually. Contact us today for pricing or a demo! Table of Contents: Case Summary Analysts Initial Access Execution Persistence Privilege Escalation Defense Evasion Credential Access Discovery Lateral Movement Collection Command and Control Exfiltration Impact Timeline Diamond Model Indicators Detections MITRE ATT&#38;CK Case Summary Th",
+      "cves": []
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "Flash Alert: From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira",
+      "url": "https://thedfirreport.com/2025/08/05/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-2/",
+      "published": "Tue, 05 Aug 2025 21:30:00 +0000",
+      "summary": "Overview Bumblebee malware has been an initial access tool used by threat actors since late 2021. In 2023 the malware was first reported as using SEO poisoning as a delivery mechanism. Recently in May of 2025 Cyjax reported on a campaign using this method again, impersonating various IT tools. We observed a similar campaign in [&#8230;] The post Flash Alert: From Bing Search to Ransomware: Bumbleb",
+      "cves": []
+    },
+    {
+      "source": "The DFIR Report",
+      "title": "KongTuke FileFix Leads to New Interlock RAT Variant",
+      "url": "https://thedfirreport.com/2025/07/14/kongtuke-filefix-leads-to-new-interlock-rat-variant/",
+      "published": "Mon, 14 Jul 2025 00:50:41 +0000",
+      "summary": "Researchers from The DFIR Report, in partnership with Proofpoint, have identified a new and resilient variant of the Interlock ransomware group&#8217;s remote access trojan (RAT). This new malware, a shift from the previously identified JavaScript-based Interlock RAT (aka NodeSnake), uses PHP and is being used in a widespread campaign. Since May 2025, activity related to [&#8230;] The post KongTuk",
+      "cves": []
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149561.",
+      "cves": [
+        "CVE-2026-149561"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149560.",
+      "cves": [
+        "CVE-2026-149560"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149559.",
+      "cves": [
+        "CVE-2026-149559"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121878.",
+      "cves": [
+        "CVE-2026-121878"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132553.",
+      "cves": [
+        "CVE-2026-132553"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132552.",
+      "cves": [
+        "CVE-2026-132552"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132551.",
+      "cves": [
+        "CVE-2026-132551"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-76430.",
+      "cves": [
+        "CVE-2026-76430"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1276/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-126960.",
+      "cves": [
+        "CVE-2026-126960"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
+      "cves": []
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135195.",
+      "cves": [
+        "CVE-2026-135195"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135196.",
+      "cves": [
+        "CVE-2026-135196"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135197.",
+      "cves": [
+        "CVE-2026-135197"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135198.",
+      "cves": [
+        "CVE-2026-135198"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
+      "cves": []
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121879.",
+      "cves": [
+        "CVE-2026-121879"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
+      "published": "Tue, 15 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-127507.",
+      "cves": [
+        "CVE-2026-127507"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1267/",
+      "published": "Fri, 11 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.0. The following CVEs are assigned: CVE-2026-149744.",
+      "cves": [
+        "CVE-2026-149744"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1266/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149741.",
+      "cves": [
+        "CVE-2026-149741"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1265/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149734.",
+      "cves": [
+        "CVE-2026-149734"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1264/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.5. The following CVEs are assigned: CVE-2026-149733.",
+      "cves": [
+        "CVE-2026-149733"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149731.",
+      "cves": [
+        "CVE-2026-149731"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1262/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.3. The following CVEs are assigned: CVE-2026-149730.",
+      "cves": [
+        "CVE-2026-149730"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1261/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.9. The following CVEs are assigned: CVE-2026-149729.",
+      "cves": [
+        "CVE-2026-149729"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1260/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.9. The following CVEs are assigned: CVE-2026-149728.",
+      "cves": [
+        "CVE-2026-149728"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1259/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149727.",
+      "cves": [
+        "CVE-2026-149727"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1258: (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1258/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149726.",
+      "cves": [
+        "CVE-2026-149726"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1257/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 4.3. The following CVEs are assigned: CVE-2026-149725.",
+      "cves": [
+        "CVE-2026-149725"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1256: Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1256/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 8.0. The following CVEs are assigned: CVE-2026-149724.",
+      "cves": [
+        "CVE-2026-149724"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-149722.",
+      "cves": [
+        "CVE-2026-149722"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1254: (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1254/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.1. The following CVEs are assigned: CVE-2026-149721.",
+      "cves": [
+        "CVE-2026-149721"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1253/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 4.3. The following CVEs are assigned: CVE-2026-149720.",
+      "cves": [
+        "CVE-2026-149720"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1252/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.1. The following CVEs are assigned: CVE-2026-149719.",
+      "cves": [
+        "CVE-2026-149719"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1251: e2fsprogs tune2fs EXT4 File System Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1251/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of e2fsprogs. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149743.",
+      "cves": [
+        "CVE-2026-149743"
+      ]
+    },
+    {
+      "source": "Zero Day Initiative",
+      "title": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
+      "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+      "published": "Thu, 10 Dec 2026 00:00:00 -0600",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+      "cves": [
+        "CVE-2026-136817"
+      ]
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "Pour one out for our incident response friends",
+      "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "published": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+      "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "published": "Fri, 11 Dec 2026 01:30:30 GMT",
+      "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.",
+      "cves": [
+        "CVE-2026-105519"
+      ]
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "Planning for the holidays, and your next cybersecurity event",
+      "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+      "published": "Thu, 10 Dec 2026 19:00:00 GMT",
+      "summary": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "published": "Thu, 10 Dec 2026 00:22:19 GMT",
+      "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.",
+      "cves": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ]
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "published": "Tue, 08 Dec 2026 21:47:53 GMT",
+      "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "The Good Chocolate",
+      "url": "https://blog.talosintelligence.com/the-good-chocolate/",
+      "published": "Thu, 03 Dec 2026 19:00:00 GMT",
+      "summary": "Who can resist skipping straight to the \"Good Chocolate\" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+      "published": "Thu, 03 Dec 2026 11:00:00 GMT",
+      "summary": "Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+      "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+      "published": "Tue, 01 Dec 2026 11:00:00 GMT",
+      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+      "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
+      "published": "Wed, 25 Nov 2026 19:00:00 GMT",
+      "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+      "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
+      "summary": "The OpenAI-linked swarm activity in 2026 is fully traceable through public records. This blog analyzes its tradecraft and compares it to early signals and behaviors from current agentic attack activity seen in the wild.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "Securing Grandma's groceries with Pierre Cadieux",
+      "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/",
+      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
+      "summary": "Pierre takes us back to his early days on help desks in the 90s, where learning to correlate logs between Windows and Unix systems sparked the curiosity that eventually led him to security.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "The internet needs a nap (and you do, too)",
+      "url": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/",
+      "published": "Thu, 19 Nov 2026 19:00:00 GMT",
+      "summary": "Bill takes a break from the non-stop breaking news to promote prioritizing environmental awareness and team stability over reactive patching.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "The challenge of defending against bulletproof dead drops on public blockchains",
+      "url": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/",
+      "published": "Wed, 18 Nov 2026 11:00:00 GMT",
+      "summary": "The evolution of malware command-and-control (C2) infrastructure has shifted away from fragile, centralized servers and hardcoded domains toward resilient, decentralized blockchain networks that eliminate single points of failure.",
+      "cves": []
+    },
+    {
+      "source": "Cisco Talos",
+      "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+      "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
+      "published": "Wed, 18 Nov 2026 11:00:00 GMT",
+      "summary": "Cisco Talos discovered malicious infrastructure associated with a financially motivated threat group we are tracking as UAT-12643.",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+      "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
+      "published": "Fri, 18 Dec 2026 15:00:21 +0000",
+      "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "The Future of OAuth Threats",
+      "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
+      "published": "Wed, 16 Dec 2026 23:00:45 +0000",
+      "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "published": "Tue, 15 Dec 2026 15:00:08 +0000",
+      "summary": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+      "published": "Mon, 14 Dec 2026 23:00:26 +0000",
+      "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+      "published": "Fri, 11 Dec 2026 18:38:29 +0000",
+      "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12) appeared first on Unit 42 .",
+      "cves": [
+        "CVE-2026-105519",
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ]
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+      "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
+      "published": "Wed, 09 Dec 2026 17:40:58 +0000",
+      "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "published": "Mon, 07 Dec 2026 23:00:42 +0000",
+      "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
+      "published": "Thu, 03 Dec 2026 23:00:13 +0000",
+      "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "Perspectives on the Cryptographic Threat Horizon",
+      "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
+      "published": "Wed, 02 Dec 2026 23:00:38 +0000",
+      "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "published": "Wed, 02 Dec 2026 15:00:42 +0000",
+      "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+      "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
+      "published": "Tue, 01 Dec 2026 23:00:43 +0000",
+      "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+      "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
+      "published": "Tue, 01 Dec 2026 21:45:59 +0000",
+      "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+      "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+      "published": "Mon, 30 Nov 2026 22:00:04 +0000",
+      "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
+      "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
+      "published": "Wed, 25 Nov 2026 15:00:09 +0000",
+      "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
+      "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+      "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
+      "published": "Tue, 24 Nov 2026 23:00:14 +0000",
+      "summary": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance. The post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42 .",
+      "cves": [
+        "CVE-2026-123633"
+      ]
+    },
+    {
+      "source": "Securelist",
+      "title": "A new Rekoobe variant seen in the wild",
+      "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "published": "Fri, 18 Dec 2026 08:00:20 +0000",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "published": "Thu, 17 Dec 2026 14:28:47 +0000",
+      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+      "url": "https://securelist.com/python-pickle-exploitation/122317/",
+      "published": "Wed, 16 Dec 2026 08:00:30 +0000",
+      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "published": "Tue, 15 Dec 2026 08:48:06 +0000",
+      "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+      "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+      "published": "Mon, 14 Dec 2026 10:00:49 +0000",
+      "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "How we use ML tools to detect lateral movement",
+      "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
+      "published": "Fri, 11 Dec 2026 10:00:07 +0000",
+      "summary": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+      "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
+      "published": "Thu, 10 Dec 2026 14:00:31 +0000",
+      "summary": ".NET, CVE-2026-142748, Microsoft, Microsoft Windows, NemesIIS, Vulnerabilities and exploits, Zero-day vulnerabilities",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Securelist",
+      "title": "Kaspersky Security Bulletin 2026. Statistics",
+      "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
+      "published": "Tue, 08 Dec 2026 07:05:39 +0000",
+      "summary": "Kaspersky Security Bulletin 2026 contains global and regional statistics on malware and potentially unwanted software for the period from November 2025 to October 2026.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+      "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+      "published": "Thu, 03 Dec 2026 07:00:00 +0000",
+      "summary": "How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains in Russia.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Exploits and vulnerabilities in Q3 2026",
+      "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
+      "published": "Tue, 01 Dec 2026 10:00:35 +0000",
+      "summary": "This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "My IoT devices are no longer supported – is my smart home safe?",
+      "url": "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/",
+      "published": "Thu, 19 Nov 2026 08:00:00 +0000",
+      "summary": "End-of-life smart devices can be a security risk if left unmanaged – here’s what to do instead",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Who was that trying to phone me just now? How one-ring phone scams work",
+      "url": "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/",
+      "published": "Wed, 18 Nov 2026 10:00:00 +0000",
+      "summary": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Is it safe to upload my passport or ID online?",
+      "url": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/",
+      "published": "Mon, 16 Nov 2026 09:55:00 +0000",
+      "summary": "Sometimes we have no choice but to share some of our most sensitive identification documents and biometrics with third-party services. Here’s how to minimize the risk.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "GTA VI isn’t out yet – and the scams are already in full swing",
+      "url": "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/",
+      "published": "Fri, 13 Nov 2026 10:00:00 +0000",
+      "summary": "Cybercriminals attempt to cash in on the hype around the game, luring fans with malware-laced downloads and ‘early access’ that doesn’t exist",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
+      "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+      "published": "Tue, 10 Nov 2026 09:57:00 +0000",
+      "summary": "ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&C mechanism, and sophisticated .NET execution tricks",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
+      "url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+      "published": "Wed, 04 Nov 2026 09:55:00 +0000",
+      "summary": "ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
+      "url": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
+      "published": "Tue, 03 Nov 2026 09:50:00 +0000",
+      "summary": "ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "When confusion reigns, trusted vendors must guide their SMB customers",
+      "url": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/",
+      "published": "Mon, 02 Nov 2026 09:55:00 +0000",
+      "summary": "SMBs need guided onboarding and supervised protection to optimize their investments",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "This month in security with Tony Anscombe – October 2026 edition",
+      "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/",
+      "published": "Fri, 30 Oct 2026 15:03:14 +0000",
+      "summary": "The PHP2Shell disclosure and other major cybersecurity news this month brought into relief the need for well-thought-out cyber-readiness plans",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Amatera: How the prolific infostealer works and spreads",
+      "url": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/",
+      "published": "Thu, 29 Oct 2026 08:00:00 +0000",
+      "summary": "The malware that topped ESET’s infostealer detections in Latin America in the first half of 2026 is an example of how cybercrime has professionalized",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Lessons from cybersecurity Black Week",
+      "url": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/",
+      "published": "Wed, 28 Oct 2026 10:33:51 +0000",
+      "summary": "A critical PHP flaw, leaked Linux kernel reports, a poisoned LiteLLM release, and more, all in seven days. Which threats called for immediate action, and which generated more noise than real danger?",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "ESET APT Activity Report Q2 2026–Q3 2026",
+      "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/",
+      "published": "Wed, 28 Oct 2026 09:45:00 +0000",
+      "summary": "An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q2 2026 and Q3 2026",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "PHP2Shell: What to know about two critical PHP flaws",
+      "url": "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/",
+      "published": "Mon, 26 Oct 2026 13:25:00 +0000",
+      "summary": "Here's the lowdown on CVE-2026-109618 and CVE-2026-109619, as well as what website owners and IT teams should do to stay safe – all in a little more than two minutes",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ]
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
+      "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
+      "published": "Thu, 22 Oct 2026 08:45:00 +0000",
+      "summary": "ESET researchers uncover MythicRatatoskr – a previously unknown Go-based backdoor hiding its C&C server inside the Yggdrasil mesh network – that paved the way for a destructive attack against a Ukrainian grain firm",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Is the ad a scam? How to tell before you click",
+      "url": "https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/",
+      "published": "Tue, 20 Oct 2026 09:00:00 +0000",
+      "summary": "You can trust a social media platform and still get scammed by an ad running on it",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Inbox flooded with sign-up messages? Email bombing explained",
+      "url": "https://www.welivesecurity.com/en/cybersecurity/inbox-flooded-signup-messages-email-bombing/",
+      "published": "Fri, 16 Oct 2026 09:00:00 +0000",
+      "summary": "If you’re suddenly being overwhelmed with sign-up emails, it could very well be a sign of something more serious",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment",
+      "url": "https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/",
+      "published": "Wed, 14 Oct 2026 09:00:00 +0000",
+      "summary": "Open Enrollment is peak season for Medicare fraud – here’s how to tell real outreach from fakes and keep your details safe",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "What to do when a data breach notice doesn't say much",
+      "url": "https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/",
+      "published": "Mon, 12 Oct 2026 09:00:00 +0000",
+      "summary": "Data breach notifications are telling victims less than ever. What the company leaves out can still shape what you do next.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "MATCHBOIL: New tricks, same old evil intentions",
+      "url": "https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/",
+      "published": "Thu, 08 Oct 2026 08:45:00 +0000",
+      "summary": "ESET Research catalogs the changes of UAC-0099’s MATCHBOIL downloader from 2024 to 2026",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Inside a brand deal scam targeting YouTube creators",
+      "url": "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/",
+      "published": "Wed, 07 Oct 2026 09:00:00 +0000",
+      "summary": "A plausible-sounding sponsorship offer could mask an attempt to compromise your Google account",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "The quest for simplicity: Why SMBs want advanced protection without the complexity",
+      "url": "https://www.welivesecurity.com/en/business-security/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/",
+      "published": "Tue, 06 Oct 2026 09:00:00 +0000",
+      "summary": "The cybersecurity market is often making it tougher for SMBs to keep threats at bay",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "This month in security with Tony Anscombe – September 2026 edition",
+      "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-september-2026/",
+      "published": "Wed, 30 Sep 2026 08:00:00 +0000",
+      "summary": "Autonomous AI agents go on a hacking spree, and Microsoft ships what used to be a year's worth of security patches in one go – here's how to keep pace",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Timeshare exit scams: From fake buyers to recovery fraud",
+      "url": "https://www.welivesecurity.com/en/scams/timeshare-exit-scams-fake-buyers-recovery-scams/",
+      "published": "Tue, 29 Sep 2026 09:00:00 +0000",
+      "summary": "Con artists are targeting timeshare owners who want out – and some victims are hit twice",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "The devil is still in the email – but wears a new mask",
+      "url": "https://www.welivesecurity.com/en/business-security/devil-email-wearing-new-mask/",
+      "published": "Mon, 28 Sep 2026 09:00:00 +0000",
+      "summary": "When phishing can increasingly pass familiar checks, avoiding or limiting the damage depends on how quickly your company can detect and contain the attack",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Is that vibe coded app safe? 5 checks before you download",
+      "url": "https://www.welivesecurity.com/en/mobile-security/is-new-vibe-coded-app-safe-5-questions-ask-first/",
+      "published": "Fri, 25 Sep 2026 09:00:00 +0000",
+      "summary": "As AI lets anyone build software, here’s how to vet that shiny new app before it exposes your data",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Been told to pay at a Bitcoin ATM? Read this first",
+      "url": "https://www.welivesecurity.com/en/scams/been-told-pay-bitcoin-atm-read-first/",
+      "published": "Thu, 24 Sep 2026 09:00:00 +0000",
+      "summary": "Crypto ATM scams often follow a predictable script – here’s how to recognize it and what to do if you’ve already been caught out",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Looking for free Robux? Here’s what’s real, and what’s a scam",
+      "url": "https://www.welivesecurity.com/en/kids-online/looking-for-free-robux-heres-whats-real-whats-scam/",
+      "published": "Tue, 22 Sep 2026 09:00:00 +0000",
+      "summary": "Fake giveaways, free Robux generators and lookalike login pages all target the same thing – your Roblox account",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "The SMB cybersecurity squeeze: AI agents at work, old attacks in overdrive",
+      "url": "https://www.welivesecurity.com/en/business-security/smb-cybersecurity-squeeze-ai-agents-work-old-attacks-overdrive/",
+      "published": "Mon, 21 Sep 2026 09:00:00 +0000",
+      "summary": "As AI opens new paths to company data while making familiar attacks faster and cheaper, SMBs need protection designed around the time and expertise available to operate it",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "‘Nudify’ apps: What to do if someone makes a fake nude of you",
+      "url": "https://www.welivesecurity.com/en/privacy/nudify-apps-fake-nude-you/",
+      "published": "Fri, 18 Sep 2026 09:00:00 +0000",
+      "summary": "Whether you’re a victim, the parent of a victim, or just concerned, here’s what you can do about fake nude images",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Beware the SparroWock: The backdoor that bites, the commands that catch",
+      "url": "https://www.welivesecurity.com/en/eset-research/beware-sparrowock-backdoor-bites-commands-catch/",
+      "published": "Thu, 17 Sep 2026 08:50:00 +0000",
+      "summary": "ESET researchers document SparroWocky, the new flagship backdoor of the FamousSparrow APT group",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Cyberthreats are moving faster than SMBs: Readiness must accelerate",
+      "url": "https://www.welivesecurity.com/en/business-security/cyberthreats-moving-faster-smbs-readiness-must-accelerate/",
+      "published": "Wed, 16 Sep 2026 09:00:00 +0000",
+      "summary": "As AI adoption expands the attack surface and adds to the security workload, businesses need automation backed by experts",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "GuardBreaker: Derailing AI-assisted malware analysis with a code comment",
+      "url": "https://www.welivesecurity.com/en/business-security/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/",
+      "published": "Thu, 10 Sep 2026 09:00:00 +0000",
+      "summary": "LLM-based code scanners won’t help attackers build a nuclear weapon, but that refusal could work in their favor",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Safe word: What is it and why do you need one?",
+      "url": "https://www.welivesecurity.com/en/cybersecurity/safe-word-what-why-need-one/",
+      "published": "Wed, 09 Sep 2026 09:00:00 +0000",
+      "summary": "AI scams are now hyper-realistic. But there’s one simple way to see through them.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "I’ve been deepfaked: What do I do?",
+      "url": "https://www.welivesecurity.com/en/how-to/ive-been-deepfaked-what-do/",
+      "published": "Wed, 02 Sep 2026 11:48:09 +0000",
+      "summary": "Don’t panic if you spot an illegally created image or video of you online – there are ways to request its removal",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "This month in security with Tony Anscombe – August 2026 edition",
+      "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-august-2026/",
+      "published": "Mon, 31 Aug 2026 08:55:00 +0000",
+      "summary": "Details about the Hugging Face hack, critical infrastructure under attack, a spoofed in-flight Wi-Fi network, and more of this month's cybersecurity news",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "AI Phishing in 2027: Four Predictions for Security Leaders",
+      "url": "https://cofense.com/blog/ai-phishing-in-2027-four-predictions-for-security-leaders",
+      "published": "Thu, 17 Dec 2026 00:00:00 -0600",
+      "summary": "Cofense’s Max Gannon and Chance Caldwell share four predictions for AI-driven phishing in 2027, including real-time personalization of phishing pages and continuous AI-driven campaign testing. They explore how growing third-party technology risks and increasingly convincing phishing emails will require organizations to rethink traditional defenses and what they teach employees to trust. To prepare",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Closing the Deal: How Threat Actors Are Targeting the Real Estate and Rental and Leasing Sector",
+      "url": "https://cofense.com/blog/closing-the-deal-how-threat-actors-are-targeting-the-real-estate-and-rental-and-leasing-sector",
+      "published": "Wed, 16 Dec 2026 00:00:00 -0600",
+      "summary": "Phishing email volume targeting the real estate and rental and leasing sector increased by more than 100% between January and September 2026. Threat actors are exploiting industry-specific business practices, including communication with unfamiliar senders, reliance on file-sharing services, and time-sensitive, high-value transactions. Cofense Intelligence highlights the limitations of traditional",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign",
+      "url": "https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign",
+      "published": "Tue, 15 Dec 2026 00:00:00 -0600",
+      "summary": "The Cofense Phishing Defense Center uncovered a phishing campaign impersonating NVIDIA and OpenAI, exploiting enthusiasm surrounding AI advancements through fake webinar invitations and promises of exclusive early access. Threat actors use convincing calendar invitations, branded landing pages, and fraudulent Microsoft and Google login prompts to establish credibility and steal corporate credentia",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Phishing Defense During Critical Service Outages",
+      "url": "https://cofense.com/blog/phishing-defense-during-critical-service-outages",
+      "published": "Fri, 04 Dec 2026 00:00:00 -0600",
+      "summary": "Recent cyberattacks targeting critical infrastructure across Europe highlight a concerning pattern of widespread disruption, with AI accelerating attacks and threat actors continuing to exploit basic security vulnerabilities. The blog explores the implications for government, finance, healthcare, and food supply organizations, emphasizing how threat actors exploit service disruptions to launch con",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers",
+      "url": "https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers",
+      "published": "Wed, 02 Dec 2026 00:00:00 -0600",
+      "summary": "Threat actors are sending emails that push a fake software update page, most often posing as Adobe, and the update installs a technically legitimate remote access tool that is abused as a remote access trojan which lets them see and control the victim’s computer and even install additional malware. Cofense Intelligence reporting on this activity from January to October of 2026 is up more than 5x o",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "The Next Cyberattack Won’t Wait. Are You Ready?",
+      "url": "https://cofense.com/blog/the-next-cyberattack-won-t-wait-are-you-ready",
+      "published": "Tue, 24 Nov 2026 00:00:00 -0600",
+      "summary": "During the last several days, there has been an unprecedented number of unique cyberattacks across the globe. These attacks have evaded AI automation detection and defenses, impacting large enterprises. Multilayered protection is essential. Cofense combines AI-driven detection, human expertise, and rapid remediation to help organizations stay protected.",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Automation You Can Explain: Why AI-Driven Phishing Defense Needs Human Oversight",
+      "url": "https://cofense.com/blog/automation-you-can-explain-why-ai-driven-phishing-defense-needs-human-oversight",
+      "published": "Tue, 24 Nov 2026 00:00:00 -0600",
+      "summary": "While AI may speed up detection and response of phishing threats, organizations still need people who are accountable for automated decisions. “Human-in-the-lead” is the recommended approach, as mentioned by Gartner® in their report “Reduce AI Risk by Making Human “Guardians” Your Last Line of Defense”, where humans have authority over automated actions.",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Fake Deals, Real Threats: Black Friday Phishing Targets Microsoft Accounts",
+      "url": "https://cofense.com/blog/fake-deals,-real-threats-black-friday-phishing-targets-microsoft-accounts",
+      "published": "Mon, 23 Nov 2026 00:00:00 -0600",
+      "summary": "The Cofense Phishing Defense Center (PDC) identified a Black Friday-themed phishing campaign using fake promotional offers to target Microsoft accounts. The attack redirects victims through deceptive webpages, including a fake Adobe Acrobat document, before prompting them to complete a fraudulent Microsoft device code authentication process. By exploiting this process, threat actors attempt to gai",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Betrayed Expectations: Malware Delivery via Common Brands",
+      "url": "https://cofense.com/blog/betrayed-expectations-malware-delivery-via-common-brands",
+      "published": "Wed, 18 Nov 2026 00:00:00 -0600",
+      "summary": "Cofense Intelligence has found that phishing campaigns abusing brand names to deliver malware rose 239% in the first half of 2026 compared with the same period in 2025, with Adobe, the Social Security Administration, Docusign, the IRS, and Zoom among the most impersonated. Attackers deliver legitimate remote access tools such as ConnectWise RAT, Datto RMM, and SimpleHelp, which are hard to block b",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Flash Alert: Weaponizing the November 2026 Microsoft Outage",
+      "url": "https://cofense.com/blog/flash-alert-weaponizing-the-november-2026-microsoft-outage",
+      "published": "Mon, 16 Nov 2026 00:00:00 -0600",
+      "summary": "Cofense Intelligence has identified an active credential phishing campaign exploiting the November 2026 Microsoft outage, with attackers impersonating Microsoft and urging recipients to restore supposedly held emails. The phishing emails direct victims to a convincing Microsoft 365 login page designed to steal credentials, using urgency and the disruption as tactics to increase credibility. Despit",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Cofense Advances AI-Driven Phishing Defense with Adaptive Classification and Automation",
+      "url": "https://cofense.com/blog/cofense-advances-ai-driven-phishing-defense-with-adaptive-classification-and-automation",
+      "published": "Thu, 12 Nov 2026 00:00:00 -0600",
+      "summary": "Cofense, the leader in AI-driven post-perimeter phishing defense, today announced enhancements to its Phishing Defense Platform with an updated AI Classification Engine (AICE) within its Phishing Remediation solution. &nbsp;AICE uses customer-trained AI to classify reported emails based on an organization's unique categories and enables automated processing of high-confidence decisions. This helps",
+      "cves": []
+    },
+    {
+      "source": "Cofense",
+      "title": "Would Your Employees Join a Fake Anthropic AI Preview?",
+      "url": "https://cofense.com/blog/would-your-employees-join-a-fake-anthropic-ai-preview",
+      "published": "Thu, 29 Oct 2026 00:00:00 -0500",
+      "summary": "Cofense Intelligence has identified a credential phishing campaign that exploits interest in emerging AI technology by sending fake invitations to an exclusive Anthropic AI preview. Threat actors abuse legitimate services, URL shorteners, and multiple CAPTCHAs to bypass traditional email security defenses and redirect victims to convincing Google and Microsoft login pages designed to steal credent",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261217",
+      "published": "Thu, 17 Dec 2026 17:00:00 -05:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "published": "Sat, 05 Dec 2026 09:00:00 -05:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261201",
+      "published": "Tue, 01 Dec 2026 10:00:00 -05:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "Suspicious Letters Containing White Powder Mailed to State and Local Election Officials, Media Organizations, and Public and Private Polling Companies",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261023-2",
+      "published": "Fri, 23 Oct 2026 14:00:00 -04:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "Critical Vulnerability Alert: PHP Core",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261023",
+      "published": "Fri, 23 Oct 2026 13:30:00 -04:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Supporting the UK through the migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+      "published": "Wed, 16 Dec 2026 12:00:00 +0000",
+      "summary": "How the NCSC will help organisations renew focus on PQC migration.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "published": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "UK NCSC",
+      "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+      "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+      "published": "Tue, 08 Dec 2026 12:00:00 +0000",
+      "summary": "Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Cryptographic agility: part of your PQC migration",
+      "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+      "published": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "summary": "Cryptography is developing more quickly than we are used to, and your approach needs to keep pace.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Why threat hunting should matter to every board",
+      "url": "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board",
+      "published": "Tue, 17 Nov 2026 12:00:00 +0000",
+      "summary": "Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "NCSC scheme will help critical organisations test their cyber defences",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
+      "published": "Wed, 11 Nov 2026 12:00:00 +0000",
+      "summary": "New NCSC Cyber Adversary Simulation scheme will help critical organisations strengthen their resilience through rigorous, real-world testing by trusted providers.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+      "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+      "published": "Tue, 03 Nov 2026 12:00:00 +0000",
+      "summary": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Artificial intelligence and cyber intrusion",
+      "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+      "published": "Tue, 03 Nov 2026 12:00:00 +0000",
+      "summary": "An NCSC assessment that examines current AI-enabled threat trends and projections of the threat landscape to 2028.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "From industry concern to practical action: the value of working with regulators",
+      "url": "https://www.ncsc.gov.uk/blogs/industry-concern-practical-action-value-working-regulators",
+      "published": "Tue, 27 Oct 2026 12:00:00 +0000",
+      "summary": "How industry, the NCSC and the FCA worked together to help organisations share information while protecting market integrity",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Critical security issue affecting PHP",
+      "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php",
+      "published": "Wed, 21 Oct 2026 12:00:00 +0000",
+      "summary": "Updated: The NCSC is encouraging UK organisations to take immediate action to mitigate a security issue affecting PHP (CVE-2026-109618 and CVE-2026-109619).",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ]
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Introducing a new AI chapter in the NCSC research problem book",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book",
+      "published": "Tue, 20 Oct 2026 12:00:00 +0000",
+      "summary": "A revolution is underway at the intersection of AI and cyber security.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Post-quantum updates to our TLS guidance",
+      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
+      "published": "Thu, 15 Oct 2026 12:00:00 +0000",
+      "summary": "The NCSC publishes its recommendations for configuring post-quantum cryptography in TLS. Now is time to migrate.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Using TLS to protect data",
+      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
+      "published": "Thu, 15 Oct 2026 12:00:00 +0000",
+      "summary": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Help the NCSC understand how organisations approach external attack surface risk",
+      "url": "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
+      "published": "Mon, 12 Oct 2026 12:00:00 +0000",
+      "summary": "We're looking to hear from people involved in evaluating, selecting or adopting EASM.",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Nodejs security advisory (AV26-1286)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286",
+      "published": "2026-12-18T13:56:34Z",
+      "summary": "Serial Number: AV26-1286 Date: December 18, 2026 As of December 17, 2026, Nodejs is affected by a vulnerability in the following product: node.js Prior to v26.15.1 Prior to 27.0.0-alpha.0.4.0 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Node.js 26.15.1 fixes a critical vulnerability in JSON.parse Nod",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Mitel security advisory (AV26-1227) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
+      "published": "2026-12-18T13:51:19Z",
+      "summary": "Serial Number: AV26-1227 Date: December 3, 2026 Updated: December 18, 2026 As of December 2, 2026, Mitel is affected by a vulnerability in the following products: MiCollab Prior to or equal to 10.3 (10.3.0.18) MiVoice Business Solution Virtual Instance (MiVB SVI) Prior to or equal to R2.1.0.9-2 Mitel indicates that vulnerabilities affecting Mitel MiCollab and MiVoice Business Solution Virtual Inst",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "ServiceNow security advisory (AV26-1285)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+      "published": "2026-12-18T13:21:53Z",
+      "summary": "Serial Number: AV26-1285 Date: December 18, 2026 As of December 17, 2026, ServiceNow is affected by vulnerabilities in the following product: ServiceNow AI Platform Prior to Australia Patch 5a W46 Prior to Australia Patch 5b W46 Prior to Australia Patch 5c Prior to Australia Patch 6 W46 Prior to Australia Patch 6m W46 Prior to Australia Patch 7 W46 Prior to Australia Patch 8 W46 Prior to Australia",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Progress security advisory (AV26-1284)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284",
+      "published": "2026-12-18T13:17:59Z",
+      "summary": "Serial Number: AV26-1284 Date: December 18, 2026 As of December 18, 2026, Progress Software is affected by vulnerabilities in the following product: Flowmon Prior to 12.5.12 Prior to 13.0.17 Prior to 13.1.6 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Product Alert Bulletin&nbsp;– December 2026&nbsp;",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Tenable security advisory (AV26-1283)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283",
+      "published": "2026-12-17T20:24:07Z",
+      "summary": "Serial number: AV26-1283 Date: December 17, 2026 As of December 17, 2026, Tenable is affected by vulnerabilities in the following product: Security Center Prior to 6.8.0 Prior to 6.9.1 Prior to 6.10.0 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. [R1] Stand-alone Security Patch Available for Tenable S",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Zimbra security advisory (AV26-1282)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282",
+      "published": "2026-12-17T20:14:29Z",
+      "summary": "Serial number: AV26-1282 Date: December 17, 2026 As of December 3, 2026, Zimbra is affected by vulnerabilities in the following product: Zimbra Collaboration Suite (ZCS) Prior to or equal to 10.1.23 (Daffodil) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. What's New in Zimbra 10.1.23 (Daffodil) Zimbra",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Acronis security advisory (AV26-1281)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281",
+      "published": "2026-12-17T20:09:01Z",
+      "summary": "Serial number: AV26-1281 Date: December 17, 2026 As of December 17, 2026, Acronis is affected by vulnerabilities in the following product: Acronis Backup plugin for cPanel &amp; WHM Prior to 1.9.3.1039 Acronis indicates that CVE-2026-152070 and CVE-2026-152079 are exploited in the wild. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary up",
+      "cves": [
+        "CVE-2026-152070",
+        "CVE-2026-152079"
+      ]
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Apache Software Foundation security advisory (AV26-1280)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280",
+      "published": "2026-12-17T19:27:51Z",
+      "summary": "Serial number: AV26-1280 Date: December 17, 2026 As of December 17, 2026, Apache Software Foundation is affected by a vulnerability in the following product: Apache Traffic Server Prior to or equal to 10.2.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. [SECURITY] Multiple vulnerabilities fixed in Apa",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "VMware security advisory (AV26-1279)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279",
+      "published": "2026-12-17T19:22:43Z",
+      "summary": "Serial number: AV26-1279 Date: December 17, 2026 As of December 17, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation Prior to ESXi-9.1.2.0-25946735 VMware vSphere Foundation Prior to ESXi-9.1.2.0-25946735 VMware Cloud Foundation Prior to ESXi-9.0.2.0200-25953133 VMware vSphere Foundation Prior to ESXi-9.0.2.0200-25953133 VMware ESX Prior to ESXi80U3m-2",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Drupal security advisory (AV26-1276) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276",
+      "published": "2026-12-17T18:46:57Z",
+      "summary": "Serial Number: AV26-1276 Date: December 17, 2026 As of December 16, 2026, Drupal is affected by a vulnerability in the following product: Drupal core Prior to 10.6.24 Prior to 11.4.15 Prior to 11.5.1 Prior to 12.0.1 Drupal indicates that CVE-2026-154269 is exploited in the wild. Update 1 On December 17, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-154269 to their Kn",
+      "cves": [
+        "CVE-2026-154269"
+      ]
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "PHP security advisory (AV26-1278)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278",
+      "published": "2026-12-17T16:34:01Z",
+      "summary": "Serial Number: AV26-1278 Date: December 17, 2026 As of December 17, 2026, PHP is affected by vulnerabilities in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. PHP Security Advisories PHP Security R",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "SonicWall security advisory (AV26-1277)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277",
+      "published": "2026-12-17T15:38:39Z",
+      "summary": "Serial Number: AV26-1277 Date: December 17, 2026 As of December 16, 2026, SonicWall is affected by vulnerabilities in the following product: Email Security (ES Appliance 5000, 5050, 7000, 7050, 9000, VMWare and Hyper-V) Prior to 10.0.37.8833 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. SonicWall Emai",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Barracuda security advisory (AV26-1275) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275",
+      "published": "2026-12-17T15:15:38Z",
+      "summary": "Serial number: AV26-1275 Date: December 17, 2026 As of December 16, 2026, Barracuda is affected by a vulnerability in the following product: Email Security Gateway (ESG) Prior to 9.4.0.033 Barracuda indicates that CVE-2026-151754 is exploited in the wild. Update 1 On December 17, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-151754 to their Known Exploited Vulnerabil",
+      "cves": [
+        "CVE-2026-151754"
+      ]
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Veeam security advisory (AV26-777) – Update 2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777",
+      "published": "2026-12-17T12:19:47Z",
+      "summary": "Serial Number: AV26-777 Date: August 4, 2026 Updated: December 17, 2026 As of August 4, 2026, Veeam is affected by vulnerabilities in the following products: ONE Prior to or equal to 13.1.0.7034 Service Provider Console Prior to 9.3.0.35057 Update 1 Open-source reporting indicates that CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild. Update 2 On December 16, 2026, Cybersecurity a",
+      "cves": [
+        "CVE-2026-58072",
+        "CVE-2026-58073"
+      ]
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
+      "published": "2026-12-17T12:15:06Z",
+      "summary": "Serial number: AV26-1243 Date: December 8, 2026 Updated: December 16, 2026 As of December 8, 2026, Microsoft is affected by vulnerabilities in the following products: .NET 10.0 .NET 11.0 Azure API Management (APIM) Azure Center for SAP Solutions Azure CycleCloud Azure DevOps Azure Functions Azure Portal Azure SQL Database Azure Storage Blobs client library for .NET Microsoft 365 Apps for Enterpris",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Nokia security advisory (AV26-1274)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
+      "published": "2026-12-16T20:04:09Z",
+      "summary": "Serial number: AV26-1274 Date: December 16, 2026 As of December 15, 2026, Nokia is affected by vulnerabilities in the following products: Nokia Policy Controller Prior to NPC VNF 23.8 (inclusive) ZTS Prior to 25.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2025-33021&nbsp;- An Improper Input Va",
+      "cves": [
+        "CVE-2025-33021"
+      ]
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Cisco security advisory (AV26-1273) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
+      "published": "2026-12-16T19:44:26Z",
+      "summary": "Serial number: AV26-1273 Date: December 16, 2026 As of December 16, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software Versions prior to 9.16.4.103, 9.18.4.94, 9.20.4.49, 9.22.3.26, 9.23.1.47 and 9.24.1.26 Cisco Secure Firewall Threat Defense (FTD) Software Versions prior to 7.0.10, 7.2.12, 7.4.8, 7.6.6, 7.7.13, 10.",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137",
+      "published": "2026-12-16T19:30:09Z",
+      "summary": "Serial number: AV26-1137 Date: November 10, 2026 Updated: December 16, 2026 As of November 10, 2026, SAP_SE is affected by vulnerabilities in the following products: SAP NetWeaver AS ABAP (Internet Communication Manager) Versions KRNL64UC 7.53, KERNEL 7.53, 7.54, 7.77, 7.93, 9.16, 9.18, 9.20 SAP Web Dispatcher Versions HDB 2.00, KRNL64UC 7.53, WEBDISP 7.53, 7.54, 7.77, 7.93, 9.16, XS_ADVANCED_RUNT",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "F5 security advisory (AV26-461) - Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461",
+      "published": "2026-12-16T19:09:15Z",
+      "summary": "Serial number: AV26-461 Date: May 13, 2026 Updated: December 16, 2026 On May 13, 2026, F5 published security updates for multiple products. Included were updates for the following: BIG-IP (all modules) – multiple versions BIG-IP APM – multiple versions BIG-IP Advanced WAF/ASM – multiple versions BIG-IP BIG-IP Advanced WAF/ASM and BIG-IP DDoS Hybrid Defender – multiple versions BIG-IP Next CNF – mu",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Fortinet security advisory (AV26-1256) – Update 2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+      "published": "2026-12-16T18:28:33Z",
+      "summary": "Serial number: AV26-1256 Date: December 10, 2026 Updated: December 16, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or equal to 7.6.7 Prior to or equal to 8.0.3 FortiAnalyzer Cloud Version 7.6.8 Version 8.0.1 Prior to or equal to 7.2.12 Prior",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "JetBrains security advisory (AV26-1272)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272",
+      "published": "2026-12-16T15:31:03Z",
+      "summary": "Serial number: AV26-1272 Date: December 16, 2026 As of December 15, 2026, JetBrains is affected by vulnerabilities in the following products: Bazel plugin Prior to 2026.3.2 Exposed Prior to 1.6.2 Hub Prior to 2026.3.2121 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. JetBrains Fixed Security Advisories",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Google security advisory (AV26-1271)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271",
+      "published": "2026-12-16T15:14:30Z",
+      "summary": "Serial number: AV26-1271 Date: December 16, 2026 As of December 15, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.107/.108 (Windows/Mac), and 159.0.8154.107 (Linux) The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Google Chrome ",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Oracle Corporation security advisory (AV26-1270)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270",
+      "published": "2026-12-16T15:07:39Z",
+      "summary": "Serial number: AV26-1270 Date: December 16, 2026 As of December 15, 2026, Oracle Corporation is affected by vulnerabilities in the following products: Helidon JD Edwards EnterpriseOne Tools Management Cloud Engine Oracle AI Database Private Agent Factory Oracle Access Manager Oracle Agile Engineering Data Management Oracle Application Testing Suite Oracle Autonomous Database Serverless Oracle Auto",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "SolarWinds security advisory (AV26-1269)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
+      "published": "2026-12-16T14:55:15Z",
+      "summary": "Serial number: AV26-1269 Date: December 16, 2026 As of December 15, 2026, SolarWinds is affected by a vulnerability in the following product: SolarWinds Observability Prior to or equal to 5.3.0 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. SolarWinds Observability Kubernetes Collector Information Disc",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "VMware security advisory (AV26-1203) – Update 2",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203",
+      "published": "2026-12-16T14:41:48Z",
+      "summary": "Serial Number: AV26-1203 Date: November 24, 2026 Updated: December 16, 2026 As of November 24, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation / VMware vSphere Foundation&nbsp;- vCenter 9.1.x.x versions prior to 9.1.2 9.0.x.x versions prior to 9.0.2.0300 VMware vCenter 8.0 versions prior to 8.0 U3m Version 7.0 VMware Cloud Foundation vCenter 5.x versi",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Mozilla security advisory (AV26-1268)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268",
+      "published": "2026-12-15T18:47:12Z",
+      "summary": "Serial Number: AV26-1268 Date: December 15, 2026 As of December 15, 2026, Mozilla is affected by a vulnerability in the following product: Firefox Prior to 162.0.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security Vulnerabilities fixed in Firefox 162.0.1&nbsp;— Mozilla Mozilla Foundation Security",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "GitLab security advisory (AV26-1267)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267",
+      "published": "2026-12-15T16:09:22Z",
+      "summary": "Serial number: AV26-1267 Date: December 15, 2026 As of December 15, 2026, GitLab is affected by vulnerabilities in the following products: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.4 Prior to 19.5.11 Prior to 19.4.13 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. GitLab Cr",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Apple security advisory (AV26-1266)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266",
+      "published": "2026-12-15T15:55:37Z",
+      "summary": "Serial number: AV26-1266 Date: December 15, 2026 As of December 14, 2026, Apple is affected by vulnerabilities in the following products: iOS and iPadOS Prior to 26.7.4 Prior to 27.3 MacOS Golden Gate Prior to 27.3 MacOS Tahoe Prior to 26.7.4 MacOS Sequoia Prior to 15.8.4 Safari Prior to 27.3 tvOS Prior to 27.3 visionOS Prior to 27.3 watchOS Prior to 27.3 XcodeOS Prior to 27.3 The Cyber Centre enc",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Progress security advisory (AV26-1265)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
+      "published": "2026-12-14T18:21:14Z",
+      "summary": "Serial Number: AV26-1265 Date: December 14, 2026 As of December 14, 2026, Progress is affected by vulnerabilities in the following product: ShareFile Storage Zones Controller Prior to or equal to v5.12.8 Prior to or equal to v6.1.x The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security vulnerability f",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Red Hat security advisory (AV26-1264)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264",
+      "published": "2026-12-14T13:25:50Z",
+      "summary": "Serial number: AV26-1264 Date: December 14, 2026 As of December 12, 2026, Red Hat is affected by vulnerabilities in the following products: OpenShift Virtualization 4 and 5 All versions Red Hat Openshift Data Foundation 4 and 5 All versions The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2026-123146",
+      "cves": [
+        "CVE-2026-123146"
+      ]
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Dell security advisory (AV26-1263)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263",
+      "published": "2026-12-14T13:18:46Z",
+      "summary": "Serial number: AV26-1263 Date: December 14, 2026 As of December 8, 2026, Dell is affected by a vulnerability in the following product: Container Storage Modules Prior to 1.18.0 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-448: Security Update for Dell Container Storage Modules Multi",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "PostgreSQL security advisory (AV26-1262)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
+      "published": "2026-12-11T20:19:21Z",
+      "summary": "Serial Number: AV26-1262 Date: December 11, 2026 As of December 10, 2026, pgadmin.org is affected by vulnerabilities in the following product: pgAdmin 4 Prior to 9.20 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. pgAdmin 4 v9.20 Released PostgreSQL Security Advisories",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "MongoDB security advisory (AV26-1261)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261",
+      "published": "2026-12-11T13:49:54Z",
+      "summary": "Serial Number: AV26-1261 Date: December&nbsp;11, 2026 As of December&nbsp;10, 2026, MongoDB is affected by a vulnerability in the following product: Python Driver Prior to or equal to&nbsp;4.20.2 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Out-of-bounds read in BSON array decoding PYTHON-6160 GridFS",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Microsoft security advisory (AV26-1260) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260",
+      "published": "2026-12-11T13:37:02Z",
+      "summary": "Serial number: AV26-1260 Date: December 10, 2026 Updated: December 11, 2026 As of December 10, 2026, Microsoft is affected by a vulnerability in the following products: Windows 10 Version 1607 Prior to 10.0.14393.9784 Windows 10 Version 1809 Prior to 10.0.17763.9625 Windows 10 Version 21H2 Prior to 10.0.19044.7943 Windows 10 Version 22H2 Prior to 10.0.19045.7943 Windows 11 Version 24H2 Prior to 10",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519",
+      "published": "2026-12-11T00:26:44Z",
+      "summary": "Number: AL26-031 Date: December 10, 2026 Audience This Alert is intended for IT professionals and managers. Purpose An Alert is used to raise awareness of a recently identified cyber threat that may impact cyber information assets, and to provide additional detection and mitigation advice to recipients. The Canadian Centre for Cyber Security (\"Cyber Centre\") is also available to provide additional",
+      "cves": [
+        "CVE-2026-105519"
+      ]
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+      "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
+      "published": "Thu, 17 Dec 2026 13:21:32 +1100",
+      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerability in Microsoft .NET Framework",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework",
+      "published": "Thu, 10 Dec 2026 12:40:10 +1100",
+      "summary": "Critical vulnerability in Microsoft’s .NET Framework (CVE-2026-142748) that could allow remote code execution on vulnerable web services.",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Further critical vulnerabilities in Microsoft web applications",
+      "url": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
+      "published": "Fri, 11 Dec 2026 16:26:22 +1100",
+      "summary": "ASD’s ACSC is aware of&nbsp;two additional vulnerabilities impacting Microsoft web applications and recommends urgent action.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Australian businesses targeted with fake IT support calls",
+      "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+      "published": "Thu, 10 Dec 2026 15:23:32 +1100",
+      "summary": "Alert on malicious cyber actors impersonating IT support through Microsoft Teams to gain remote access and steal organisational data in under 10 minutes.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Vulnerabilities are moving quickly, so patch, protect, prevent",
+      "url": "https://www.cyber.gov.au/alert/vulnerabilities-are-moving-quickly-so-patch-protect-prevent",
+      "published": "Tue, 17 Nov 2026 12:41:43 +1100",
+      "summary": "Actions&nbsp;organisations can take to identify internet-exposed systems, address vulnerabilities and reduce cyber security risk.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in Fortinet products",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-fortinet-products",
+      "published": "Fri, 23 Oct 2026 16:11:47 +1100",
+      "summary": "Fortinet have announced critical vulnerabilities in Fortinet products, and are releasing security updates which customers should implement as a priority.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in PHP",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-php",
+      "published": "Wed, 21 Oct 2026 14:01:26 +1100",
+      "summary": "A security release for two critical PHP vulnerabilities is set for public disclosure on 22 October 2026. PHP is widely used to power web applications.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Protecting operational technology and edge devices",
+      "url": "https://www.cyber.gov.au/alert/protecting-operational-technology-and-edge-devices",
+      "published": "Wed, 14 Oct 2026 13:17:37 +1100",
+      "summary": "Alert on the cyber security risks to operational technology (OT), including refrigeration and cooling technology, with mitigation advice and guidance for businesses and organisations that operate this technology.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in Citrix NetScaler ADC and Citrix NetScaler Gateway products",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-citrix-netscaler-adc-and-citrix-netscaler-gateway-products",
+      "published": "Thu, 01 Oct 2026 10:39:24 +1000",
+      "summary": "Alert for organisations to implement a high-priority patch addressing new vulnerabilities, under active exploitation in Citrix NetScaler ADC and Citrix NetScaler Gateway products.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Risks of AI misalignment to Australian organisations",
+      "url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
+      "published": "Fri, 25 Sep 2026 09:43:51 +1000",
+      "summary": "Alert on the risks of AI misalignment to Australian organisations, with mitigation advice and guidance on secure AI practices for organisations.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Active exploitation of Adobe Commerce and Magento Open Source vulnerability",
+      "url": "https://www.cyber.gov.au/alert/active-exploitation-of-adobe-commerce-and-magento-open-source-vulnerability",
+      "published": "Wed, 09 Sep 2026 12:58:57 +1000",
+      "summary": "Alert on active exploitation of a critical vulnerability in Adobe Commerce and Magento Open Source.",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
+      "url": "https://kb.cert.org/vuls/id/234332",
+      "published": "2026-12-16T17:32:48.534828+00:00",
+      "summary": "Overview A Rowhammer-based fault-injection vulnerability exists in the key generation process of CRYSTALS-Kyber (FIPS 203) and CRYSTALS-Dilithium (FIPS 204). An attacker running code (even unprivileged) on the target system can exploit this vulnerability during the secret vector sampling phase of key generation, which could allow them to recover the secret key. Exploitation could compromise the co",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#171529: MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly",
+      "url": "https://kb.cert.org/vuls/id/171529",
+      "published": "2026-12-15T15:26:08.377456+00:00",
+      "summary": "Overview Multiple generations of MediaTek's WiFi Access Point (AP) drivers contain a heap-based buffer overflow in the 802.11 fragment reassembly code. The flaw can be triggered pre‑authentication by an attacker within wireless range and may allow remote code execution with kernel privileges on affected devices. Description MediaTek WiFi AP drivers implement 802.11 fragment reassembly using a stat",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers",
+      "url": "https://kb.cert.org/vuls/id/690630",
+      "published": "2026-12-15T15:13:07.325400+00:00",
+      "summary": "Overview Multiple vulnerabilities have been identified in various versions of SmartOS that impact ADTRAN and SmartRG routers. An attacker with access to the SmartOS management interface can perform malicious activity to compromise the SmartOS based device. Successful exploitation can result in unauthenticated (or in some cases authenticated) code execution, arbitrary file read/write, memory exhaus",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#368168: Multiple versions of SmartOS contain an OS command injection vulnerability",
+      "url": "https://kb.cert.org/vuls/id/368168",
+      "published": "2026-12-15T15:05:58.567871+00:00",
+      "summary": "Overview A command injection vulnerability exists in the web-based management interface ( /juci/diagnostics ) of SmartOS (from version 10.8.4.1 to 26.6.10.1). Multiple JSON-RPC methods used by the administrative panel accept user-supplied input that is insufficiently sanitized before being incorporated into operating system command execution. An authenticated attacker can exploit this flaw to exec",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#691395: Heap-based buffer overflow in orjson can lead to out-of-bounds write",
+      "url": "https://kb.cert.org/vuls/id/691395",
+      "published": "2026-12-08T17:39:53.299063+00:00",
+      "summary": "Overview Heap-based buffer overflow vulnerabilities have been identified in multiple versions and releases of the orjson package. An attacker with the ability to influence data structures or values passed to orjson.dumps() can exploit these vulnerabilities by providing specially crafted nested arrays or NumPy float64 arrays to the affected versions of orjson. Successful exploitation could allow th",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#604762: Multiple vendors vulnerable to Unicode Normalization Collision on macOS (APFS)",
+      "url": "https://kb.cert.org/vuls/id/604762",
+      "published": "2026-11-16T16:17:31.751246+00:00",
+      "summary": "Overview A mismatch between Apple File System (APFS) filesystem and path resolution for multiple applications allows attackers to bypass security exclusions using alternative Unicode spellings. By supplying an alternative Unicode spelling or case-folded variant (such as ß versus ss ) that bypasses the application's file write checks, a local attacker can overwrite files wherever the process has wr",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#644655: TightVNC and UltraVNC Viewer contains a heap-based buffer overflow",
+      "url": "https://kb.cert.org/vuls/id/644655",
+      "published": "2026-11-13T00:08:48.263098+00:00",
+      "summary": "Overview A heap-based buffer overflow exists in the Tight JPEG decoding component of the TightVNC Windows Viewer version 1.3.10 and affected UltraVNC Windows Viewers. An attacker controlling a malicious VNC server can trigger memory corruption by sending a specially crafted screen update. Successful exploitation can crash the viewer and may allow arbitrary code execution, although only denial of s",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#580079: Arbitrary file read/write vulnerability in ImageMagick-based applications with default configuration",
+      "url": "https://kb.cert.org/vuls/id/580079",
+      "published": "2026-11-12T18:12:09.576890+00:00",
+      "summary": "Overview Multiple arbitrary file read and write vulnerabilities have been identified in applications that use ImageMagick with insufficiently restrictive security policies. Collectively referred to as ImageTragick2 , these issues arise when ImageMagick processes attacker-controlled SVG or PostScript content using dangerous coders or delegates permitted by its default or application-supplied config",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#685399: PromZard context key code injection leads to remote code execution",
+      "url": "https://kb.cert.org/vuls/id/685399",
+      "published": "2026-11-12T15:09:39.357404+00:00",
+      "summary": "Overview The npm library promzard , versions 4.0.0 and earlier, is vulnerable to remote code execution due to direct string interpolation of context object keys, which allows unsanitized JavaScript code injection. Description promzard is a Node.js library designed to automate configuration workflows by evaluating template modules and generating data objects via interactive prompting. The library a",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#944667: ComfyUI-Easy-Use contains unauthenticated path traversal vulnerability",
+      "url": "https://kb.cert.org/vuls/id/944667",
+      "published": "2026-11-12T14:48:14.492460+00:00",
+      "summary": "Overview ComfyUI-Easy-Use version 1.4.1 and earlier contains a vulnerability in its save_preview() handler that allows an unauthenticated attacker to overwrite an installed custom node’s Python file. An attacker who can reach the affected ComfyUI instance over the network can use the overwrite to execute arbitrary code when ComfyUI restarts. Description ComfyUI is a node-based interface for buildi",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#188754: FrodoBots EarthRover Mini+ firmware contains multiple vulnerabilities",
+      "url": "https://kb.cert.org/vuls/id/188754",
+      "published": "2026-11-09T16:21:18.111696+00:00",
+      "summary": "Overview Multiple vulnerabilities in the FrodoBots EarthRover Mini+ firmware (version 6.2.4_6.2.5_0.614.0) may allow remote code execution, unauthorized access to onboard sensors, disclosure of sensitive information, and full compromise of affected devices. Exploitation may enable an attacker to remotely control the rover, access audiovisual streams, or pivot into the user’s network. Description T",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#385711: PrestaShop debug mode configuration allows PHP code injection",
+      "url": "https://kb.cert.org/vuls/id/385711",
+      "published": "2026-11-09T14:53:28.663539+00:00",
+      "summary": "Overview PrestaShop's back-office Performance &gt; Debug mode functionality contains a PHP code injection vulnerability. An authenticated attacker with permission to modify debug-mode configuration can submit crafted cookie configuration values that are written into an executable PHP configuration file. Successful exploitation could allow arbitrary code execution with the privileges of the PHP pro",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#124705: BaseChat – Audio Dating App, Android version 9.8.1, contains multiple vulnerabilities",
+      "url": "https://kb.cert.org/vuls/id/124705",
+      "published": "2026-11-03T15:42:35.704372+00:00",
+      "summary": "Overview Multiple vulnerabilities have been identified in the Android application, BaseChat – Audio Dating App, version 9.8.1, which ultimately compromise the privacy of users’ personal data and activity. Description BaseChat is an online dating platform built in Flutter and targeted toward users over 18. It facilitates anonymous, voice-first interaction between users. Three distinct vulnerabiliti",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#203719: INFINITT PACS System Manager contains multiple code execution vulnerabilities",
+      "url": "https://kb.cert.org/vuls/id/203719",
+      "published": "2026-11-02T15:38:19.438399+00:00",
+      "summary": "Overview INFINITT PACS installations using System Manager versions 3.0.11.3 and 3.0.11.5 contain vulnerabilities that may allow an attacker to execute arbitrary code. INFINITT Healthcare has remediated the issues in System Manager versions 3.0.12.3 and 3.0.12.5. Description INFINITT PACS is an enterprise web-based medical imaging platform that stores, retrieves, and displays patient scans. CVE-202",
+      "cves": []
+    },
+    {
+      "source": "CERT Coordination Center",
+      "title": "VU#701544: Retraction of mpc-lib hardened derivation fails to protect ancestor isolation",
+      "url": "https://kb.cert.org/vuls/id/701544",
+      "published": "2026-10-26T22:45:54.629708+00:00",
+      "summary": "Overview Fireblocks' mpc-lib library contains a cryptographic fail-open vulnerability in its BIP32 hardened derivation implementation in the case of a missing private parent key. This breaks the ancestor isolation property of hardened derivation, allowing an attacker with a compromised lower-level signer share to recover the higher-level share it was derived from. After reviewing the feedback from",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "published": "Wed, 16 Dec 2026 03:00:29 +0000",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "published": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a ne",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "published": "Wed, 09 Dec 2026 00:42:14 +0000",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "published": "Wed, 02 Dec 2026 15:17:48 +0000",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do no",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "published": "Sat, 21 Nov 2026 00:36:39 +0000",
+      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "published": "Wed, 18 Nov 2026 02:52:04 +0000",
+      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "Who Runs the Ransomware Group Qilin?",
+      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+      "published": "Wed, 11 Nov 2026 18:06:01 +0000",
+      "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+      "published": "Tue, 10 Nov 2026 21:55:03 +0000",
+      "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "Want to Rent an Internet Address at the White House?",
+      "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+      "published": "Thu, 05 Nov 2026 04:36:17 +0000",
+      "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
+      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+      "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+      "published": "Tue, 03 Nov 2026 02:24:31 +0000",
+      "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised ",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "published": "Fri, 18 Dec 2026 15:22:00 GMT",
+      "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+      "cves": [
+        "CVE-2017-10271"
+      ]
+    },
+    {
+      "source": "The Record",
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "published": "Fri, 18 Dec 2026 15:21:00 GMT",
+      "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "published": "Fri, 18 Dec 2026 14:20:00 GMT",
+      "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "published": "Fri, 18 Dec 2026 11:26:00 GMT",
+      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "published": "Fri, 18 Dec 2026 09:17:00 GMT",
+      "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+      "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "summary": "Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the end of 2027 and joins a Linux Foundation alliance to standardize the switch. The post Microsoft joins tech industry push for faster post-quantum encryption adoption appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+      "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
+      "published": "Thu, 17 Dec 2026 23:20:14 +0000",
+      "summary": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book hotel rooms. Artem Vladimirovich Revenskii of Moscow, known online as [&#8230;] The post Russian man gets 100 months in pris",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+      "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
+      "published": "Thu, 17 Dec 2026 19:41:41 +0000",
+      "summary": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms. The post Iranian espionage campaign targeting academics, former officials tracks alongside war appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Finland sounds alarm over Russian spies targeting Signal users",
+      "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
+      "published": "Thu, 17 Dec 2026 15:09:11 +0000",
+      "summary": "The alert joins a bevy of them over the last two years about attempts to penetrate messaging apps. The post Finland sounds alarm over Russian spies targeting Signal users appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Vibecoding comes to the mercenary spyware business",
+      "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
+      "published": "Thu, 17 Dec 2026 12:00:00 +0000",
+      "summary": "Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile. The post Vibecoding comes to the mercenary spyware business appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+      "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+      "published": "Wed, 16 Dec 2026 21:09:31 +0000",
+      "summary": "The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns. The post ESET identifies new wiper malware targeting Israeli critical infrastructure appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+      "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+      "published": "Wed, 16 Dec 2026 19:52:28 +0000",
+      "summary": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers. The post Google debuts Titanium, a restricted-access AI model for cyber defense appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+      "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+      "published": "Wed, 16 Dec 2026 16:47:08 +0000",
+      "summary": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet. The post Four states sued AI companies, citing &#8216;reckless&#8217; agentic hacking spree appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Com-linked extortion group shows signs of using ARTEX",
+      "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+      "published": "Wed, 16 Dec 2026 16:43:53 +0000",
+      "summary": "Unit 42 says the \"moderate to high confidence\" finding is a first for the Com, but can't say whether Inception ran the AI framework itself or partnered with an access broker. The post Com-linked extortion group shows signs of using ARTEX appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "An acquisition is an attack surface you paid for",
+      "url": "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/",
+      "published": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "summary": "Every merger is a cybersecurity event. Why M&#38;A due diligence needs to look at target networks the way an attacker does. The post An acquisition is an attack surface you paid for appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure",
+      "url": "https://www.cybersecuritydive.com/news/attackers-exploit-sap-netweaver-vulnerability-weeks-disclosure/886305/",
+      "published": "Fri, 18 Dec 2026 11:04:20 -0500",
+      "summary": "Researchers warn that exploitation can trigger a full system compromise and spread the&nbsp;impact to other connected systems.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "AI-enabled attacks top of mind for the Fed: Bowman",
+      "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
+      "published": "Fri, 18 Dec 2026 10:57:32 -0500",
+      "summary": "Regulators are working together and with the intelligence community, and are sharing information with banks as it&rsquo;s received to bolster banks&rsquo; own cyber resilience plans, she said.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "US government agencies are failing to prevent hackers from impersonating them",
+      "url": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
+      "published": "Fri, 18 Dec 2026 09:00:00 -0500",
+      "summary": "A simple technology can block email-spoofing attacks. Many agencies, including some with national-security roles, aren&rsquo;t consistently using it.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
+      "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
+      "published": "Thu, 17 Dec 2026 11:44:00 -0500",
+      "summary": "The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Visa, Fiserv react to cyberthreats",
+      "url": "https://www.cybersecuritydive.com/news/visa-fiserv-react-to-cyberthreats/877285/",
+      "published": "Thu, 17 Dec 2026 11:00:00 -0500",
+      "summary": "The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Cisco confirms attackers are actively exploiting a max-severity defect in firewalls",
+      "url": "https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/",
+      "published": "Thu, 17 Dec 2026 10:35:06 -0500",
+      "summary": "The vulnerability triggers denial of service or full compromise of an affected device.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
+      "url": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/",
+      "published": "Wed, 16 Dec 2026 12:44:00 -0500",
+      "summary": "Hackers breached more than a dozen federal agencies within hours. Congressional Democrats are promising action.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector",
+      "url": "https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/",
+      "published": "Wed, 16 Dec 2026 11:37:06 -0500",
+      "summary": "Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks.&nbsp;",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
+      "url": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
+      "published": "Tue, 15 Dec 2026 11:31:06 -0500",
+      "summary": "Researchers warn that hackers have deployed Weaxor and Sorry ransomware after exploiting the Microsoft defect.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "US lags behind G7 peers on cyber aid to smaller businesses",
+      "url": "https://www.cybersecuritydive.com/news/cybersecurity-small-business-support-us-g7/877347/",
+      "published": "Tue, 15 Dec 2026 09:40:25 -0500",
+      "summary": "The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small- and medium-sized firms.",
+      "cves": []
     }
   ],
   "sourceCounts": {
     "BleepingComputer": 15,
     "SANS Internet Storm Center": 10,
-    "CISA Advisories": 30,
+    "CISA ICS Advisories": 27,
+    "CISA Advisories": 3,
     "The Hacker News": 35,
     "SecurityWeek": 10,
     "Dark Reading": 35,
@@ -2119,7 +4255,23 @@
     "Google Threat Intelligence": 20,
     "Help Net Security": 10,
     "FortiGuard Labs": 10,
-    "Fortinet PSIRT": 35
+    "Fortinet PSIRT": 35,
+    "The DFIR Report": 10,
+    "Zero Day Initiative": 35,
+    "Cisco Talos": 15,
+    "Palo Alto Unit 42": 15,
+    "Securelist": 10,
+    "ESET WeLiveSecurity": 35,
+    "Cofense": 12,
+    "FBI IC3": 5,
+    "UK NCSC": 20,
+    "Canadian Centre for Cyber Security": 35,
+    "Australian Cyber Security Centre": 11,
+    "CERT Coordination Center": 15,
+    "Krebs on Security": 10,
+    "The Record": 5,
+    "CyberScoop": 10,
+    "Cybersecurity Dive": 10
   },
   "errors": {}
 }
