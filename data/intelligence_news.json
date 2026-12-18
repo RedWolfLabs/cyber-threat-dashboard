@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-18T12:57:00.478161+00:00",
+  "generatedAt": "2026-12-18T15:42:48.581272+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
       "published": "Thu, 17 Dec 2026 06:19:46 -0500",
       "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0500",
-      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
       "cves": []
     },
     {
@@ -792,6 +792,22 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "published": "Fri, 18 Dec 2026 14:36:17 +0000",
+      "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "published": "Fri, 18 Dec 2026 14:31:09 +0000",
+      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "Microsoft Security Scan Triggered Major Azure Outage",
       "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
       "published": "Fri, 18 Dec 2026 12:53:57 +0000",
@@ -859,22 +875,20 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "published": "Thu, 17 Dec 2026 12:34:51 +0000",
-      "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "published": "Fri, 18 Dec 2026 15:00:00 GMT",
+      "summary": "If your team can't report time to ownership, you need to build that metric.",
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-      "published": "Thu, 17 Dec 2026 11:53:15 +0000",
-      "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
-      "cves": [
-        "CVE-2026-145705"
-      ]
+      "source": "Dark Reading",
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "published": "Fri, 18 Dec 2026 14:00:00 GMT",
+      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+      "cves": []
     },
     {
       "source": "Dark Reading",
@@ -1143,22 +1157,6 @@
       "cves": []
     },
     {
-      "source": "Dark Reading",
-      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-      "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-      "published": "Tue, 08 Dec 2026 15:35:21 GMT",
-      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-      "published": "Mon, 07 Dec 2026 22:53:21 GMT",
-      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-      "cves": []
-    },
-    {
       "source": "watchTowr Labs",
       "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)",
       "url": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
@@ -1309,6 +1307,14 @@
         "CVE-2026-2699",
         "CVE-2026-2701"
       ]
+    },
+    {
+      "source": "Rapid7",
+      "title": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit",
+      "url": "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin",
+      "published": "Fri, 18 Dec 2026 14:00:00 GMT",
+      "summary": "",
+      "cves": []
     },
     {
       "source": "Rapid7",
@@ -1469,14 +1475,6 @@
       "cves": [
         "CVE-2026-125958"
       ]
-    },
-    {
-      "source": "Rapid7",
-      "title": "Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",
-      "url": "https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right",
-      "published": "Wed, 25 Nov 2026 13:48:40 GMT",
-      "summary": "Rapid7’s annual Security Predictions webinar returns on December 10, bringing our experts together to explore what the year ahead could hold for cybersecurity. Before sharing our predictions for 2027, we’re grading last year’s calls: that geopolitical tensions would reshape cyber threats, insider threats would dominate breach root causes, and context would become the new currency of cyber performa",
-      "cves": []
     },
     {
       "source": "Google Threat Intelligence",
@@ -1648,6 +1646,16 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+      "published": "Fri, 18 Dec 2026 13:02:58 +0000",
+      "summary": "A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices&#8217; own log files has been exploited in the wild, Barracuda confirmed in a security advisory. The fix for the flaw, which has a CVSS score of 9.2, arrived on Wednesday. The company has &#8220;identified exploitation activity affecting a limited numbe",
+      "cves": [
+        "CVE-2026-151754"
+      ]
+    },
+    {
+      "source": "Help Net Security",
       "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
       "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
       "published": "Fri, 18 Dec 2026 11:05:52 +0000",
@@ -1716,14 +1724,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
       "published": "Fri, 18 Dec 2026 09:46:05 +0000",
       "summary": "Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at &#8220;an independent identity verification service provider used by Booking.com,&#8221; the company said in a data breach notification shared by a Reddit user. Booking.com didn&#8217;t name the provider or di",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "The scam invoice that got almost everything right",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
-      "published": "Fri, 18 Dec 2026 06:30:04 +0000",
-      "summary": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networkin",
       "cves": []
     },
     {
@@ -1808,18 +1808,18 @@
     },
     {
       "source": "Fortinet PSIRT",
-      "title": "Concurrent execution using shared resource with improper synchronization in httpd",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
+      "title": "Path confusion vulnerability in GUI",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
       "published": "Wed, 09 Dec 2026 00:00:00 -0700",
-      "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-15 00:00:00",
+      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.This vulnerability is currently under active exploitation with the following indicators of compromise: IP:23.165.56.13745.148.124.127 Revised on 2026-12-18 00:00:",
       "cves": []
     },
     {
       "source": "Fortinet PSIRT",
-      "title": "Path confusion vulnerability in GUI",
-      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+      "title": "Concurrent execution using shared resource with improper synchronization in httpd",
+      "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-292",
       "published": "Wed, 09 Dec 2026 00:00:00 -0700",
-      "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-14 00:00:00",
+      "summary": "CVSSv3 Score: 7.5 A Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') vulnerability [CWE-362] in FortiAnalyzer, FortiAnalyzer Cloud, FortiManager, FortiManager Cloud may allow an unauthenticated remote attacker to corrupt Apache worker memory, causing denial of service via concurrent crafted HTTP requests. Revised on 2026-12-15 00:00:00",
       "cves": []
     },
     {
