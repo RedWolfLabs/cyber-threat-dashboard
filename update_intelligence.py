@@ -58,6 +58,7 @@ def parse(source,url):
  if not items:raise ValueError('No RSS/Atom entries')
  output=[]
  for title,link,summary,published in items[:35]:
+  link=re.sub(r'^http://(www\.)?zerodayinitiative\.com/','https://www.zerodayinitiative.com/',link.strip())  # ZDI's feed links use http
   if not title or not link.startswith('https://'):continue
   summary=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',summary)).strip()[:400]
   cves=sorted(set(re.findall(r'CVE-\d{4}-\d{4,}',title+' '+summary,re.I)))
