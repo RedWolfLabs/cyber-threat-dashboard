@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-18T07:01:50.286576+00:00",
+  "generatedAt": "2026-12-18T09:52:06.961140+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "published": "Fri, 18 Dec 2026 04:16:32 -0500",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "published": "Fri, 18 Dec 2026 03:13:51 -0500",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "published": "Wed, 16 Dec 2026 17:32:21 -0500",
       "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "published": "Wed, 16 Dec 2026 16:37:40 -0500",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Resy dining reservation service taken offline after security incident",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "published": "Wed, 16 Dec 2026 15:46:03 -0500",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
       "cves": []
     },
     {
@@ -494,6 +494,16 @@
     },
     {
       "source": "The Hacker News",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "published": "Fri, 18 Dec 2026 14:26:08 +0530",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+      "cves": [
+        "CVE-2026-133146"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
       "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
       "published": "Fri, 18 Dec 2026 11:34:58 +0530",
@@ -783,11 +793,21 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "published": "Tue, 15 Dec 2026 19:57:17 +0530",
-      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
+      "source": "SecurityWeek",
+      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "published": "Fri, 18 Dec 2026 09:12:30 +0000",
+      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-151754"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "published": "Fri, 18 Dec 2026 09:06:31 +0000",
+      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -859,22 +879,6 @@
       "cves": [
         "CVE-2026-142383"
       ]
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-      "published": "Wed, 16 Dec 2026 13:05:45 +0000",
-      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-      "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-      "published": "Wed, 16 Dec 2026 13:00:23 +0000",
-      "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
-      "cves": []
     },
     {
       "source": "Dark Reading",
@@ -1648,6 +1652,22 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
+      "published": "Fri, 18 Dec 2026 09:50:34 +0000",
+      "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology&#8217;s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a different strategy: building AI security i",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+      "published": "Fri, 18 Dec 2026 09:46:05 +0000",
+      "summary": "Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at &#8220;an independent identity verification service provider used by Booking.com,&#8221; the company said in a data breach notification shared by a Reddit user. Booking.com didn&#8217;t name the provider or di",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "The scam invoice that got almost everything right",
       "url": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
       "published": "Fri, 18 Dec 2026 06:30:04 +0000",
@@ -1711,22 +1731,6 @@
       "cves": [
         "CVE-2026-131524"
       ]
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Google opens its new zero-day hunting AI to vetted defenders only",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/",
-      "published": "Thu, 17 Dec 2026 09:12:42 +0000",
-      "summary": "Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google&#8217;s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant &#8220;to match strong dual-use capabilities with proportional vetting and safeguards.&#8221; She also noted that attackers have started u",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
-      "published": "Thu, 17 Dec 2026 08:46:46 +0000",
-      "summary": "Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources? Analysts spend considerable time validating threats, enriching indicators, and correlating evidence across disconnected tools. Growing alert queues, unnecessary escalations, and longer response times increase organizational exposu",
-      "cves": []
     },
     {
       "source": "FortiGuard Labs",
