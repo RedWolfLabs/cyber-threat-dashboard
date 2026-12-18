@@ -15,7 +15,28 @@ FEEDS={
  'Help Net Security':'https://www.helpnetsecurity.com/feed/',
  'FortiGuard Labs':'https://feeds.fortinet.com/fortinet/blog/threat-research&x=1',
  'Fortinet PSIRT':'https://filestore.fortinet.com/fortiguard/rss/ir.xml',
+ # Added Dec 2026: headline feeds (title, link and short summary only)
+ 'The DFIR Report':'https://thedfirreport.com/feed/',
+ 'Zero Day Initiative':'https://www.zerodayinitiative.com/rss/published/',
+ 'Cisco Talos':'https://blog.talosintelligence.com/rss/',
+ 'Palo Alto Unit 42':'https://unit42.paloaltonetworks.com/feed/',
+ 'Securelist':'https://securelist.com/feed/',
+ 'ESET WeLiveSecurity':'https://www.welivesecurity.com/en/rss/feed/',
+ 'Cofense':'https://cofense.com/feed/',
+ 'FBI IC3':'https://www.ic3.gov/PSA/RSS',
+ 'UK NCSC':'https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml',
+ 'Canadian Centre for Cyber Security':'https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en',
+ 'Australian Cyber Security Centre':'https://www.cyber.gov.au/rss/alerts',
+ 'CERT Coordination Center':'https://www.kb.cert.org/vulfeed',
+ 'Krebs on Security':'https://krebsonsecurity.com/feed/',
+ 'The Record':'https://therecord.media/feed/',
+ 'CyberScoop':'https://cyberscoop.com/feed/',
+ 'Cybersecurity Dive':'https://www.cybersecuritydive.com/feeds/news/',
 }
+# CISA publishes ICS advisories in the same feed: label them so readers can filter them
+def relabel(item):
+ if item['source']=='CISA Advisories' and re.search(r'/ics(-medical)?-advisories/',item['url']):item['source']='CISA ICS Advisories'
+ return item
 HEADERS={'User-Agent':'Mozilla/5.0 (compatible; RedWolfLabs/4.1; public-feed-reader)','Accept':'application/rss+xml,application/atom+xml,application/xml,text/xml,*/*'}
 def fetch(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers=HEADERS),timeout=45) as r:return r.read()
@@ -47,7 +68,9 @@ def update_news():
  output=[]; errors={}; counts={}
  for source,url in FEEDS.items():
   try:
-   records=parse(source,url);output.extend(records);counts[source]=len(records);print(source,len(records))
+   records=[relabel(r) for r in parse(source,url)];output.extend(records)
+   for r in records:counts[r['source']]=counts.get(r['source'],0)+1
+   print(source,len(records))
   except Exception as e:errors[source]=str(e);print('Unavailable:',source,e)
  if not output:raise RuntimeError('No usable news sources; existing snapshot preserved')
  # Preserve records from temporarily unavailable sources where possible.
@@ -56,7 +79,7 @@ def update_news():
   try:
    previous=json.loads(path.read_text(encoding='utf-8'))
    for item in previous.get('items',[]):
-    if item.get('source') in errors:output.append(item)
+    if item.get('source') in errors or (item.get('source')=='CISA ICS Advisories' and 'CISA Advisories' in errors):output.append(item)
   except Exception:pass
  seen=set();unique=[]
  for item in output:

@@ -1,0 +1,34 @@
+name: Update extra intelligence sources
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: redwolf-extra-sources
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: RansomLook, VulnCheck KEV, Have I Been Pwned and SEC 8-K incidents
+        env:
+          VULNCHECK_TOKEN: ${{ secrets.VULNCHECK_TOKEN }}
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: python update_sources.py
+      - name: Commit snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/extra_intelligence.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update extra intelligence sources'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

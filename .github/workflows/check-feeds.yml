@@ -1,0 +1,32 @@
+name: Check feeds (no commit)
+# Runs the collectors on a pull request and prints what each source returned.
+# Nothing is committed, so the live data is untouched until the change is merged.
+on:
+  pull_request:
+    paths:
+      - 'update_intelligence.py'
+      - 'update_sources.py'
+      - '.github/workflows/check-feeds.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: News feeds
+        run: |
+          python update_intelligence.py || true
+          python -c "import json;d=json.load(open('data/intelligence_news.json'));print('Counts:',json.dumps(d['sourceCounts'],indent=1));print('Errors:',json.dumps(d['errors'],indent=1))"
+      - name: Extra sources
+        env:
+          VULNCHECK_TOKEN: ${{ secrets.VULNCHECK_TOKEN }}
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: |
+          python update_sources.py || true
+          python -c "import json,pathlib;p=pathlib.Path('data/extra_intelligence.json');d=json.loads(p.read_text()) if p.exists() else {};print('Counts:',d.get('counts'));print('Errors:',d.get('errors'))"
