@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T03:51:45.630142+00:00",
+  "generatedAt": "2026-12-18T07:01:50.286576+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -494,6 +494,52 @@
     },
     {
       "source": "The Hacker News",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "published": "Fri, 18 Dec 2026 11:34:58 +0530",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "published": "Fri, 18 Dec 2026 11:30:54 +0530",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "published": "Fri, 18 Dec 2026 10:51:43 +0530",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+      "cves": [
+        "CVE-2026-138442"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "published": "Fri, 18 Dec 2026 10:51:26 +0530",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+      "cves": [
+        "CVE-2026-152654"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "published": "Fri, 18 Dec 2026 10:48:19 +0530",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+      "cves": [
+        "CVE-2026-149556"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
       "published": "Fri, 18 Dec 2026 01:18:21 +0530",
@@ -742,50 +788,6 @@
       "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
       "published": "Tue, 15 Dec 2026 19:57:17 +0530",
       "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "published": "Tue, 15 Dec 2026 18:10:00 +0530",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "published": "Tue, 15 Dec 2026 18:05:00 +0530",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
-      "cves": [
-        "CVE-2026-141110"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "published": "Tue, 15 Dec 2026 16:30:00 +0530",
-      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "published": "Tue, 15 Dec 2026 14:57:30 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-      "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-      "published": "Tue, 15 Dec 2026 14:16:42 +0530",
-      "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
       "cves": []
     },
     {
@@ -1646,6 +1648,38 @@
     },
     {
       "source": "Help Net Security",
+      "title": "The scam invoice that got almost everything right",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/",
+      "published": "Fri, 18 Dec 2026 06:30:04 +0000",
+      "summary": "In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead. Skean explains how the attacker likely pieced together the details from a networkin",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Three controls to consider for third-party vendor risk",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/",
+      "published": "Fri, 18 Dec 2026 06:00:16 +0000",
+      "summary": "In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls. The first is monitoring, which means asking what changed and checking what you download. The second is contract c",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Old OT vulnerabilities can stay dangerous for years",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
+      "published": "Fri, 18 Dec 2026 05:30:07 +0000",
+      "summary": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public. Researchers worked from the records of CISA, the federal cyb",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Steal a session and many ZTNA setups won’t ask who you are again",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+      "published": "Fri, 18 Dec 2026 05:00:58 +0000",
+      "summary": "Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief who steals your session gets the same courtesy. Versa surveyed 293 security and IT leaders whose organizations have at least some ZTNA in place. The idea behind the technology is &#",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
       "url": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
       "published": "Thu, 17 Dec 2026 14:39:18 +0000",
@@ -1692,38 +1726,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
       "published": "Thu, 17 Dec 2026 08:46:46 +0000",
       "summary": "Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources? Analysts spend considerable time validating threats, enriching indicators, and correlating evidence across disconnected tools. Growing alert queues, unnecessary escalations, and longer response times increase organizational exposu",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Harness automates container image hardening to accelerate zero-day remediation",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
-      "published": "Thu, 17 Dec 2026 08:43:03 +0000",
-      "summary": "Harness has made Hardened Images generally available in its Security Testing Agent, letting security and platform teams move application services onto hardened base images to reduce vulnerabilities, with validation results developers can review before approving each change. Vulnerabilities are arriving faster than organizations can remediate. More than 100,000 CVEs have been published so far this ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Omri Hurwitz Media surpasses 90 active cybersecurity clients as it redefines technology PR",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
-      "published": "Thu, 17 Dec 2026 08:40:38 +0000",
-      "summary": "Omri Hurwitz Media (OHM), a technology PR and media firm, has surpassed 90 active cybersecurity retainer clients, marking a significant milestone in the company&#8217;s efforts to redefine how cybersecurity companies build visibility, credibility and market influence. Founded and led by entrepreneur Omri Hurwitz, the firm has developed what it calls Modern PR, an integrated communications model th",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/",
-      "published": "Thu, 17 Dec 2026 08:00:12 +0000",
-      "summary": "Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber insurance loss records. The security company calls them FIREs, short for Financial Risk Exposures. More than half sit in three places: VPNs and firewalls, business ap",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
-      "url": "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/",
-      "published": "Thu, 17 Dec 2026 07:30:53 +0000",
-      "summary": "On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two",
       "cves": []
     },
     {
