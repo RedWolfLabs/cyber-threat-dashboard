@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:58:32.246899+00:00",
+  "generatedAt": "2026-12-18T19:15:32.083911+00:00",
   "items": [
     {
       "source": "Microsoft Security Response Center",
@@ -786,6 +786,22 @@
     },
     {
       "source": "Microsoft Security Blog",
+      "title": "Accelerating the transition to stronger cryptography",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+      "cves": []
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "published": "Fri, 18 Dec 2026 17:00:00 +0000",
+      "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+      "cves": []
+    },
+    {
+      "source": "Microsoft Security Blog",
       "title": "How Project Hyenas found a missing reference in ksmbd",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
       "published": "Thu, 17 Dec 2026 21:07:16 +0000",
@@ -806,14 +822,6 @@
       "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
       "published": "Thu, 10 Dec 2026 20:37:18 +0000",
       "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog .",
-      "cves": []
-    },
-    {
-      "source": "Microsoft Security Blog",
-      "title": "What’s new in Microsoft Security: December 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-      "published": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What&#8217;s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog .",
       "cves": []
     }
   ],
