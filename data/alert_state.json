@@ -727,6 +727,7 @@
     "EPSS_HIGH:CVE-2017-12617",
     "EPSS_HIGH:CVE-2017-12637",
     "EPSS_HIGH:CVE-2017-15944",
+    "EPSS_HIGH:CVE-2017-16651",
     "EPSS_HIGH:CVE-2017-17562",
     "EPSS_HIGH:CVE-2017-18362",
     "EPSS_HIGH:CVE-2017-18368",
@@ -1308,6 +1309,7 @@
     "EPSS_HIGH:CVE-2026-132165",
     "EPSS_HIGH:CVE-2026-133968",
     "EPSS_HIGH:CVE-2026-1340",
+    "EPSS_HIGH:CVE-2026-142383",
     "EPSS_HIGH:CVE-2026-142748",
     "EPSS_HIGH:CVE-2026-145705",
     "EPSS_HIGH:CVE-2026-15409",
@@ -3256,6 +3258,24 @@
     "KEV_ADDED:CVE-2026-97229"
   ],
   "history": [
+    {
+      "key": "EPSS_HIGH:CVE-2017-16651",
+      "cve": "CVE-2017-16651",
+      "rule": "EPSS_HIGH",
+      "severity": "High",
+      "detail": "EPSS 79.5% (threshold 70%)",
+      "source": "FIRST EPSS",
+      "detectedAt": "2026-12-19T15:56:00.789411+00:00"
+    },
+    {
+      "key": "EPSS_HIGH:CVE-2026-142383",
+      "cve": "CVE-2026-142383",
+      "rule": "EPSS_HIGH",
+      "severity": "High",
+      "detail": "EPSS 75.9% (threshold 70%)",
+      "source": "FIRST EPSS",
+      "detectedAt": "2026-12-19T15:56:00.789411+00:00"
+    },
     {
       "key": "CVSS_CRITICAL:CVE-2026-129697",
       "cve": "CVE-2026-129697",
