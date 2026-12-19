@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:56:00.789411+00:00",
+  "generatedAt": "2026-12-19T19:05:07.823049+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -8,10 +8,10 @@
   },
   "sourceCounts": {
     "kev": 1861,
-    "nvd": 4656,
+    "nvd": 4582,
     "epss": 6503
   },
-  "newAlerts": 2,
+  "newAlerts": 0,
   "history": [
     {
       "key": "EPSS_HIGH:CVE-2017-16651",
