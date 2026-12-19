@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-19T12:50:27.583695+00:00",
+  "generatedAt": "2026-12-19T15:38:36.320724+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "published": "Sat, 19 Dec 2026 10:26:32 -0500",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "published": "Sat, 19 Dec 2026 10:17:34 -0500",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
       "published": "Thu, 17 Dec 2026 11:38:25 -0500",
       "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-      "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "published": "Thu, 17 Dec 2026 10:29:51 -0500",
-      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "published": "Thu, 17 Dec 2026 10:01:11 -0500",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
       "cves": []
     },
     {
@@ -795,6 +795,14 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "published": "Sat, 19 Dec 2026 12:58:06 +0000",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "Russian Jailed in US for Role in ICS Hacking Spree",
       "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
       "published": "Sat, 19 Dec 2026 12:24:27 +0000",
@@ -867,14 +875,6 @@
       "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
       "published": "Fri, 18 Dec 2026 09:06:31 +0000",
       "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-      "published": "Thu, 17 Dec 2026 18:35:51 +0000",
-      "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
       "cves": []
     },
     {
