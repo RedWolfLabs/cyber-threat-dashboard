@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:22:30.868763+00:00",
+ "generatedAt": "2026-12-19T19:18:55.207003+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 95,
-  "vulncheck_kev": 563,
+  "vulncheck_kev": 564,
   "breaches": 16,
   "sec_incidents": 2
  },
@@ -45,11 +45,11 @@
     "last": "2026-12-16"
    },
    "qilin": {
-    "posts": 95,
-    "last": "2026-12-17"
+    "posts": 96,
+    "last": "2026-12-19"
    },
    "inc ransom": {
-    "posts": 47,
+    "posts": 46,
     "last": "2026-12-18"
    },
    "brain cipher": {
@@ -57,7 +57,7 @@
     "last": "2026-12-15"
    },
    "rhysida": {
-    "posts": 43,
+    "posts": 42,
     "last": "2026-12-18"
    },
    "m3rx": {
@@ -84,13 +84,13 @@
     "posts": 28,
     "last": "2026-12-17"
    },
-   "aurora": {
-    "posts": 26,
-    "last": "2026-12-16"
-   },
    "pear": {
     "posts": 25,
     "last": "2026-12-17"
+   },
+   "aurora": {
+    "posts": 25,
+    "last": "2026-12-16"
    },
    "inception": {
     "posts": 23,
@@ -141,7 +141,7 @@
     "last": "2026-12-17"
    },
    "whitearmor": {
-    "posts": 15,
+    "posts": 14,
     "last": "2026-12-18"
    },
    "hyflock": {
@@ -160,6 +160,10 @@
     "posts": 13,
     "last": "2026-12-17"
    },
+   "ven0m": {
+    "posts": 13,
+    "last": "2026-12-19"
+   },
    "shard": {
     "posts": 13,
     "last": "2026-12-15"
@@ -175,10 +179,6 @@
    "genesis": {
     "posts": 12,
     "last": "2026-12-17"
-   },
-   "ven0m": {
-    "posts": 12,
-    "last": "2026-12-13"
    },
    "sanguis": {
     "posts": 12,
@@ -240,6 +240,14 @@
     "posts": 8,
     "last": "2026-12-19"
    },
+   "ransomhouse": {
+    "posts": 8,
+    "last": "2026-12-19"
+   },
+   "barracuda": {
+    "posts": 7,
+    "last": "2026-12-19"
+   },
    "eclipse": {
     "posts": 7,
     "last": "2026-12-10"
@@ -251,14 +259,6 @@
    "payoutsking": {
     "posts": 7,
     "last": "2026-12-18"
-   },
-   "ransomhouse": {
-    "posts": 7,
-    "last": "2026-12-18"
-   },
-   "barracuda": {
-    "posts": 6,
-    "last": "2026-12-15"
    },
    "osiris2026": {
     "posts": 6,
@@ -412,15 +412,6 @@
  },
  "vulncheck_kev": [
   {
-   "c": "CVE-2021-21351",
-   "v": "netapp",
-   "p": "oncommand_insight",
-   "n": "netapp oncommand_insight Unrestricted Upload of File with Dangerous Type",
-   "a": "2026-12-19",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2021-39141",
    "v": "XStream",
    "p": "XStream",
@@ -439,10 +430,28 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2021-21351",
+   "v": "netapp",
+   "p": "oncommand_insight",
+   "n": "netapp oncommand_insight Unrestricted Upload of File with Dangerous Type",
+   "a": "2026-12-19",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-110631",
    "v": "",
    "p": "",
    "n": "  Initialization of a Resource with an Insecure Default",
+   "a": "2026-12-19",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-107811",
+   "v": "nginxui",
+   "p": "nginx_ui",
+   "n": "nginxui nginx_ui Exposure of Sensitive Information to an Unauthorized Actor",
    "a": "2026-12-19",
    "r": 1,
    "cisa": ""
@@ -484,15 +493,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-127507",
-   "v": "Oracle",
-   "p": "database_-_xml_database",
-   "n": "Oracle database_-_xml_database Improper Access Control",
-   "a": "2026-12-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2024-29849",
    "v": "Veeam",
    "p": "veeam_backup_\\&_replication",
@@ -506,6 +506,15 @@
    "v": "WPGraphQL",
    "p": "WPGraphQL",
    "n": "wpengine wpgraphql Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-12-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-127507",
+   "v": "Oracle",
+   "p": "database_-_xml_database",
+   "n": "Oracle database_-_xml_database Improper Access Control",
    "a": "2026-12-18",
    "r": 1,
    "cisa": ""
@@ -619,19 +628,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-43499",
-   "v": "Linux",
-   "p": "Kernel",
-   "n": "Linux Kernel Use After Free",
+   "c": "CVE-2026-152654",
+   "v": "SonicWall",
+   "p": "SMA1000",
+   "n": "  Authentication Bypass Using an Alternate Path or Channel",
    "a": "2026-12-17",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-152654",
-   "v": "SonicWall",
-   "p": "SMA1000",
-   "n": "  Authentication Bypass Using an Alternate Path or Channel",
+   "c": "CVE-2026-43499",
+   "v": "Linux",
+   "p": "Kernel",
+   "n": "Linux Kernel Use After Free",
    "a": "2026-12-17",
    "r": 1,
    "cisa": ""
@@ -1339,15 +1348,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-100721",
-   "v": "vm2_project",
-   "p": "vm2",
-   "n": "vm2_project vm2 Incorrect Authorization",
-   "a": "2026-12-14",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-142150",
    "v": "codeigniter",
    "p": "codeigniter",
@@ -1361,6 +1361,15 @@
    "v": "AVTECH",
    "p": "IP Camera, DVR, and NVR Devices",
    "n": "  Authentication Bypass by Spoofing",
+   "a": "2026-12-14",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-100721",
+   "v": "vm2_project",
+   "p": "vm2",
+   "n": "vm2_project vm2 Incorrect Authorization",
    "a": "2026-12-14",
    "r": 1,
    "cisa": ""
@@ -2194,19 +2203,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-9580",
-   "v": "lb-link",
-   "p": "bl-x26_firmware",
-   "n": "lb-link bl-x26_firmware Improper Neutralization of Special Elements used in a Command",
+   "c": "CVE-2025-28039",
+   "v": "TOTOLINK",
+   "p": "ex1200t_firmware",
+   "n": "TOTOLINK ex1200t_firmware Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-12-06",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2025-28039",
-   "v": "TOTOLINK",
-   "p": "ex1200t_firmware",
-   "n": "TOTOLINK ex1200t_firmware Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2025-9580",
+   "v": "lb-link",
+   "p": "bl-x26_firmware",
+   "n": "lb-link bl-x26_firmware Improper Neutralization of Special Elements used in a Command",
    "a": "2026-12-06",
    "r": 1,
    "cisa": ""
@@ -3508,19 +3517,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-75604",
-   "v": "Vercel",
-   "p": "Next.js",
-   "n": "Vercel Next.js Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-102657",
+   "v": "esm",
+   "p": "esm.sh",
+   "n": "esm esm.sh Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-24",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-102657",
-   "v": "esm",
-   "p": "esm.sh",
-   "n": "esm esm.sh Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-75604",
+   "v": "Vercel",
+   "p": "Next.js",
+   "n": "Vercel Next.js Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-24",
    "r": 1,
    "cisa": ""
@@ -3571,6 +3580,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2025-39483",
+   "v": "imithemes",
+   "p": "Eventer",
+   "n": "imithemes eventer Improper Control of Generation of Code",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-131782",
    "v": "mra13 / Team Tips and Tricks HQ",
    "p": "Simple Shopping Cart",
@@ -3584,15 +3602,6 @@
    "v": "rtCamp",
    "p": "rtMedia for WordPress, BuddyPress and bbPress",
    "n": "rtCamp buddypress_media Improper Neutralization of Special Elements used in an SQL Command",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2025-39483",
-   "v": "imithemes",
-   "p": "Eventer",
-   "n": "imithemes eventer Improper Control of Generation of Code",
    "a": "2026-11-23",
    "r": 1,
    "cisa": ""
@@ -3652,24 +3661,6 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2026-110662",
-   "v": "mxchat",
-   "p": "MxChat – AI Chatbot & Content Generation for WordPress",
-   "n": "mxchat mxchat Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-109997",
-   "v": "kstover",
-   "p": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
-   "n": "ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-110899",
    "v": "Kevin Stover",
    "p": "Ninja Forms",
@@ -3683,6 +3674,24 @@
    "v": "amentotechpvtltd",
    "p": "One to one user Chat by WPGuppy",
    "n": "amentotechprivatelimited wpguppy Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-110662",
+   "v": "mxchat",
+   "p": "MxChat – AI Chatbot & Content Generation for WordPress",
+   "n": "mxchat mxchat Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-109997",
+   "v": "kstover",
+   "p": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
+   "n": "ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation",
    "a": "2026-11-23",
    "r": 1,
    "cisa": ""
@@ -4147,10 +4156,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2022-51028",
-   "v": "CmsEasy",
-   "p": "CmsEasy",
-   "n": "cmseasy cmseasy Improper Neutralization of Special Elements used in an SQL Command",
+   "c": "CVE-2021-48026",
+   "v": "Beijing Zhongqing Modern Technology",
+   "p": "Zhongqing Naboo Education Cloud Platform",
+   "n": "  Missing Authentication for Critical Functionality",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4160,15 +4169,6 @@
    "v": "OS4ED",
    "p": "openSIS",
    "n": "os4ed opensis Improper Control of Filename for Include/Require Statement in PHP Program",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2021-48026",
-   "v": "Beijing Zhongqing Modern Technology",
-   "p": "Zhongqing Naboo Education Cloud Platform",
-   "n": "  Missing Authentication for Critical Functionality",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4192,6 +4192,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2022-51028",
+   "v": "CmsEasy",
+   "p": "CmsEasy",
+   "n": "cmseasy cmseasy Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-126754",
    "v": "cPanel, L.L.C.",
    "p": "cPanel & WHM",
@@ -4210,15 +4219,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-54421",
-   "v": "phpLDAPadmin",
-   "p": "phpLDAPadmin",
-   "n": "phpldapadmin_project phpldapadmin Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2021-48028",
    "v": "Public Knowledge Project",
    "p": "Open Journal Systems",
@@ -4232,6 +4232,15 @@
    "v": "Jiaxing Xiangtian Information Technology",
    "p": "OpenSNS",
    "n": "opensns opensns Use of Externally-Controlled Input to Select Classes or Code",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2023-54421",
+   "v": "phpLDAPadmin",
+   "p": "phpLDAPadmin",
+   "n": "phpldapadmin_project phpldapadmin Improper Neutralization of Input During Web Page Generation",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4273,28 +4282,19 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2025-1359",
+   "v": "SIAM Industria de Automação e Monitoramento",
+   "p": "SIAM",
+   "n": "  Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2021-3029",
    "v": "evolucare",
    "p": "ecs_imaging",
    "n": "evolucare ecs_imaging Improper Neutralization of Special Elements used in an OS Command",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2023-53982",
-   "v": "sigb",
-   "p": "pmb",
-   "n": "sigb pmb Improper Neutralization of Special Elements used in an SQL Command",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2024-40117",
-   "v": "solar-log",
-   "p": "Solar-Log 1000",
-   "n": "solar-log solar-log_1000_firmware Improper Access Control",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4309,37 +4309,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2018-25113",
-   "v": "Dicoogle Project",
-   "p": "PACS Web Server",
-   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2006-2437",
-   "v": "caucho_technology",
-   "p": "resin",
-   "n": "caucho_technology resin Exposure of Sensitive Information to an Unauthorized Actor",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2025-1359",
-   "v": "SIAM Industria de Automação e Monitoramento",
-   "p": "SIAM",
-   "n": "  Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2018-25374",
-   "v": "Softneta",
-   "p": "MedDream PACS Server Premium",
-   "n": "softneta meddream_pacs Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2023-53982",
+   "v": "sigb",
+   "p": "pmb",
+   "n": "sigb pmb Improper Neutralization of Special Elements used in an SQL Command",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4354,10 +4327,37 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2021-47748",
-   "v": "hasura",
-   "p": "graphql_engine",
-   "n": "hasura graphql_engine Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2018-25113",
+   "v": "Dicoogle Project",
+   "p": "PACS Web Server",
+   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2024-40117",
+   "v": "solar-log",
+   "p": "Solar-Log 1000",
+   "n": "solar-log solar-log_1000_firmware Improper Access Control",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2006-2437",
+   "v": "caucho_technology",
+   "p": "resin",
+   "n": "caucho_technology resin Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2018-25374",
+   "v": "Softneta",
+   "p": "MedDream PACS Server Premium",
+   "n": "softneta meddream_pacs Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4367,6 +4367,15 @@
    "v": "howfor",
    "p": "qihang_media_web_digital_signage",
    "n": "howfor qihang_media_web_digital_signage Insufficiently Protected Credentials",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2021-47748",
+   "v": "hasura",
+   "p": "graphql_engine",
+   "n": "hasura graphql_engine Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4462,15 +4471,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2018-25442",
-   "v": "Baidu",
-   "p": "UEditor",
-   "n": "Baidu ueditor Server-Side Request Forgery",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-126752",
    "v": "dagu-org",
    "p": "Dagu",
@@ -4480,37 +4480,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-54416",
-   "v": "Tiki Software Community Association",
-   "p": "Tiki Wiki CMS Groupware",
-   "n": "  Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2012-20007",
-   "v": "TopThink",
-   "p": "ThinkPHP",
-   "n": "ThinkPHP ThinkPHP Improper Neutralization of Directives in Dynamically Evaluated Code",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2024-58403",
    "v": "Shanghai Aishu Information Technology Co., Ltd.",
    "p": "AnyShare",
    "n": "  Missing Authentication for Critical Functionality",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2022-51033",
-   "v": "JoomBri",
-   "p": "JoomBri Careers",
-   "n": "  Improper Neutralization of Input During Web Page Generation",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4534,6 +4507,42 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2018-25442",
+   "v": "Baidu",
+   "p": "UEditor",
+   "n": "Baidu ueditor Server-Side Request Forgery",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2023-54416",
+   "v": "Tiki Software Community Association",
+   "p": "Tiki Wiki CMS Groupware",
+   "n": "  Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2012-20007",
+   "v": "TopThink",
+   "p": "ThinkPHP",
+   "n": "ThinkPHP ThinkPHP Improper Neutralization of Directives in Dynamically Evaluated Code",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2022-51033",
+   "v": "JoomBri",
+   "p": "JoomBri Careers",
+   "n": "  Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2021-48021",
    "v": "Chamilo",
    "p": "Chamilo LMS",
@@ -4552,10 +4561,28 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2025-27721",
+   "v": "INFINITT Healthcare",
+   "p": "INFINITT PACS System Manager",
+   "n": "  Exposure of Sensitive System Information to an Unauthorized Control Sphere",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2025-24489",
    "v": "INFINITT Healthcare",
    "p": "INFINITT PACS System Manager",
    "n": "  Unrestricted Upload of File with Dangerous Type",
+   "a": "2026-11-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2021-47706",
+   "v": "COMMAX Co., Ltd.",
+   "p": "COMMAX Biometric Access Control System",
+   "n": "  Reliance on Cookies without Validation and Integrity Checking",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4583,24 +4610,6 @@
    "v": "howfor",
    "p": "qihang_media_web_digital_signage",
    "n": "howfor qihang_media_web_digital_signage Exposure of Backup File to an Unauthorized Control Sphere",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2025-27721",
-   "v": "INFINITT Healthcare",
-   "p": "INFINITT PACS System Manager",
-   "n": "  Exposure of Sensitive System Information to an Unauthorized Control Sphere",
-   "a": "2026-11-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2021-47706",
-   "v": "COMMAX Co., Ltd.",
-   "p": "COMMAX Biometric Access Control System",
-   "n": "  Reliance on Cookies without Validation and Integrity Checking",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -5209,6 +5218,15 @@
    "cisa": "2026-11-30"
   },
   {
+   "c": "CVE-2026-73186",
+   "v": "ShortPixel",
+   "p": "Enable Media Replace",
+   "n": "ShortPixel enable_media_replace Deserialization of Untrusted Data",
+   "a": "2026-11-16",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-96822",
    "v": "Hossni Mubarak",
    "p": "Books Gallery",
@@ -5222,15 +5240,6 @@
    "v": "cridio",
    "p": "listingpro",
    "n": "cridio listingpro Improper Neutralization of Special Elements used in an SQL Command",
-   "a": "2026-11-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-73186",
-   "v": "ShortPixel",
-   "p": "Enable Media Replace",
-   "n": "ShortPixel enable_media_replace Deserialization of Untrusted Data",
    "a": "2026-11-16",
    "r": 1,
    "cisa": ""
@@ -5299,19 +5308,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2024-13320",
-   "v": "villatheme",
-   "p": "CURCY - WooCommerce Multi Currency - Currency Switcher",
-   "n": "villatheme woocommerce_multi_currency Improper Neutralization of Special Elements used in an SQL Command",
+   "c": "CVE-2026-14307",
+   "v": "GeotargetingWP",
+   "p": "Geotargeting WP",
+   "n": "geotargetingwp_project geotargetingwp Improper Neutralization of Input During Web Page Generation",
    "a": "2026-11-15",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-14307",
-   "v": "GeotargetingWP",
-   "p": "Geotargeting WP",
-   "n": "geotargetingwp_project geotargetingwp Improper Neutralization of Input During Web Page Generation",
+   "c": "CVE-2024-13320",
+   "v": "villatheme",
+   "p": "CURCY - WooCommerce Multi Currency - Currency Switcher",
+   "n": "villatheme woocommerce_multi_currency Improper Neutralization of Special Elements used in an SQL Command",
    "a": "2026-11-15",
    "r": 1,
    "cisa": ""
