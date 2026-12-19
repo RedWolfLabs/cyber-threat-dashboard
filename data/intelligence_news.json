@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-18T21:41:29.200196+00:00",
+  "generatedAt": "2026-12-19T00:59:47.677646+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "published": "Fri, 18 Dec 2026 17:41:27 -0500",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "FreshBooks takes accounting platform offline after security threat",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
       "published": "Thu, 17 Dec 2026 10:01:11 -0500",
       "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "published": "Thu, 17 Dec 2026 09:27:54 -0500",
-      "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
       "cves": []
     },
     {
@@ -881,6 +881,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "published": "Fri, 18 Dec 2026 21:36:22 GMT",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "published": "Fri, 18 Dec 2026 18:38:26 GMT",
@@ -1151,14 +1159,6 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
       "published": "Tue, 08 Dec 2026 22:35:06 GMT",
       "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-      "published": "Tue, 08 Dec 2026 21:38:32 GMT",
-      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
       "cves": []
     },
     {
