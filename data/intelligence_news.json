@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:54:15.083916+00:00",
+  "generatedAt": "2026-12-19T09:42:21.188131+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -499,6 +499,30 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "published": "Sat, 19 Dec 2026 12:53:54 +0530",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "published": "Sat, 19 Dec 2026 12:27:04 +0530",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "published": "Sat, 19 Dec 2026 12:19:06 +0530",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
       "published": "Fri, 18 Dec 2026 23:15:31 +0530",
@@ -768,32 +792,6 @@
       "published": "Wed, 16 Dec 2026 20:46:11 +0530",
       "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
       "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "published": "Wed, 16 Dec 2026 18:24:08 +0530",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Rebuild the planet",
-      "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "published": "Wed, 16 Dec 2026 17:16:04 +0530",
-      "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "published": "Wed, 16 Dec 2026 16:54:34 +0530",
-      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
-      "cves": [
-        "CVE-2026-151084"
-      ]
     },
     {
       "source": "SecurityWeek",
