@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:42:21.188131+00:00",
+  "generatedAt": "2026-12-19T12:50:27.583695+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -795,6 +795,14 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "published": "Sat, 19 Dec 2026 12:24:27 +0000",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
       "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
       "published": "Fri, 18 Dec 2026 14:36:17 +0000",
@@ -867,14 +875,6 @@
       "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
       "published": "Thu, 17 Dec 2026 18:35:51 +0000",
       "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Redis Development Systems Hacked, Customer Data Exposed",
-      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-      "published": "Thu, 17 Dec 2026 14:41:17 +0000",
-      "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
       "cves": []
     },
     {
