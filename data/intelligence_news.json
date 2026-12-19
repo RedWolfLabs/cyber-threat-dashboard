@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T15:38:36.320724+00:00",
+  "generatedAt": "2026-12-19T18:44:50.728839+00:00",
   "items": [
     {
       "source": "BleepingComputer",
-      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "published": "Sat, 19 Dec 2026 10:26:32 -0500",
       "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
       "cves": []
