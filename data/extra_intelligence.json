@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:30:21.141014+00:00",
+ "generatedAt": "2026-12-20T07:34:49.624756+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -22,14 +22,14 @@
  "counts": {
   "ransomware": 95,
   "vulncheck_kev": 549,
-  "breaches": 15,
+  "breaches": 16,
   "sec_incidents": 2
  },
  "ransomware": {
   "days": 30,
   "groups": {
    "n0n": {
-    "posts": 328,
+    "posts": 327,
     "last": "2026-12-17"
    },
    "bavacai": {
@@ -53,7 +53,7 @@
     "last": "2026-12-15"
    },
    "inc ransom": {
-    "posts": 45,
+    "posts": 43,
     "last": "2026-12-18"
    },
    "rhysida": {
@@ -112,6 +112,10 @@
     "posts": 20,
     "last": "2026-12-13"
    },
+   "emperador": {
+    "posts": 20,
+    "last": "2026-12-19"
+   },
    "memory hole": {
     "posts": 20,
     "last": "2026-12-16"
@@ -119,10 +123,6 @@
    "safepay": {
     "posts": 19,
     "last": "2026-11-24"
-   },
-   "emperador": {
-    "posts": 19,
-    "last": "2026-12-17"
    },
    "ven0m": {
     "posts": 19,
@@ -135,10 +135,6 @@
    "metaencryptor": {
     "posts": 17,
     "last": "2026-12-19"
-   },
-   "space bears": {
-    "posts": 16,
-    "last": "2026-12-14"
    },
    "lockbit5": {
     "posts": 16,
@@ -171,6 +167,10 @@
    "shard": {
     "posts": 13,
     "last": "2026-12-15"
+   },
+   "space bears": {
+    "posts": 12,
+    "last": "2026-12-14"
    },
    "netrunner": {
     "posts": 12,
@@ -320,9 +320,9 @@
     "posts": 3,
     "last": "2026-12-17"
    },
-   "blackout": {
-    "posts": 2,
-    "last": "2026-11-23"
+   "shiba": {
+    "posts": 3,
+    "last": "2026-12-20"
    },
    "direwolf": {
     "posts": 2,
@@ -352,9 +352,9 @@
     "posts": 2,
     "last": "2026-12-19"
    },
-   "shiba": {
-    "posts": 2,
-    "last": "2026-12-18"
+   "blackout": {
+    "posts": 1,
+    "last": "2026-11-23"
    },
    "secp0": {
     "posts": 1,
@@ -1798,19 +1798,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147684",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
+   "c": "CVE-2017-12629",
+   "v": "Apache",
+   "p": "Solr",
+   "n": "Apache Solr Improper Restriction of XML External Entity Reference",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2017-12629",
-   "v": "Apache",
-   "p": "Solr",
-   "n": "Apache Solr Improper Restriction of XML External Entity Reference",
+   "c": "CVE-2026-147684",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -2437,19 +2437,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-120707",
-   "v": "GeoServer",
-   "p": "GeoServer GeoFence extension",
-   "n": "GeoServer GeoFence Source IP Rules Bypass via X-Forwarded-For Vulnerability",
+   "c": "CVE-2025-68155",
+   "v": "vitejs",
+   "p": "vite-plugin-react",
+   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-12-03",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2025-68155",
-   "v": "vitejs",
-   "p": "vite-plugin-react",
-   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-120707",
+   "v": "GeoServer",
+   "p": "GeoServer GeoFence extension",
+   "n": "GeoServer GeoFence Source IP Rules Bypass via X-Forwarded-For Vulnerability",
    "a": "2026-12-03",
    "r": 1,
    "cisa": ""
@@ -3238,19 +3238,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-136535",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2009-3548",
+   "v": "Apache",
+   "p": "Tomcat",
+   "n": "Apache Tomcat Windows Installer Insecure Default Administrator Password Vulnerability",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2009-3548",
-   "v": "Apache",
-   "p": "Tomcat",
-   "n": "Apache Tomcat Windows Installer Insecure Default Administrator Password Vulnerability",
+   "c": "CVE-2026-136535",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
@@ -3643,15 +3643,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2011-2523",
-   "v": "vsftpd_project",
-   "p": "vsftpd",
-   "n": "vsftpd_project vsftpd Improper Neutralization of Special Elements used in an OS Command",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2025-46337",
    "v": "ADOdb",
    "p": "ADOdb",
@@ -3659,6 +3650,15 @@
    "a": "2026-11-23",
    "r": 1,
    "cisa": "2026-12-16"
+  },
+  {
+   "c": "CVE-2011-2523",
+   "v": "vsftpd_project",
+   "p": "vsftpd",
+   "n": "vsftpd_project vsftpd Improper Neutralization of Special Elements used in an OS Command",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-110662",
@@ -4939,19 +4939,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2019-25782",
-   "v": "TopThink",
-   "p": "ThinkPHP",
-   "n": "ThinkPHP ThinkPHP Use of Externally-Controlled Input to Select Classes or Code",
+   "c": "CVE-2022-26960",
+   "v": "std42",
+   "p": "elfinder",
+   "n": "std42 elfinder Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2022-26960",
-   "v": "std42",
-   "p": "elfinder",
-   "n": "std42 elfinder Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-34411",
+   "v": "appsmith",
+   "p": "appsmith",
+   "n": "appsmith appsmith Missing Authentication for Critical Functionality",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -4966,10 +4966,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-34411",
-   "v": "appsmith",
-   "p": "appsmith",
-   "n": "appsmith appsmith Missing Authentication for Critical Functionality",
+   "c": "CVE-2019-25782",
+   "v": "TopThink",
+   "p": "ThinkPHP",
+   "n": "ThinkPHP ThinkPHP Use of Externally-Controlled Input to Select Classes or Code",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -5354,6 +5354,23 @@
   }
  ],
  "breaches": [
+  {
+   "name": "Nestle",
+   "title": "Nestlé",
+   "domain": "nestle.com",
+   "breachDate": "2026-12-07",
+   "addedDate": "2026-12-20",
+   "count": 1048287,
+   "data": [
+    "Email addresses",
+    "Employers",
+    "Geographic locations",
+    "Job titles",
+    "Names",
+    "Phone numbers"
+   ],
+   "verified": true
+  },
   {
    "name": "Fnatic",
    "title": "Fnatic",
