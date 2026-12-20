@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:43:04.364542+00:00",
+  "generatedAt": "2026-12-20T18:52:21.558452+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -887,6 +887,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "published": "Fri, 18 Dec 2026 20:11:56 GMT",
+      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
       "published": "Fri, 18 Dec 2026 18:38:26 GMT",
@@ -1149,14 +1157,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
       "published": "Wed, 09 Dec 2026 02:00:00 GMT",
       "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-      "published": "Tue, 08 Dec 2026 22:35:06 GMT",
-      "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;",
       "cves": []
     },
     {
@@ -3751,6 +3751,96 @@
       "cves": []
     },
     {
+      "source": "Australian Cyber Security Centre",
+      "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+      "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
+      "published": "Thu, 17 Dec 2026 13:21:32 +1100",
+      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerability in Microsoft .NET Framework",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework",
+      "published": "Thu, 10 Dec 2026 12:40:10 +1100",
+      "summary": "Critical vulnerability in Microsoft’s .NET Framework (CVE-2026-142748) that could allow remote code execution on vulnerable web services.",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Further critical vulnerabilities in Microsoft web applications",
+      "url": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
+      "published": "Fri, 11 Dec 2026 16:26:22 +1100",
+      "summary": "ASD’s ACSC is aware of&nbsp;two additional vulnerabilities impacting Microsoft web applications and recommends urgent action.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Australian businesses targeted with fake IT support calls",
+      "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+      "published": "Thu, 10 Dec 2026 15:23:32 +1100",
+      "summary": "Alert on malicious cyber actors impersonating IT support through Microsoft Teams to gain remote access and steal organisational data in under 10 minutes.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Vulnerabilities are moving quickly, so patch, protect, prevent",
+      "url": "https://www.cyber.gov.au/alert/vulnerabilities-are-moving-quickly-so-patch-protect-prevent",
+      "published": "Tue, 17 Nov 2026 12:41:43 +1100",
+      "summary": "Actions&nbsp;organisations can take to identify internet-exposed systems, address vulnerabilities and reduce cyber security risk.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in Fortinet products",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-fortinet-products",
+      "published": "Fri, 23 Oct 2026 16:11:47 +1100",
+      "summary": "Fortinet have announced critical vulnerabilities in Fortinet products, and are releasing security updates which customers should implement as a priority.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in PHP",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-php",
+      "published": "Wed, 21 Oct 2026 14:01:26 +1100",
+      "summary": "A security release for two critical PHP vulnerabilities is set for public disclosure on 22 October 2026. PHP is widely used to power web applications.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Protecting operational technology and edge devices",
+      "url": "https://www.cyber.gov.au/alert/protecting-operational-technology-and-edge-devices",
+      "published": "Wed, 14 Oct 2026 13:17:37 +1100",
+      "summary": "Alert on the cyber security risks to operational technology (OT), including refrigeration and cooling technology, with mitigation advice and guidance for businesses and organisations that operate this technology.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in Citrix NetScaler ADC and Citrix NetScaler Gateway products",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-citrix-netscaler-adc-and-citrix-netscaler-gateway-products",
+      "published": "Thu, 01 Oct 2026 10:39:24 +1000",
+      "summary": "Alert for organisations to implement a high-priority patch addressing new vulnerabilities, under active exploitation in Citrix NetScaler ADC and Citrix NetScaler Gateway products.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Risks of AI misalignment to Australian organisations",
+      "url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
+      "published": "Fri, 25 Sep 2026 09:43:51 +1000",
+      "summary": "Alert on the risks of AI misalignment to Australian organisations, with mitigation advice and guidance on secure AI practices for organisations.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Active exploitation of Adobe Commerce and Magento Open Source vulnerability",
+      "url": "https://www.cyber.gov.au/alert/active-exploitation-of-adobe-commerce-and-magento-open-source-vulnerability",
+      "published": "Wed, 09 Sep 2026 12:58:57 +1000",
+      "summary": "Alert on active exploitation of a critical vulnerability in Adobe Commerce and Magento Open Source.",
+      "cves": []
+    },
+    {
       "source": "CERT Coordination Center",
       "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
       "url": "https://kb.cert.org/vuls/id/234332",
@@ -3952,6 +4042,22 @@
     },
     {
       "source": "The Record",
+      "title": "Senate approves FISA renewal, sending it to Trump",
+      "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "published": "Sun, 20 Dec 2026 16:43:00 GMT",
+      "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "published": "Sun, 20 Dec 2026 16:22:00 GMT",
+      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
       "url": "https://therecord.media/italy-social-media-ban-children",
       "published": "Fri, 18 Dec 2026 18:32:00 GMT",
@@ -3974,22 +4080,6 @@
       "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
       "published": "Fri, 18 Dec 2026 15:21:00 GMT",
       "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "published": "Fri, 18 Dec 2026 14:20:00 GMT",
-      "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "published": "Fri, 18 Dec 2026 11:26:00 GMT",
-      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
       "cves": []
     },
     {
@@ -4151,96 +4241,6 @@
       "published": "Tue, 15 Dec 2026 09:40:25 -0500",
       "summary": "The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small- and medium-sized firms.",
       "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
-      "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
-      "published": "Thu, 17 Dec 2026 13:21:32 +1100",
-      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Critical vulnerability in Microsoft .NET Framework",
-      "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework",
-      "published": "Thu, 10 Dec 2026 12:40:10 +1100",
-      "summary": "Critical vulnerability in Microsoft’s .NET Framework (CVE-2026-142748) that could allow remote code execution on vulnerable web services.",
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Further critical vulnerabilities in Microsoft web applications",
-      "url": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
-      "published": "Fri, 11 Dec 2026 16:26:22 +1100",
-      "summary": "ASD’s ACSC is aware of&nbsp;two additional vulnerabilities impacting Microsoft web applications and recommends urgent action.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Australian businesses targeted with fake IT support calls",
-      "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
-      "published": "Thu, 10 Dec 2026 15:23:32 +1100",
-      "summary": "Alert on malicious cyber actors impersonating IT support through Microsoft Teams to gain remote access and steal organisational data in under 10 minutes.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Vulnerabilities are moving quickly, so patch, protect, prevent",
-      "url": "https://www.cyber.gov.au/alert/vulnerabilities-are-moving-quickly-so-patch-protect-prevent",
-      "published": "Tue, 17 Nov 2026 12:41:43 +1100",
-      "summary": "Actions&nbsp;organisations can take to identify internet-exposed systems, address vulnerabilities and reduce cyber security risk.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Critical vulnerabilities in Fortinet products",
-      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-fortinet-products",
-      "published": "Fri, 23 Oct 2026 16:11:47 +1100",
-      "summary": "Fortinet have announced critical vulnerabilities in Fortinet products, and are releasing security updates which customers should implement as a priority.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Critical vulnerabilities in PHP",
-      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-php",
-      "published": "Wed, 21 Oct 2026 14:01:26 +1100",
-      "summary": "A security release for two critical PHP vulnerabilities is set for public disclosure on 22 October 2026. PHP is widely used to power web applications.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Protecting operational technology and edge devices",
-      "url": "https://www.cyber.gov.au/alert/protecting-operational-technology-and-edge-devices",
-      "published": "Wed, 14 Oct 2026 13:17:37 +1100",
-      "summary": "Alert on the cyber security risks to operational technology (OT), including refrigeration and cooling technology, with mitigation advice and guidance for businesses and organisations that operate this technology.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Critical vulnerabilities in Citrix NetScaler ADC and Citrix NetScaler Gateway products",
-      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-citrix-netscaler-adc-and-citrix-netscaler-gateway-products",
-      "published": "Thu, 01 Oct 2026 10:39:24 +1000",
-      "summary": "Alert for organisations to implement a high-priority patch addressing new vulnerabilities, under active exploitation in Citrix NetScaler ADC and Citrix NetScaler Gateway products.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Risks of AI misalignment to Australian organisations",
-      "url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
-      "published": "Fri, 25 Sep 2026 09:43:51 +1000",
-      "summary": "Alert on the risks of AI misalignment to Australian organisations, with mitigation advice and guidance on secure AI practices for organisations.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Active exploitation of Adobe Commerce and Magento Open Source vulnerability",
-      "url": "https://www.cyber.gov.au/alert/active-exploitation-of-adobe-commerce-and-magento-open-source-vulnerability",
-      "published": "Wed, 09 Sep 2026 12:58:57 +1000",
-      "summary": "Alert on active exploitation of a critical vulnerability in Adobe Commerce and Magento Open Source.",
-      "cves": []
     }
   ],
   "sourceCounts": {
@@ -4267,13 +4267,12 @@
     "FBI IC3": 5,
     "UK NCSC": 20,
     "Canadian Centre for Cyber Security": 35,
+    "Australian Cyber Security Centre": 11,
     "CERT Coordination Center": 15,
     "Krebs on Security": 10,
     "The Record": 5,
     "CyberScoop": 10,
     "Cybersecurity Dive": 10
   },
-  "errors": {
-    "Australian Cyber Security Centre": "HTTP Error 403: Forbidden"
-  }
+  "errors": {}
 }
