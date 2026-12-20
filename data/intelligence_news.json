@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:52:21.558452+00:00",
+  "generatedAt": "2026-12-20T21:53:09.962325+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -4084,6 +4084,14 @@
     },
     {
       "source": "CyberScoop",
+      "title": "Senate GOP signals Davies’ nomination for national cyber director is dead",
+      "url": "https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director/",
+      "published": "Sun, 20 Dec 2026 20:52:37 +0000",
+      "summary": "The Senate withdrew cloture, ending her chances for confirmation this year, as incoming majority Democrats signal their opposition. The post Senate GOP signals Davies’ nomination for national cyber director is dead appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
       "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
       "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
       "published": "Fri, 18 Dec 2026 17:00:00 +0000",
@@ -4152,14 +4160,6 @@
       "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
       "published": "Wed, 16 Dec 2026 16:43:53 +0000",
       "summary": "Unit 42 says the \"moderate to high confidence\" finding is a first for the Com, but can't say whether Inception ran the AI framework itself or partnered with an access broker. The post Com-linked extortion group shows signs of using ARTEX appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "An acquisition is an attack surface you paid for",
-      "url": "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/",
-      "published": "Wed, 16 Dec 2026 11:00:00 +0000",
-      "summary": "Every merger is a cybersecurity event. Why M&#38;A due diligence needs to look at target networks the way an attacker does. The post An acquisition is an attack surface you paid for appeared first on CyberScoop .",
       "cves": []
     },
     {
