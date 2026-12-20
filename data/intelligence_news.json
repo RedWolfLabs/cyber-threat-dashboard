@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:40:27.362470+00:00",
+  "generatedAt": "2026-12-20T12:53:43.979740+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -795,6 +795,14 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "published": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
       "published": "Sat, 19 Dec 2026 12:58:06 +0000",
@@ -868,14 +876,6 @@
       "cves": [
         "CVE-2026-151754"
       ]
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "published": "Fri, 18 Dec 2026 09:06:31 +0000",
-      "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-      "cves": []
     },
     {
       "source": "Dark Reading",
