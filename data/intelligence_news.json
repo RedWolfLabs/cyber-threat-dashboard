@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-21T13:03:50.145461+00:00",
+  "generatedAt": "2026-12-21T15:53:44.643731+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "published": "Mon, 21 Dec 2026 10:26:55 -0500",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "published": "Mon, 21 Dec 2026 10:01:11 -0500",
+      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Nestlé data breach exposed information of 1 million accounts",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
       "published": "Fri, 18 Dec 2026 05:20:40 -0500",
       "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "published": "Fri, 18 Dec 2026 04:16:32 -0500",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "1Password links November security breach to fake job interview",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "published": "Fri, 18 Dec 2026 03:13:51 -0500",
-      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
       "cves": []
     },
     {
@@ -499,6 +499,30 @@
     },
     {
       "source": "The Hacker News",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "published": "Mon, 21 Dec 2026 20:40:41 +0530",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "published": "Mon, 21 Dec 2026 17:59:54 +0530",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "published": "Mon, 21 Dec 2026 17:51:36 +0530",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
       "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
       "published": "Mon, 21 Dec 2026 17:00:25 +0530",
@@ -764,34 +788,28 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "published": "Thu, 17 Dec 2026 10:46:22 +0530",
-      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
-      "cves": [
-        "CVE-2026-142383"
-      ]
+      "source": "SecurityWeek",
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "published": "Mon, 21 Dec 2026 14:00:00 +0000",
+      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
+      "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "published": "Thu, 17 Dec 2026 00:56:51 +0530",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
-      "cves": [
-        "CVE-2026-145930"
-      ]
+      "source": "SecurityWeek",
+      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "published": "Mon, 21 Dec 2026 13:45:35 +0000",
+      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
+      "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "published": "Thu, 17 Dec 2026 00:19:03 +0530",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
-      "cves": [
-        "CVE-2026-131524"
-      ]
+      "source": "SecurityWeek",
+      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+      "published": "Mon, 21 Dec 2026 13:10:55 +0000",
+      "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
+      "cves": []
     },
     {
       "source": "SecurityWeek",
@@ -850,27 +868,19 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-      "published": "Sat, 19 Dec 2026 12:24:27 +0000",
-      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "published": "Mon, 21 Dec 2026 15:27:39 GMT",
+      "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-      "published": "Fri, 18 Dec 2026 14:36:17 +0000",
-      "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "published": "Fri, 18 Dec 2026 14:31:09 +0000",
-      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "America's Cybersecurity Wake-Up Call",
+      "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "published": "Mon, 21 Dec 2026 14:00:24 GMT",
+      "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
       "cves": []
     },
     {
@@ -1135,24 +1145,6 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
       "published": "Thu, 10 Dec 2026 11:20:00 GMT",
       "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-      "published": "Wed, 09 Dec 2026 22:52:05 GMT",
-      "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-      "published": "Wed, 09 Dec 2026 21:14:07 GMT",
-      "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
       "cves": []
     },
     {
@@ -1645,6 +1637,14 @@
     },
     {
       "source": "Help Net Security",
+      "title": "China-linked attackers used AI agents to target nearly 300 organizations",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+      "published": "Mon, 21 Dec 2026 14:34:12 +0000",
+      "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike&#8217;s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media. One operator When we first covered ARTEX-powered, China-l",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
       "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
       "published": "Mon, 21 Dec 2026 12:59:31 +0000",
@@ -1713,14 +1713,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
       "published": "Mon, 21 Dec 2026 03:34:26 +0000",
       "summary": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code use",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
-      "published": "Sun, 20 Dec 2026 23:12:25 +0000",
-      "summary": "Anthropic has released Rattle, a Rust-like programming language designed so that a program&#8217;s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle &#8220;should not be used for deployment or verification of untru",
       "cves": []
     },
     {
@@ -2105,10 +2097,21 @@
     },
     {
       "source": "The DFIR Report",
+      "title": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+      "url": "https://thedfirreport.com/2026/12/14/crushftp-exploit-leads-to-data-exfiltration-and-inc-ransomware/",
+      "published": "Mon, 14 Dec 2026 14:44:06 +0000",
+      "summary": "Key Takeaways The threat actor gained initial access by exploiting CVE-2025-54309 on a public-facing CrushFTP server and creating a new administrative account. SimpleHelp and AnyDesk were used for persistent remote access, while SoftPerfect Network Scanner supported internal network discovery. Credential access included Mimikatz, DonPAPI, Pass-the-Hash, Zerologon (CVE-2020-1472), and the collectio",
+      "cves": [
+        "CVE-2020-1472",
+        "CVE-2025-54309"
+      ]
+    },
+    {
+      "source": "The DFIR Report",
       "title": "BengalSEO Part 1: Anatomy of the Operation",
       "url": "https://thedfirreport.com/2026/08/24/bengalseo-part-1-anatomy-of-the-operation/",
       "published": "Mon, 24 Aug 2026 14:28:41 +0000",
-      "summary": "Key Takeaways The DFIR Report Offerings Check out our Products here and our Services here. Want a demo, more information on our services, pricing or just want to chat? Get in Touch Contact us&#160;today for pricing or a demo! Case Summary In March 2026, our team identified an SEO poisoning campaign leading to malware deployment [&#8230;] The post BengalSEO Part 1: Anatomy of the Operation appeared",
+      "summary": "Key Takeaways In March 2026, a widespread SEO Poisoning campaign leading to malware deployment and tech support scams was identified by the DFIR Report. This campaign was attributed to a scam operation operating out of Rajasthan, India, which our team has dubbed BengalSEO Two IT Service Provider companies and their owners were identified as the [&#8230;] The post BengalSEO Part 1: Anatomy of the O",
       "cves": []
     },
     {
@@ -2116,7 +2119,7 @@
       "title": "From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira",
       "url": "https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/",
       "published": "Mon, 29 Jun 2026 13:07:17 +0000",
-      "summary": "Key Takeaways This case was first reported to customers in a threat brief released in July 2025 and in a public flash alert in August 2025 in partnership with Swisscom B2B CSIRT, which observed another intrusion tied to the same campaign. This report contains data from both intrusions. We plan to release a DFIR Labs [&#8230;] The post From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver",
+      "summary": "Key Takeaways In July 2025, BumbleBee malware was deployed via SEO poisoning through a trojanized installer for ManageEngine OpManager. Following initial access, BumbleBee dropped an AdaptixC2 beacon to facilitate further intrusion activities, allowing the threat actor to pivot to a domain controller and dump the NTDS.dit. The threat actor returned the following day and established [&#8230;] The p",
       "cves": []
     },
     {
@@ -2134,15 +2137,17 @@
       "title": "Bissa Scanner Exposed: AI-Assisted Mass Exploitation and Credential Harvesting",
       "url": "https://thedfirreport.com/2026/04/22/bissa-scanner-exposed-ai-assisted-mass-exploitation-and-credential-harvesting/",
       "published": "Wed, 22 Apr 2026 14:51:21 +0000",
-      "summary": "Key Takeaways We identified an exposed server that provided unusual visibility into a large-scale, multi-victim exploitation and collection operation. Artifacts on the host showed that Claude Code and OpenClaw were embedded in the operator’s day-to-day workflow, supporting troubleshooting, orchestration, and refinement of the collection pipeline. This AI-assisted workflow resulted in the modular p",
-      "cves": []
+      "summary": "Key Takeaways We recently discovered an exposed server that was used for multi-victim exploitation, staging, review, and validation. Claude Code and OpenClaw were used as an operator-side harness supporting exploitation activity and workflow orchestration. We identified a large-scale React2Shell (CVE-2025-55182) operation that scanned millions of targets and confirmed 900+ successful exploits. Log",
+      "cves": [
+        "CVE-2025-55182"
+      ]
     },
     {
       "source": "The DFIR Report",
       "title": "Apache ActiveMQ Exploit Leads to LockBit Ransomware",
       "url": "https://thedfirreport.com/2026/02/23/apache-activemq-exploit-leads-to-lockbit-ransomware/",
       "published": "Mon, 23 Feb 2026 14:09:43 +0000",
-      "summary": "Key Takeaways An audio version of this report can be found on&#160;Spotify,&#160;Apple,&#160;YouTube,&#160;Audible, &#38;&#160;Amazon.&#160; This intrusion began in mid-February 2024 after a threat actor exploited a vulnerability (CVE-2023-46604) on an exposed Apache ActiveMQ server. The threat actor was able to perform remote code execution (RCE) by using a Java Spring class and a custom Java Spr",
+      "summary": "Key Takeaways A threat actor exploited CVE-2023-46604 on an internet-facing Apache ActiveMQ server. Despite being evicted after the initial intrusion, they successfully breached the same server on a second occasion 18 days later. After compromising the server, the threat actor used Metasploit, possibly along with Meterpreter, to perform post-exploitation activities. These activities included escal",
       "cves": [
         "CVE-2023-46604"
       ]
@@ -2152,7 +2157,7 @@
       "title": "Cat’s Got Your Files: Lynx Ransomware",
       "url": "https://thedfirreport.com/2025/12/17/cats-got-your-files-lynx-ransomware/",
       "published": "Wed, 17 Dec 2025 19:07:07 +0000",
-      "summary": "Key Takeaways The DFIR Report Services Contact us today for pricing or a demo! The intrusion began in early March 2025 with a single successful Remote Desktop Protocol (RDP) logon to an internet-exposed system. Notably, there was no evidence of credential stuffing, brute forcing, or other failed authentication attempts from the source IP, indicating the [&#8230;] The post Cat’s Got Your Files: Lyn",
+      "summary": "Key Takeaways The intrusion began with a successful RDP login using already-compromised credentials, likely obtained via an infostealer, data breach reuse, or an initial access broker. Within minutes, the threat actor moved laterally to a domain controller using a separate compromised domain admin account, created multiple impersonation-style accounts, and added them to privileged groups. The [&#8",
       "cves": []
     },
     {
@@ -2160,7 +2165,7 @@
       "title": "From a Single Click: How Lunar Spider Enabled a Near Two-Month Intrusion",
       "url": "https://thedfirreport.com/2025/09/29/from-a-single-click-how-lunar-spider-enabled-a-near-two-month-intrusion/",
       "published": "Mon, 29 Sep 2025 14:30:06 +0000",
-      "summary": "Key Takeaways Private Threat Briefs: 20+ private DFIR reports annually. &#160; Contact us today for pricing or a demo! &#160; Table of Contents: Case Summary Analysts Initial Access Execution Persistence Privilege Escalation Defense Evasion Credential Access Discovery Lateral Movement Command and Control Exfiltration Impact Timeline Diamond Model Indicators Detections MITRE ATT&#38;CK Case Summary",
+      "summary": "Key Takeaways The intrusion began with a Lunar Spider linked JavaScript file disguised as a tax form that downloaded and executed Brute Ratel via a MSI installer. Multiple types of malware were deployed across the intrusion, including Latrodectus, Brute Ratel C4, Cobalt Strike, BackConnect, and a custom .NET backdoor. Credentials were harvested from several sources [&#8230;] The post From a Single",
       "cves": []
     },
     {
@@ -2168,7 +2173,7 @@
       "title": "Blurring the Lines: Intrusion Shows Connection With Three Major Ransomware Gangs",
       "url": "https://thedfirreport.com/2025/09/08/blurring-the-lines-intrusion-shows-connection-with-three-major-ransomware-gangs/",
       "published": "Mon, 08 Sep 2025 14:20:31 +0000",
-      "summary": "Key Takeaways Private Threat Briefs: 20+ private DFIR reports annually. Contact us today for pricing or a demo! Table of Contents: Case Summary Analysts Initial Access Execution Persistence Privilege Escalation Defense Evasion Credential Access Discovery Lateral Movement Collection Command and Control Exfiltration Impact Timeline Diamond Model Indicators Detections MITRE ATT&#38;CK Case Summary Th",
+      "summary": "Key Takeaways The intrusion began when a user downloaded and executed a malicious file impersonating DeskSoft&#8217;s EarthTime application but instead dropped SectopRAT malware. The threat actor deployed multiple malware families, including SystemBC for proxy tunneling, and later Betruger backdoor for additional capabilities. They leveraged various tools such as AdFind, SharpHound, SoftPerfect Ne",
       "cves": []
     },
     {
@@ -2177,14 +2182,6 @@
       "url": "https://thedfirreport.com/2025/08/05/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-2/",
       "published": "Tue, 05 Aug 2025 21:30:00 +0000",
       "summary": "Overview Bumblebee malware has been an initial access tool used by threat actors since late 2021. In 2023 the malware was first reported as using SEO poisoning as a delivery mechanism. Recently in May of 2025 Cyjax reported on a campaign using this method again, impersonating various IT tools. We observed a similar campaign in [&#8230;] The post Flash Alert: From Bing Search to Ransomware: Bumbleb",
-      "cves": []
-    },
-    {
-      "source": "The DFIR Report",
-      "title": "KongTuke FileFix Leads to New Interlock RAT Variant",
-      "url": "https://thedfirreport.com/2025/07/14/kongtuke-filefix-leads-to-new-interlock-rat-variant/",
-      "published": "Mon, 14 Jul 2025 00:50:41 +0000",
-      "summary": "Researchers from The DFIR Report, in partnership with Proofpoint, have identified a new and resilient variant of the Interlock ransomware group&#8217;s remote access trojan (RAT). This new malware, a shift from the previously identified JavaScript-based Interlock RAT (aka NodeSnake), uses PHP and is being used in a widespread campaign. Since May 2025, activity related to [&#8230;] The post KongTuk",
       "cves": []
     },
     {
@@ -2868,285 +2865,282 @@
     },
     {
       "source": "ESET WeLiveSecurity",
+      "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
+      "published": "Fri, 18 Dec 2026 10:30:30 +0000",
+      "summary": "The answer may often depend as much on the cost of interrupting a business operation as on the severity of the vulnerability itself.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Vibe coding: When AI code works but isn’t secure",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
+      "published": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "summary": "Thanks to artificial intelligence, almost anyone can easily develop software on their own today. However, there is a big difference between an application that works and one that is secure.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
+      "url": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
+      "published": "Thu, 17 Dec 2026 09:45:00 +0000",
+      "summary": "ESET researchers have discovered Android malware that bundles 133 exploit profiles to root devices, live-stream victim’s screens, and enable remote control, alongside iOS malware that targets keychain and cryptocurrency wallet data.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "What to do if your email is hacked",
+      "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
+      "published": "Thu, 17 Dec 2026 08:00:00 +0000",
+      "summary": "Your email account holds the keys to your digital life. But what happens when those keys fall into the wrong hands?",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
+      "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+      "published": "Wed, 16 Dec 2026 18:51:30 +0000",
+      "summary": "ESET blocks millions of attempts to exploit the critical flaw as cybercriminals and state-aligned actors alike race to compromise vulnerable IIS servers.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "RandReaper: UEFI wiper targets an Israeli company",
+      "url": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/",
+      "published": "Wed, 16 Dec 2026 06:55:00 +0000",
+      "summary": "ESET Research discovers RandReaper, a Rust-based UEFI wiper deployed in a destructive attack against an Israeli company",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "How to protect company data when interacting with AI",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/how-to-protect-company-data-when-using-ai/",
+      "published": "Mon, 14 Dec 2026 10:00:00 +0000",
+      "summary": "When your team opens the door to AI, what might slip out, and what might sneak in? Here are five habits to keep company data safe and spot risky replies.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "NemesIIS exploitation: A view from ESET MDR",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/",
+      "published": "Fri, 11 Dec 2026 11:50:21 +0000",
+      "summary": "Here's what some of ESET's data reveals about exploitation of the critical flaw in .NET Framework, and how organizations can protect themselves.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "SMBs want expert cybersecurity support without giving up control",
+      "url": "https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/",
+      "published": "Fri, 11 Dec 2026 10:05:00 +0000",
+      "summary": "Why security providers must act like an extension of the customer’s in-house team",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "What is data security? Definition, principles and best practices",
+      "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/",
+      "published": "Fri, 11 Dec 2026 10:00:00 +0000",
+      "summary": "Data security protects sensitive information from unauthorized access, alteration, loss and disruption.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
+      "url": "https://www.eset.com/blog/en/research/predictions-2027/",
+      "published": "Thu, 10 Dec 2026 13:37:53 +0000",
+      "summary": "From autonomous AI agents and increasingly scalable cyberattacks to shifting geopolitical priorities, ESET experts reveal what could shape the cybersecurity landscape in 2027.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Shadow AI: When employees become the IT department",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
+      "published": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "summary": "Your next data leak could start with a helpful AI prompt.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Can Macs get viruses? How to tell and what to do",
+      "url": "https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/",
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000",
+      "summary": "Macs may have a reputation for strong security, but they're not immune to malware. Here's how to spot the warning signs and keep your device safe.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "In the crosshairs: How to secure cloud workloads",
+      "url": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/",
+      "published": "Mon, 07 Dec 2026 10:00:00 +0000",
+      "summary": "With regulations like DORA, third-party risk gains new consequences.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "European cyber sovereignty takes a practical step forward via a digital procurement mechanism",
+      "url": "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/",
+      "published": "Thu, 03 Dec 2026 10:00:00 +0000",
+      "summary": "Can Europe strengthen cybersecurity without sacrificing innovation? The Netherlands offers an answer.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Your supplier was breached. Now what?",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/",
+      "published": "Wed, 02 Dec 2026 10:00:00 +0000",
+      "summary": "You cannot control a supplier’s breach response. So, what steps can you take to protect your own business?",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Silent takeover: New Android malware secretly streams screens",
+      "url": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/",
+      "published": "Tue, 01 Dec 2026 09:58:09 +0000",
+      "summary": "ESET Research has discovered TZRat, new Android malware that can elevate its privileges and stream the victim's screen without any notifications or consent dialog popups.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "This month in security with Tony Anscombe – November 2026 edition",
+      "url": "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/",
+      "published": "Mon, 30 Nov 2026 15:19:52 +0000",
+      "summary": "If a misconfigured router can ground US flights for hours, which parts of your business could a single IT failure bring to a halt?",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "What is cloud security? Definition, risks, and best practices",
+      "url": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/what-is-cloud-security/",
+      "published": "Fri, 27 Nov 2026 10:00:00 +0000",
+      "summary": "Cloud security protects your data and workloads, but who is responsible for what?",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Do you need a SIEM? How to evaluate it for your organization",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/",
+      "published": "Wed, 25 Nov 2026 10:00:00 +0000",
+      "summary": "Where SIEM fits alongside SOC, XDR, MDR and SOAR, and what to consider before adopting one",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "What is SIEM and how does it work?",
+      "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/",
+      "published": "Wed, 25 Nov 2026 10:00:00 +0000",
+      "summary": "From scattered logs to connected clues: discover how SIEM helps security teams see the bigger picture.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Five myths about MSP cyber resilience (and the truth behind them)",
+      "url": "https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/",
+      "published": "Mon, 23 Nov 2026 10:00:00 +0000",
+      "summary": "Let’s debunk a few myths about MSP cyber resilience, shall we?",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "Is eBay safe? Common eBay scams to look out for",
+      "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/",
+      "published": "Thu, 19 Nov 2026 08:00:00 +0000",
+      "summary": "eBay is one of the most recognized and established online shopping platforms, something scammers are very aware of, and often use to their advantage.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
       "title": "My IoT devices are no longer supported – is my smart home safe?",
-      "url": "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/",
+      "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/",
       "published": "Thu, 19 Nov 2026 08:00:00 +0000",
       "summary": "End-of-life smart devices can be a security risk if left unmanaged – here’s what to do instead",
       "cves": []
     },
     {
       "source": "ESET WeLiveSecurity",
+      "title": "ESET builds on the Windows endpoint security platform to advance endpoint resilience",
+      "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-windows-endpoint-security-platform-resilience/",
+      "published": "Wed, 18 Nov 2026 14:27:59 +0000",
+      "summary": "Close collaboration with Microsoft paves the way for new protections that reduce reliance on kernel access.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
       "title": "Who was that trying to phone me just now? How one-ring phone scams work",
-      "url": "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/",
+      "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/",
       "published": "Wed, 18 Nov 2026 10:00:00 +0000",
       "summary": "Sometimes it only takes one ring to get your attention – here’s how to keep “wangiri” scammers at bay",
       "cves": []
     },
     {
       "source": "ESET WeLiveSecurity",
+      "title": "AI-equipped red teams vs cybersecurity platforms at NATO Crossed Swords 2026",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/",
+      "published": "Mon, 16 Nov 2026 13:35:13 +0000",
+      "summary": "ESET put its AI-powered defenses to the test against simulated adversaries at NATO’s Crossed Swords 2026.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "How AI is changing cyber attribution, and what SOCs should do next",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/",
+      "published": "Mon, 16 Nov 2026 10:00:00 +0000",
+      "summary": "As AI muddies attribution, intelligence-led defense becomes the real edge.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
       "title": "Is it safe to upload my passport or ID online?",
-      "url": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/",
+      "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/",
       "published": "Mon, 16 Nov 2026 09:55:00 +0000",
       "summary": "Sometimes we have no choice but to share some of our most sensitive identification documents and biometrics with third-party services. Here’s how to minimize the risk.",
       "cves": []
     },
     {
       "source": "ESET WeLiveSecurity",
-      "title": "GTA VI isn’t out yet – and the scams are already in full swing",
-      "url": "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/",
+      "title": "GTA VI isn’t out yet – and the scammers are already out in full force",
+      "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/",
       "published": "Fri, 13 Nov 2026 10:00:00 +0000",
       "summary": "Cybercriminals attempt to cash in on the hype around the game, luring fans with malware-laced downloads and ‘early access’ that doesn’t exist",
       "cves": []
     },
     {
       "source": "ESET WeLiveSecurity",
+      "title": "Old iPhone, new tricks: How to pass it on safely",
+      "url": "https://www.eset.com/blog/en/home-topics/device-protection/old-iphone/",
+      "published": "Tue, 10 Nov 2026 10:00:00 +0000",
+      "summary": "Giving an older iPhone a second life makes sense, but the older the device, the more attention its security deserves.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
       "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
-      "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
+      "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
       "published": "Tue, 10 Nov 2026 09:57:00 +0000",
       "summary": "ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&C mechanism, and sophisticated .NET execution tricks",
       "cves": []
     },
     {
       "source": "ESET WeLiveSecurity",
-      "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
-      "url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
-      "published": "Wed, 04 Nov 2026 09:55:00 +0000",
-      "summary": "ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method",
+      "title": "What is wiper malware and why is it so dangerous?",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/",
+      "published": "Mon, 09 Nov 2026 10:00:00 +0000",
+      "summary": "Some cyberattacks leave nothing to chance.",
       "cves": []
     },
     {
       "source": "ESET WeLiveSecurity",
-      "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
-      "url": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
-      "published": "Tue, 03 Nov 2026 09:50:00 +0000",
-      "summary": "ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line",
+      "title": "Can iPhones get viruses? What’s real, what’s malware, what’s a scam, and what actually protects you?",
+      "url": "https://www.eset.com/blog/en/home-topics/device-protection/iphones-viruses/",
+      "published": "Mon, 09 Nov 2026 09:13:47 +0000",
+      "summary": "Understand the difference between viruses and malware, scams, and hacks so you can respond with confidence.",
       "cves": []
     },
     {
       "source": "ESET WeLiveSecurity",
-      "title": "When confusion reigns, trusted vendors must guide their SMB customers",
-      "url": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/",
-      "published": "Mon, 02 Nov 2026 09:55:00 +0000",
-      "summary": "SMBs need guided onboarding and supervised protection to optimize their investments",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "This month in security with Tony Anscombe – October 2026 edition",
-      "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/",
-      "published": "Fri, 30 Oct 2026 15:03:14 +0000",
-      "summary": "The PHP2Shell disclosure and other major cybersecurity news this month brought into relief the need for well-thought-out cyber-readiness plans",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Amatera: How the prolific infostealer works and spreads",
-      "url": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/",
-      "published": "Thu, 29 Oct 2026 08:00:00 +0000",
-      "summary": "The malware that topped ESET’s infostealer detections in Latin America in the first half of 2026 is an example of how cybercrime has professionalized",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Lessons from cybersecurity Black Week",
-      "url": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/",
-      "published": "Wed, 28 Oct 2026 10:33:51 +0000",
-      "summary": "A critical PHP flaw, leaked Linux kernel reports, a poisoned LiteLLM release, and more, all in seven days. Which threats called for immediate action, and which generated more noise than real danger?",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "ESET APT Activity Report Q2 2026–Q3 2026",
-      "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/",
-      "published": "Wed, 28 Oct 2026 09:45:00 +0000",
-      "summary": "An overview of the activities of selected APT groups investigated and analyzed by ESET Research in Q2 2026 and Q3 2026",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "PHP2Shell: What to know about two critical PHP flaws",
-      "url": "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/",
-      "published": "Mon, 26 Oct 2026 13:25:00 +0000",
-      "summary": "Here's the lowdown on CVE-2026-109618 and CVE-2026-109619, as well as what website owners and IT teams should do to stay safe – all in a little more than two minutes",
-      "cves": [
-        "CVE-2026-109618",
-        "CVE-2026-109619"
-      ]
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
-      "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/",
-      "published": "Thu, 22 Oct 2026 08:45:00 +0000",
-      "summary": "ESET researchers uncover MythicRatatoskr – a previously unknown Go-based backdoor hiding its C&C server inside the Yggdrasil mesh network – that paved the way for a destructive attack against a Ukrainian grain firm",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Is the ad a scam? How to tell before you click",
-      "url": "https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/",
-      "published": "Tue, 20 Oct 2026 09:00:00 +0000",
-      "summary": "You can trust a social media platform and still get scammed by an ad running on it",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Inbox flooded with sign-up messages? Email bombing explained",
-      "url": "https://www.welivesecurity.com/en/cybersecurity/inbox-flooded-signup-messages-email-bombing/",
-      "published": "Fri, 16 Oct 2026 09:00:00 +0000",
-      "summary": "If you’re suddenly being overwhelmed with sign-up emails, it could very well be a sign of something more serious",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Medicare scam calls, texts and ads: What to watch for this Open Enrollment",
-      "url": "https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/",
-      "published": "Wed, 14 Oct 2026 09:00:00 +0000",
-      "summary": "Open Enrollment is peak season for Medicare fraud – here’s how to tell real outreach from fakes and keep your details safe",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "What to do when a data breach notice doesn't say much",
-      "url": "https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/",
-      "published": "Mon, 12 Oct 2026 09:00:00 +0000",
-      "summary": "Data breach notifications are telling victims less than ever. What the company leaves out can still shape what you do next.",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "MATCHBOIL: New tricks, same old evil intentions",
-      "url": "https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/",
-      "published": "Thu, 08 Oct 2026 08:45:00 +0000",
-      "summary": "ESET Research catalogs the changes of UAC-0099’s MATCHBOIL downloader from 2024 to 2026",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Inside a brand deal scam targeting YouTube creators",
-      "url": "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/",
-      "published": "Wed, 07 Oct 2026 09:00:00 +0000",
-      "summary": "A plausible-sounding sponsorship offer could mask an attempt to compromise your Google account",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "The quest for simplicity: Why SMBs want advanced protection without the complexity",
-      "url": "https://www.welivesecurity.com/en/business-security/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/",
-      "published": "Tue, 06 Oct 2026 09:00:00 +0000",
-      "summary": "The cybersecurity market is often making it tougher for SMBs to keep threats at bay",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "This month in security with Tony Anscombe – September 2026 edition",
-      "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-september-2026/",
-      "published": "Wed, 30 Sep 2026 08:00:00 +0000",
-      "summary": "Autonomous AI agents go on a hacking spree, and Microsoft ships what used to be a year's worth of security patches in one go – here's how to keep pace",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Timeshare exit scams: From fake buyers to recovery fraud",
-      "url": "https://www.welivesecurity.com/en/scams/timeshare-exit-scams-fake-buyers-recovery-scams/",
-      "published": "Tue, 29 Sep 2026 09:00:00 +0000",
-      "summary": "Con artists are targeting timeshare owners who want out – and some victims are hit twice",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "The devil is still in the email – but wears a new mask",
-      "url": "https://www.welivesecurity.com/en/business-security/devil-email-wearing-new-mask/",
-      "published": "Mon, 28 Sep 2026 09:00:00 +0000",
-      "summary": "When phishing can increasingly pass familiar checks, avoiding or limiting the damage depends on how quickly your company can detect and contain the attack",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Is that vibe coded app safe? 5 checks before you download",
-      "url": "https://www.welivesecurity.com/en/mobile-security/is-new-vibe-coded-app-safe-5-questions-ask-first/",
-      "published": "Fri, 25 Sep 2026 09:00:00 +0000",
-      "summary": "As AI lets anyone build software, here’s how to vet that shiny new app before it exposes your data",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Been told to pay at a Bitcoin ATM? Read this first",
-      "url": "https://www.welivesecurity.com/en/scams/been-told-pay-bitcoin-atm-read-first/",
-      "published": "Thu, 24 Sep 2026 09:00:00 +0000",
-      "summary": "Crypto ATM scams often follow a predictable script – here’s how to recognize it and what to do if you’ve already been caught out",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Looking for free Robux? Here’s what’s real, and what’s a scam",
-      "url": "https://www.welivesecurity.com/en/kids-online/looking-for-free-robux-heres-whats-real-whats-scam/",
-      "published": "Tue, 22 Sep 2026 09:00:00 +0000",
-      "summary": "Fake giveaways, free Robux generators and lookalike login pages all target the same thing – your Roblox account",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "The SMB cybersecurity squeeze: AI agents at work, old attacks in overdrive",
-      "url": "https://www.welivesecurity.com/en/business-security/smb-cybersecurity-squeeze-ai-agents-work-old-attacks-overdrive/",
-      "published": "Mon, 21 Sep 2026 09:00:00 +0000",
-      "summary": "As AI opens new paths to company data while making familiar attacks faster and cheaper, SMBs need protection designed around the time and expertise available to operate it",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "‘Nudify’ apps: What to do if someone makes a fake nude of you",
-      "url": "https://www.welivesecurity.com/en/privacy/nudify-apps-fake-nude-you/",
-      "published": "Fri, 18 Sep 2026 09:00:00 +0000",
-      "summary": "Whether you’re a victim, the parent of a victim, or just concerned, here’s what you can do about fake nude images",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Beware the SparroWock: The backdoor that bites, the commands that catch",
-      "url": "https://www.welivesecurity.com/en/eset-research/beware-sparrowock-backdoor-bites-commands-catch/",
-      "published": "Thu, 17 Sep 2026 08:50:00 +0000",
-      "summary": "ESET researchers document SparroWocky, the new flagship backdoor of the FamousSparrow APT group",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Cyberthreats are moving faster than SMBs: Readiness must accelerate",
-      "url": "https://www.welivesecurity.com/en/business-security/cyberthreats-moving-faster-smbs-readiness-must-accelerate/",
-      "published": "Wed, 16 Sep 2026 09:00:00 +0000",
-      "summary": "As AI adoption expands the attack surface and adds to the security workload, businesses need automation backed by experts",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "GuardBreaker: Derailing AI-assisted malware analysis with a code comment",
-      "url": "https://www.welivesecurity.com/en/business-security/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/",
-      "published": "Thu, 10 Sep 2026 09:00:00 +0000",
-      "summary": "LLM-based code scanners won’t help attackers build a nuclear weapon, but that refusal could work in their favor",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Safe word: What is it and why do you need one?",
-      "url": "https://www.welivesecurity.com/en/cybersecurity/safe-word-what-why-need-one/",
-      "published": "Wed, 09 Sep 2026 09:00:00 +0000",
-      "summary": "AI scams are now hyper-realistic. But there’s one simple way to see through them.",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "I’ve been deepfaked: What do I do?",
-      "url": "https://www.welivesecurity.com/en/how-to/ive-been-deepfaked-what-do/",
-      "published": "Wed, 02 Sep 2026 11:48:09 +0000",
-      "summary": "Don’t panic if you spot an illegally created image or video of you online – there are ways to request its removal",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "This month in security with Tony Anscombe – August 2026 edition",
-      "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-august-2026/",
-      "published": "Mon, 31 Aug 2026 08:55:00 +0000",
-      "summary": "Details about the Hugging Face hack, critical infrastructure under attack, a spoofed in-flight Wi-Fi network, and more of this month's cybersecurity news",
+      "title": "Is ChatGPT safe for kids and teens? What ChatGPT for Teens changes",
+      "url": "https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/",
+      "published": "Thu, 05 Nov 2026 08:00:00 +0000",
+      "summary": "ChatGPT can help teenagers study, answer questions and explore new interests. But can it also put them at risk? Here's what parents should know about ChatGPT for Teens, its safety features, and the risks that remain.",
       "cves": []
     },
     {
@@ -3452,6 +3446,22 @@
     },
     {
       "source": "Canadian Centre for Cyber Security",
+      "title": "Red Hat security advisory (AV26-1291)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
+      "published": "2026-12-21T14:37:35Z",
+      "summary": "Serial Number: AV26-1291 Date: December 21, 2026 As of December 18, 2026, Red Hat is affected by vulnerabilities in the following products: AWS Load Balancer Operator All versions Migration Toolkit for Virtualization 2.12 Version 1797503523 Migration Toolkit for Virtualization 5.0 Version 1797360215 Red Hat Certificate System 10 / 11 / 9 / 10 / 6 / 7 / 8 All versions bpfman Operator All versions T",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "IBM security advisory (AV26-1290)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290",
+      "published": "2026-12-21T14:13:25Z",
+      "summary": "Serial Number: AV26-1290 Date: December 21, 2026 As of December 17, 2026, IBM is affected by vulnerabilities in the following products: SDK, Java Technology Edition Prior to or equal to 7.1.5.33 Prior to or equal to 8.0.8.75 WebSphere Extreme Scale Prior to or equal to 8.6.2.2 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as t",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
       "title": "Mitel security advisory (AV26-1227) – Update 2",
       "url": "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227",
       "published": "2026-12-18T20:34:47Z",
@@ -3727,22 +3737,6 @@
       "cves": [
         "CVE-2026-123146"
       ]
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "Dell security advisory (AV26-1263)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263",
-      "published": "2026-12-14T13:18:46Z",
-      "summary": "Serial number: AV26-1263 Date: December 14, 2026 As of December 8, 2026, Dell is affected by a vulnerability in the following product: Container Storage Modules Prior to 1.18.0 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-448: Security Update for Dell Container Storage Modules Multi",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "PostgreSQL security advisory (AV26-1262)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262",
-      "published": "2026-12-11T20:19:21Z",
-      "summary": "Serial Number: AV26-1262 Date: December 11, 2026 As of December 10, 2026, pgadmin.org is affected by vulnerabilities in the following product: pgAdmin 4 Prior to 9.20 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. pgAdmin 4 v9.20 Released PostgreSQL Security Advisories",
-      "cves": []
     },
     {
       "source": "Australian Cyber Security Centre",
@@ -4036,6 +4030,22 @@
     },
     {
       "source": "The Record",
+      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "published": "Mon, 21 Dec 2026 15:00:00 GMT",
+      "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "published": "Mon, 21 Dec 2026 13:15:00 GMT",
+      "summary": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Senate approves FISA renewal, sending it to Trump",
       "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
       "published": "Sun, 20 Dec 2026 16:43:00 GMT",
@@ -4056,24 +4066,6 @@
       "url": "https://therecord.media/italy-social-media-ban-children",
       "published": "Fri, 18 Dec 2026 18:32:00 GMT",
       "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "published": "Fri, 18 Dec 2026 15:22:00 GMT",
-      "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
-      "cves": [
-        "CVE-2017-10271"
-      ]
-    },
-    {
-      "source": "The Record",
-      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-      "published": "Fri, 18 Dec 2026 15:21:00 GMT",
-      "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
       "cves": []
     },
     {
@@ -4158,6 +4150,14 @@
     },
     {
       "source": "Cybersecurity Dive",
+      "title": "Senators press regulators on banks’ cyber preparedness",
+      "url": "https://www.cybersecuritydive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886304/",
+      "published": "Mon, 21 Dec 2026 10:22:00 -0500",
+      "summary": "Sen. Mark Warner prodded the heads of the banking agencies to come up with a new quantum-readiness timeline, noting small and midsize banks may need assistance in that endeavor.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
       "title": "Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure",
       "url": "https://www.cybersecuritydive.com/news/attackers-exploit-sap-netweaver-vulnerability-weeks-disclosure/886305/",
       "published": "Fri, 18 Dec 2026 11:04:20 -0500",
@@ -4169,15 +4169,15 @@
       "title": "AI-enabled attacks top of mind for the Fed: Bowman",
       "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
       "published": "Fri, 18 Dec 2026 10:57:32 -0500",
-      "summary": "Regulators are working together and with the intelligence community, and are sharing information with banks as it&rsquo;s received to bolster banks&rsquo; own cyber resilience plans, she said.",
+      "summary": "Regulators are working with the intelligence community and sharing information with banks to bolster cyber resilience plans.",
       "cves": []
     },
     {
       "source": "Cybersecurity Dive",
-      "title": "US government agencies are failing to prevent hackers from impersonating them",
+      "title": "US government agencies fail to prevent hackers from impersonating them",
       "url": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
       "published": "Fri, 18 Dec 2026 09:00:00 -0500",
-      "summary": "A simple technology can block email-spoofing attacks. Many agencies, including some with national-security roles, aren&rsquo;t consistently using it.",
+      "summary": "Many agencies, including some with national-security roles, aren&rsquo;t consistently using a simple technology that blocks email-spoofing attacks, according to Sen. Ron Wyden.",
       "cves": []
     },
     {
@@ -4226,14 +4226,6 @@
       "url": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
       "published": "Tue, 15 Dec 2026 11:31:06 -0500",
       "summary": "Researchers warn that hackers have deployed Weaxor and Sorry ransomware after exploiting the Microsoft defect.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "US lags behind G7 peers on cyber aid to smaller businesses",
-      "url": "https://www.cybersecuritydive.com/news/cybersecurity-small-business-support-us-g7/877347/",
-      "published": "Tue, 15 Dec 2026 09:40:25 -0500",
-      "summary": "The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small- and medium-sized firms.",
       "cves": []
     }
   ],
