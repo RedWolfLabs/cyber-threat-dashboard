@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T19:24:33.351908+00:00",
+ "generatedAt": "2026-12-21T02:02:00.115963+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -19,11 +19,11 @@
   }
  },
  "errors": {
-  "ransomware": "IncompleteRead(98036 bytes read, 117104 more expected)"
+  "ransomware": "IncompleteRead(81652 bytes read, 130988 more expected)"
  },
  "counts": {
   "ransomware": 95,
-  "vulncheck_kev": 552,
+  "vulncheck_kev": 549,
   "breaches": 16,
   "sec_incidents": 2
  },
@@ -441,6 +441,24 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-134292",
+   "v": "surrealdb",
+   "p": "surrealdb",
+   "n": "surrealdb surrealdb Missing Authorization",
+   "a": "2026-12-20",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-134300",
+   "v": "surrealdb",
+   "p": "surrealdb",
+   "n": "surrealdb surrealdb Incorrect Authorization",
+   "a": "2026-12-20",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2021-39141",
    "v": "XStream",
    "p": "XStream",
@@ -765,15 +783,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-152079",
-   "v": "Acronis",
-   "p": "Acronis Backup",
-   "n": "Acronis Backup OS Command Injection Vulnerability",
-   "a": "2026-12-17",
-   "r": 1,
-   "cisa": "2026-12-18"
-  },
-  {
    "c": "CVE-2026-151070",
    "v": "PHP",
    "p": "PHP",
@@ -781,6 +790,15 @@
    "a": "2026-12-17",
    "r": 1,
    "cisa": ""
+  },
+  {
+   "c": "CVE-2026-152079",
+   "v": "Acronis",
+   "p": "Acronis Backup",
+   "n": "Acronis Backup OS Command Injection Vulnerability",
+   "a": "2026-12-17",
+   "r": 1,
+   "cisa": "2026-12-18"
   },
   {
    "c": "CVE-2026-3891",
@@ -1098,15 +1116,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-10180",
-   "v": "trendnet",
-   "p": "tew-432brp",
-   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2020-17526",
    "v": "Apache",
    "p": "Airflow",
@@ -1123,6 +1132,15 @@
    "a": "2026-12-16",
    "r": 1,
    "cisa": "2026-12-16"
+  },
+  {
+   "c": "CVE-2026-10180",
+   "v": "trendnet",
+   "p": "tew-432brp",
+   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-143965",
@@ -1809,15 +1827,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145672",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM External Control of File Name or Path",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2023-27584",
    "v": "linuxfoundation",
    "p": "dragonfly",
@@ -1831,6 +1840,15 @@
    "v": "Apache",
    "p": "Solr",
    "n": "Apache Solr Improper Restriction of XML External Entity Reference",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145672",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM External Control of File Name or Path",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -2682,15 +2700,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-146888",
-   "v": "Mitel",
-   "p": "MiCollab",
-   "n": "Mitel MiCollab OS Command Injection Vulnerability",
-   "a": "2026-12-02",
-   "r": 1,
-   "cisa": "2026-12-18"
-  },
-  {
    "c": "CVE-2026-146879",
    "v": "Mitel",
    "p": "MiCollab",
@@ -2719,6 +2728,15 @@
   },
   {
    "c": "CVE-2026-155112",
+   "v": "Mitel",
+   "p": "MiCollab",
+   "n": "Mitel MiCollab OS Command Injection Vulnerability",
+   "a": "2026-12-02",
+   "r": 1,
+   "cisa": "2026-12-18"
+  },
+  {
+   "c": "CVE-2026-146888",
    "v": "Mitel",
    "p": "MiCollab",
    "n": "Mitel MiCollab OS Command Injection Vulnerability",
@@ -2817,10 +2835,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-32395",
-   "v": "vitejs",
-   "p": "Vite",
-   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "c": "CVE-2026-133637",
+   "v": "Apache",
+   "p": "Struts",
+   "n": "Apache Struts Improper Neutralization of Special Elements used in an Expression Language Statement",
    "a": "2026-12-01",
    "r": 1,
    "cisa": ""
@@ -2835,10 +2853,10 @@
    "cisa": "2026-12-11"
   },
   {
-   "c": "CVE-2026-133637",
-   "v": "Apache",
-   "p": "Struts",
-   "n": "Apache Struts Improper Neutralization of Special Elements used in an Expression Language Statement",
+   "c": "CVE-2025-32395",
+   "v": "vitejs",
+   "p": "Vite",
+   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
    "a": "2026-12-01",
    "r": 1,
    "cisa": ""
@@ -3267,19 +3285,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-136535",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2009-3548",
+   "v": "Apache",
+   "p": "Tomcat",
+   "n": "Apache Tomcat Windows Installer Insecure Default Administrator Password Vulnerability",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2009-3548",
-   "v": "Apache",
-   "p": "Tomcat",
-   "n": "Apache Tomcat Windows Installer Insecure Default Administrator Password Vulnerability",
+   "c": "CVE-2026-136535",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
@@ -3321,13 +3339,13 @@
    "cisa": "2026-11-25"
   },
   {
-   "c": "CVE-2026-84939",
-   "v": "Apache",
-   "p": "freemarker",
-   "n": "Apache freemarker Relative Path Traversal",
+   "c": "CVE-2026-129243",
+   "v": "OSGeo",
+   "p": "GeoServer",
+   "n": "OSGeo GeoServer Incorrect Authorization Vulnerability",
    "a": "2026-11-25",
    "r": 1,
-   "cisa": ""
+   "cisa": "2026-11-27"
   },
   {
    "c": "CVE-2026-47884",
@@ -3339,13 +3357,13 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-129243",
-   "v": "OSGeo",
-   "p": "GeoServer",
-   "n": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "c": "CVE-2026-84939",
+   "v": "Apache",
+   "p": "freemarker",
+   "n": "Apache freemarker Relative Path Traversal",
    "a": "2026-11-25",
    "r": 1,
-   "cisa": "2026-11-27"
+   "cisa": ""
   },
   {
    "c": "CVE-2026-124007",
@@ -3375,19 +3393,19 @@
    "cisa": "2026-11-25"
   },
   {
-   "c": "CVE-2026-136536",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Server-Side Request Forgery",
+   "c": "CVE-2026-47892",
+   "v": "VMware",
+   "p": "spring_framework",
+   "n": "VMware spring_framework Incorrect Authorization",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-47892",
-   "v": "VMware",
-   "p": "spring_framework",
-   "n": "VMware spring_framework Incorrect Authorization",
+   "c": "CVE-2026-136536",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Server-Side Request Forgery",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
@@ -3546,19 +3564,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-102657",
-   "v": "esm",
-   "p": "esm.sh",
-   "n": "esm esm.sh Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-75604",
+   "v": "Vercel",
+   "p": "Next.js",
+   "n": "Vercel Next.js Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-24",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-75604",
-   "v": "Vercel",
-   "p": "Next.js",
-   "n": "Vercel Next.js Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-102657",
+   "v": "esm",
+   "p": "esm.sh",
+   "n": "esm esm.sh Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-24",
    "r": 1,
    "cisa": ""
@@ -4086,19 +4104,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-49468",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Authentication Bypass by Spoofing",
+   "c": "CVE-2023-3643",
+   "v": "carel",
+   "p": "boss_mini_firmware",
+   "n": "carel boss_mini_firmware External Control of File Name or Path",
    "a": "2026-11-19",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2023-3643",
-   "v": "carel",
-   "p": "boss_mini_firmware",
-   "n": "carel boss_mini_firmware External Control of File Name or Path",
+   "c": "CVE-2026-49468",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Authentication Bypass by Spoofing",
    "a": "2026-11-19",
    "r": 1,
    "cisa": ""
@@ -4986,19 +5004,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-114938",
-   "v": "Oracle",
-   "p": "jdk",
-   "n": "Oracle jdk Heap-based Buffer Overflow",
+   "c": "CVE-2019-25782",
+   "v": "TopThink",
+   "p": "ThinkPHP",
+   "n": "ThinkPHP ThinkPHP Use of Externally-Controlled Input to Select Classes or Code",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2019-25782",
-   "v": "TopThink",
-   "p": "ThinkPHP",
-   "n": "ThinkPHP ThinkPHP Use of Externally-Controlled Input to Select Classes or Code",
+   "c": "CVE-2026-114938",
+   "v": "Oracle",
+   "p": "jdk",
+   "n": "Oracle jdk Heap-based Buffer Overflow",
    "a": "2026-11-18",
    "r": 1,
    "cisa": ""
@@ -5166,19 +5184,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2024-1728",
-   "v": "gradio_project",
-   "p": "gradio",
-   "n": "gradio_project gradio Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-82384",
+   "v": "Apache Software Foundation",
+   "p": "Apache Roller",
+   "n": "Apache roller Deserialization of Untrusted Data",
    "a": "2026-11-17",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-82384",
-   "v": "Apache Software Foundation",
-   "p": "Apache Roller",
-   "n": "Apache roller Deserialization of Untrusted Data",
+   "c": "CVE-2024-1728",
+   "v": "gradio_project",
+   "p": "gradio",
+   "n": "gradio_project gradio Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-17",
    "r": 1,
    "cisa": ""
@@ -5333,51 +5351,6 @@
    "p": "XWEB EVO",
    "n": "  Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-11-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-14307",
-   "v": "GeotargetingWP",
-   "p": "Geotargeting WP",
-   "n": "geotargetingwp_project geotargetingwp Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-15",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2024-13320",
-   "v": "villatheme",
-   "p": "CURCY - WooCommerce Multi Currency - Currency Switcher",
-   "n": "villatheme woocommerce_multi_currency Improper Neutralization of Special Elements used in an SQL Command",
-   "a": "2026-11-15",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-119618",
-   "v": "Apache",
-   "p": "HTTP Server",
-   "n": "Apache HTTP Server Concurrent Execution using Shared Resource with Improper Synchronization",
-   "a": "2026-11-15",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-120468",
-   "v": "acymailing",
-   "p": "acymailing",
-   "n": "acymailing acymailing Exposure of Sensitive Information to an Unauthorized Actor",
-   "a": "2026-11-15",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-121653",
-   "v": "Ivanti",
-   "p": "Endpoint Manager",
-   "n": "Ivanti endpoint_manager Improper Neutralization of Special Elements used in an SQL Command",
-   "a": "2026-11-15",
    "r": 1,
    "cisa": ""
   }
