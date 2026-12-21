@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-21T18:54:06.875640+00:00",
+  "generatedAt": "2026-12-21T21:46:54.145560+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "published": "Mon, 21 Dec 2026 16:02:55 -0500",
+      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "published": "Mon, 21 Dec 2026 14:02:59 -0500",
+      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -11,8 +27,8 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Coinbase data breach exposes customer KYC verification information",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "published": "Mon, 21 Dec 2026 10:26:55 -0500",
       "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
       "cves": []
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
       "published": "Fri, 18 Dec 2026 14:54:51 -0500",
       "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "published": "Fri, 18 Dec 2026 10:00:10 -0500",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "published": "Fri, 18 Dec 2026 06:24:48 -0500",
-      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
       "cves": []
     },
     {
@@ -499,6 +499,38 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "published": "Tue, 22 Dec 2026 00:23:31 +0530",
+      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "published": "Tue, 22 Dec 2026 00:03:29 +0530",
+      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "published": "Mon, 21 Dec 2026 23:39:44 +0530",
+      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "published": "Mon, 21 Dec 2026 23:26:57 +0530",
+      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
       "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
       "published": "Mon, 21 Dec 2026 20:40:41 +0530",
@@ -756,38 +788,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "published": "Thu, 17 Dec 2026 14:06:28 +0530",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "published": "Thu, 17 Dec 2026 14:00:11 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "published": "Thu, 17 Dec 2026 13:31:26 +0530",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "published": "Thu, 17 Dec 2026 12:44:15 +0530",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
       "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
@@ -865,6 +865,14 @@
       "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
       "published": "Sun, 20 Dec 2026 11:00:00 +0000",
       "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "published": "Mon, 21 Dec 2026 19:31:58 GMT",
+      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
       "cves": []
     },
     {
@@ -1137,14 +1145,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "published": "Thu, 10 Dec 2026 16:33:02 GMT",
       "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-      "published": "Thu, 10 Dec 2026 11:20:00 GMT",
-      "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
       "cves": []
     },
     {
@@ -4026,6 +4026,14 @@
     },
     {
       "source": "The Record",
+      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+      "published": "Mon, 21 Dec 2026 21:20:00 GMT",
+      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
       "url": "https://therecord.media/quest-cyberattack-data-sec",
       "published": "Mon, 21 Dec 2026 16:15:00 GMT",
@@ -4057,11 +4065,19 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-      "published": "Sun, 20 Dec 2026 16:22:00 GMT",
-      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+      "source": "CyberScoop",
+      "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
+      "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
+      "published": "Mon, 21 Dec 2026 20:35:50 +0000",
+      "summary": "The authorization goes through June, putting a more lasting overhaul in the hands of Democrats. The post Section 702 spying powers re-upped temporarily, with some changes and an uncertain future appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+      "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
+      "published": "Mon, 21 Dec 2026 19:59:49 +0000",
+      "summary": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it&#8217;s built on old mistakes appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4126,22 +4142,6 @@
       "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
       "published": "Wed, 16 Dec 2026 21:09:31 +0000",
       "summary": "The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns. The post ESET identifies new wiper malware targeting Israeli critical infrastructure appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
-      "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
-      "published": "Wed, 16 Dec 2026 19:52:28 +0000",
-      "summary": "Access will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments and authorized red-team providers. The post Google debuts Titanium, a restricted-access AI model for cyber defense appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
-      "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
-      "published": "Wed, 16 Dec 2026 16:47:08 +0000",
-      "summary": "The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet. The post Four states sued AI companies, citing &#8216;reckless&#8217; agentic hacking spree appeared first on CyberScoop .",
       "cves": []
     },
     {
