@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:58:18.203866+00:00",
+  "generatedAt": "2026-12-21T07:27:16.006330+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -1649,6 +1649,46 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Your compromised AI agent may look like a productive one",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+      "published": "Mon, 21 Dec 2026 07:00:30 +0000",
+      "summary": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent&#8217;s log to the system it changed. She",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "RedAmon: Open-source AI penetration testing",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+      "published": "Mon, 21 Dec 2026 06:30:56 +0000",
+      "summary": "Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It&#8217;s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local on",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Your browser tabs can spy on each other through the GPU",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+      "published": "Mon, 21 Dec 2026 06:00:02 +0000",
+      "summary": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox. The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy, reported the problem to Google, Mozilla, and Apple. All three acknowledged the risk. They are putting",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Why fake a customer when you can hijack a real one?",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+      "published": "Mon, 21 Dec 2026 05:30:52 +0000",
+      "summary": "Fraudsters are breaking into real customers&#8217; accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year&#8217;s leader, synthetic identity fraud, where a criminal signs up as a made-up person, has dropped to fifth. Survey findings (Source: Alloy) The Harris Poll su",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+      "published": "Mon, 21 Dec 2026 05:00:17 +0000",
+      "summary": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning into a habit at work. About one in four employees now uses it at least once a week, ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "GitHub AI Scan now flags weak cryptography by default",
       "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
       "published": "Mon, 21 Dec 2026 03:34:26 +0000",
@@ -1687,46 +1727,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
       "published": "Fri, 18 Dec 2026 11:05:52 +0000",
       "summary": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and explicitly approves the action while givin",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Red Hat offers free readiness review to kick-start post-quantum migration",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
-      "published": "Fri, 18 Dec 2026 10:56:09 +0000",
-      "summary": "Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness. While fault-tolerant quantum computers are still emerging, the risk to enterprise data is already active with ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
-      "published": "Fri, 18 Dec 2026 10:55:29 +0000",
-      "summary": "A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison. Artem Vladimirovich Revenskii, 31, of Moscow, also known as &#8220;Digit&#8221; and &#8220;Digits,&#8221; has been in US custody since Novemb",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
-      "published": "Fri, 18 Dec 2026 10:49:58 +0000",
-      "summary": "Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data leakage and suspicious logins now sit alongside traditional application risks that most existing cybersecuri",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "GitLab 19.7 adds safeguards for agent-driven software development",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
-      "published": "Fri, 18 Dec 2026 10:40:22 +0000",
-      "summary": "GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend. Agents write a growing share of enterprise code, an",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-      "published": "Fri, 18 Dec 2026 10:12:36 +0000",
-      "summary": "Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan Threat Research Team has found. The researchers assess with high confidence t",
       "cves": []
     },
     {
