@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:53:09.962325+00:00",
+  "generatedAt": "2026-12-21T01:32:38.411761+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -1649,6 +1649,14 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+      "published": "Sun, 20 Dec 2026 23:12:25 +0000",
+      "summary": "Anthropic has released Rattle, a Rust-like programming language designed so that a program&#8217;s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle &#8220;should not be used for deployment or verification of untru",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
       "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
       "published": "Sun, 20 Dec 2026 09:00:32 +0000",
@@ -1719,14 +1727,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
       "published": "Fri, 18 Dec 2026 10:01:21 +0000",
       "summary": "The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio record",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
-      "published": "Fri, 18 Dec 2026 09:50:34 +0000",
-      "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology&#8217;s rapid development? While established technology companies are acquiring specialized vendors to strengthen their AI security capabilities, Upwind is pursuing a different strategy: building AI security i",
       "cves": []
     },
     {
