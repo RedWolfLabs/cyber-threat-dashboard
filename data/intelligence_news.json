@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:27:16.006330+00:00",
+  "generatedAt": "2026-12-21T10:03:31.594277+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -119,86 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "published": "Thu, 17 Dec 2026 14:24:00 -0500",
       "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "published": "Mon, 21 Dec 2026 02:05:17 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33640",
-      "published": "Fri, 18 Dec 2026 03:05:10 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33636",
-      "published": "Fri, 18 Dec 2026 01:04:20 GMT",
-      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s) are flooded with variations of the same message from senior leadership: \"Saw this",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33596",
-      "published": "Thu, 17 Dec 2026 11:41:08 GMT",
-      "summary": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33634",
-      "published": "Thu, 17 Dec 2026 02:55:12 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "published": "Wed, 16 Dec 2026 15:38:20 GMT",
-      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33630",
-      "published": "Wed, 16 Dec 2026 04:25:11 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33628",
-      "published": "Wed, 16 Dec 2026 00:11:40 GMT",
-      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "published": "Tue, 15 Dec 2026 13:33:19 GMT",
-      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "published": "Tue, 15 Dec 2026 02:00:03 GMT",
-      "summary": "",
       "cves": []
     },
     {
@@ -499,6 +419,14 @@
     },
     {
       "source": "The Hacker News",
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "published": "Mon, 21 Dec 2026 12:57:23 +0530",
+      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "published": "Sat, 19 Dec 2026 12:53:54 +0530",
@@ -786,11 +714,27 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "published": "Wed, 16 Dec 2026 20:46:11 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "source": "SecurityWeek",
+      "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "published": "Mon, 21 Dec 2026 09:50:31 +0000",
+      "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "published": "Mon, 21 Dec 2026 08:37:18 +0000",
+      "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Konami Data Breach May Affect 2.2 Million Records",
+      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "published": "Mon, 21 Dec 2026 08:26:35 +0000",
+      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -848,34 +792,6 @@
       "published": "Fri, 18 Dec 2026 12:20:42 +0000",
       "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
       "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-      "published": "Fri, 18 Dec 2026 11:41:57 +0000",
-      "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-      "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-      "published": "Fri, 18 Dec 2026 11:04:15 +0000",
-      "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-      "cves": [
-        "CVE-2026-154269"
-      ]
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-      "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-      "published": "Fri, 18 Dec 2026 09:12:30 +0000",
-      "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
-      "cves": [
-        "CVE-2026-151754"
-      ]
     },
     {
       "source": "Dark Reading",
@@ -1649,6 +1565,14 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+      "published": "Mon, 21 Dec 2026 08:28:26 +0000",
+      "summary": "Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor. &#8220;On 1 December 2026, Native Instruments identified that a technical access credential belonging to a related party had been used to copy a",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Your compromised AI agent may look like a productive one",
       "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
       "published": "Mon, 21 Dec 2026 07:00:30 +0000",
@@ -1720,14 +1644,6 @@
       "cves": [
         "CVE-2026-151754"
       ]
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-      "published": "Fri, 18 Dec 2026 11:05:52 +0000",
-      "summary": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and explicitly approves the action while givin",
-      "cves": []
     },
     {
       "source": "FortiGuard Labs",
@@ -2792,6 +2708,14 @@
     },
     {
       "source": "Securelist",
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "published": "Mon, 21 Dec 2026 10:00:34 +0000",
+      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
       "title": "A new Rekoobe variant seen in the wild",
       "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
       "published": "Fri, 18 Dec 2026 08:00:20 +0000",
@@ -2862,14 +2786,6 @@
       "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
       "published": "Thu, 03 Dec 2026 07:00:00 +0000",
       "summary": "How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains in Russia.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Exploits and vulnerabilities in Q3 2026",
-      "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/",
-      "published": "Tue, 01 Dec 2026 10:00:35 +0000",
-      "summary": "This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools.",
       "cves": []
     },
     {
@@ -4241,11 +4157,90 @@
       "published": "Tue, 15 Dec 2026 09:40:25 -0500",
       "summary": "The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small- and medium-sized firms.",
       "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33642",
+      "published": "Mon, 21 Dec 2026 02:05:17 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33640",
+      "published": "Fri, 18 Dec 2026 03:05:10 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "published": "Fri, 18 Dec 2026 01:04:20 GMT",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s) are flooded with variations of the same message from senior leadership: \"Saw this",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "published": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "summary": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33634",
+      "published": "Thu, 17 Dec 2026 02:55:12 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33632",
+      "published": "Wed, 16 Dec 2026 15:38:20 GMT",
+      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33630",
+      "published": "Wed, 16 Dec 2026 04:25:11 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33628",
+      "published": "Wed, 16 Dec 2026 00:11:40 GMT",
+      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33626",
+      "published": "Tue, 15 Dec 2026 13:33:19 GMT",
+      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33624",
+      "published": "Tue, 15 Dec 2026 02:00:03 GMT",
+      "summary": "",
+      "cves": []
     }
   ],
   "sourceCounts": {
     "BleepingComputer": 15,
-    "SANS Internet Storm Center": 10,
     "CISA Advisories": 4,
     "CISA ICS Advisories": 26,
     "The Hacker News": 35,
@@ -4274,5 +4269,7 @@
     "CyberScoop": 10,
     "Cybersecurity Dive": 10
   },
-  "errors": {}
+  "errors": {
+    "SANS Internet Storm Center": "syntax error: line 1, column 0"
+  }
 }
