@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-21T10:03:31.594277+00:00",
+  "generatedAt": "2026-12-21T13:03:50.145461+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "published": "Mon, 21 Dec 2026 07:56:24 -0500",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "published": "Mon, 21 Dec 2026 06:38:02 -0500",
+      "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
@@ -106,19 +122,83 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "source": "SANS Internet Storm Center",
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33644",
+      "published": "Mon, 21 Dec 2026 12:07:47 GMT",
+      "summary": "&#x5b;This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "title": "Redis suffers security breach exposing customer database backups",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "published": "Thu, 17 Dec 2026 14:24:00 -0500",
-      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+      "url": "https://isc.sans.edu/diary/rss/33642",
+      "published": "Mon, 21 Dec 2026 02:05:17 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33640",
+      "published": "Fri, 18 Dec 2026 03:05:10 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "published": "Fri, 18 Dec 2026 01:04:20 GMT",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s) are flooded with variations of the same message from senior leadership: \"Saw this",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33596",
+      "published": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "summary": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+      "url": "https://isc.sans.edu/diary/rss/33634",
+      "published": "Thu, 17 Dec 2026 02:55:12 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33632",
+      "published": "Wed, 16 Dec 2026 15:38:20 GMT",
+      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33630",
+      "published": "Wed, 16 Dec 2026 04:25:11 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
+      "url": "https://isc.sans.edu/diary/rss/33628",
+      "published": "Wed, 16 Dec 2026 00:11:40 GMT",
+      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "url": "https://isc.sans.edu/diary/rss/33626",
+      "published": "Tue, 15 Dec 2026 13:33:19 GMT",
+      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
       "cves": []
     },
     {
@@ -419,6 +499,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "published": "Mon, 21 Dec 2026 17:00:25 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "published": "Mon, 21 Dec 2026 17:00:00 +0530",
+      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
       "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
       "published": "Mon, 21 Dec 2026 12:57:23 +0530",
@@ -698,19 +794,19 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "published": "Wed, 16 Dec 2026 22:30:55 +0530",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+      "source": "SecurityWeek",
+      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "published": "Mon, 21 Dec 2026 11:17:50 +0000",
+      "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "published": "Wed, 16 Dec 2026 22:26:17 +0530",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+      "source": "SecurityWeek",
+      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "published": "Mon, 21 Dec 2026 10:40:10 +0000",
+      "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -778,19 +874,27 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "published": "Fri, 18 Dec 2026 12:53:57 +0000",
-      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "published": "Mon, 21 Dec 2026 11:30:35 GMT",
+      "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "published": "Fri, 18 Dec 2026 12:20:42 +0000",
-      "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "published": "Mon, 21 Dec 2026 11:14:11 GMT",
+      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "published": "Mon, 21 Dec 2026 11:05:15 GMT",
+      "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
       "cves": []
     },
     {
@@ -1049,30 +1153,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
       "published": "Wed, 09 Dec 2026 21:14:07 GMT",
       "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-      "published": "Wed, 09 Dec 2026 16:58:35 GMT",
-      "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-      "published": "Wed, 09 Dec 2026 15:41:45 GMT",
-      "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-      "published": "Wed, 09 Dec 2026 02:00:00 GMT",
-      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
       "cves": []
     },
     {
@@ -1565,6 +1645,22 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+      "published": "Mon, 21 Dec 2026 12:59:31 +0000",
+      "summary": "Two Polish energy companies, Orlen and Tauron, experienced cyber incidents that disrupted operations and may have exposed customer data. Orlen fuel deliveries and card payments disrupted Orlen, an oil and fuel company with refineries in Poland, Lithuania and Czechia and some 3,500 fuel stations in seven countries, wrote on X that its infrastructure had been hit by &#8220;a serious cyberattack&#822",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
+      "published": "Mon, 21 Dec 2026 10:38:11 +0000",
+      "summary": "A cyberattack on Konami Style, the Japanese game publisher&#8217;s online store, may have exposed customer records going back to 2003. Konami Digital Entertainment, maker of the Metal Gear and Silent Hill video games and the Yu-Gi-Oh! trading card game, said the intrusion happened on December 16 and affects up to about 2.24 million customers who registered between July 24, 2003 and the day of the ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
       "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
       "published": "Mon, 21 Dec 2026 08:28:26 +0000",
@@ -1626,24 +1722,6 @@
       "published": "Sun, 20 Dec 2026 23:12:25 +0000",
       "summary": "Anthropic has released Rattle, a Rust-like programming language designed so that a program&#8217;s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research preview, and warns that Rattle &#8220;should not be used for deployment or verification of untru",
       "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
-      "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
-      "published": "Sun, 20 Dec 2026 09:00:32 +0000",
-      "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record w",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
-      "published": "Fri, 18 Dec 2026 13:02:58 +0000",
-      "summary": "A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices&#8217; own log files has been exploited in the wild, Barracuda confirmed in a security advisory. The fix for the flaw, which has a CVSS score of 9.2, arrived on Wednesday. The company has &#8220;identified exploitation activity affecting a limited numbe",
-      "cves": [
-        "CVE-2026-151754"
-      ]
     },
     {
       "source": "FortiGuard Labs",
@@ -3259,14 +3337,6 @@
     },
     {
       "source": "UK NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
-      "cves": []
-    },
-    {
-      "source": "UK NCSC",
       "title": "NCSC statement on recent post-quantum cryptography research",
       "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
       "published": "Tue, 01 Dec 2026 12:00:00 +0000",
@@ -3275,10 +3345,10 @@
     },
     {
       "source": "UK NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
-      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
       "cves": []
     },
     {
@@ -3287,6 +3357,14 @@
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "published": "Tue, 24 Nov 2026 12:00:00 +0000",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "cves": []
     },
     {
@@ -3350,18 +3428,18 @@
     },
     {
       "source": "UK NCSC",
-      "title": "Post-quantum updates to our TLS guidance",
-      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
-      "published": "Thu, 15 Oct 2026 12:00:00 +0000",
-      "summary": "The NCSC publishes its recommendations for configuring post-quantum cryptography in TLS. Now is time to migrate.",
-      "cves": []
-    },
-    {
-      "source": "UK NCSC",
       "title": "Using TLS to protect data",
       "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
       "published": "Thu, 15 Oct 2026 12:00:00 +0000",
       "summary": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Post-quantum updates to our TLS guidance",
+      "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
+      "published": "Thu, 15 Oct 2026 12:00:00 +0000",
+      "summary": "The NCSC publishes its recommendations for configuring post-quantum cryptography in TLS. Now is time to migrate.",
       "cves": []
     },
     {
@@ -4157,90 +4235,11 @@
       "published": "Tue, 15 Dec 2026 09:40:25 -0500",
       "summary": "The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small- and medium-sized firms.",
       "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "published": "Mon, 21 Dec 2026 02:05:17 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33640",
-      "published": "Fri, 18 Dec 2026 03:05:10 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33636",
-      "published": "Fri, 18 Dec 2026 01:04:20 GMT",
-      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s) are flooded with variations of the same message from senior leadership: \"Saw this",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33596",
-      "published": "Thu, 17 Dec 2026 11:41:08 GMT",
-      "summary": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33634",
-      "published": "Thu, 17 Dec 2026 02:55:12 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "published": "Wed, 16 Dec 2026 15:38:20 GMT",
-      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33630",
-      "published": "Wed, 16 Dec 2026 04:25:11 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33628",
-      "published": "Wed, 16 Dec 2026 00:11:40 GMT",
-      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "published": "Tue, 15 Dec 2026 13:33:19 GMT",
-      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "published": "Tue, 15 Dec 2026 02:00:03 GMT",
-      "summary": "",
-      "cves": []
     }
   ],
   "sourceCounts": {
     "BleepingComputer": 15,
+    "SANS Internet Storm Center": 10,
     "CISA Advisories": 4,
     "CISA ICS Advisories": 26,
     "The Hacker News": 35,
@@ -4269,7 +4268,5 @@
     "CyberScoop": 10,
     "Cybersecurity Dive": 10
   },
-  "errors": {
-    "SANS Internet Storm Center": "syntax error: line 1, column 0"
-  }
+  "errors": {}
 }
