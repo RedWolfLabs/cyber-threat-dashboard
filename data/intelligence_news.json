@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-21T15:53:44.643731+00:00",
+  "generatedAt": "2026-12-21T18:54:06.875640+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "published": "Mon, 21 Dec 2026 11:01:21 -0500",
+      "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Coinbase data breach exposes customer KYC verification information",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
       "published": "Fri, 18 Dec 2026 06:24:48 -0500",
       "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "published": "Fri, 18 Dec 2026 05:20:40 -0500",
-      "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
       "cves": []
     },
     {
@@ -789,6 +789,14 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "published": "Mon, 21 Dec 2026 16:59:49 +0000",
+      "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "2026: The Year Cybersecurity Changed Speed",
       "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
       "published": "Mon, 21 Dec 2026 14:00:00 +0000",
@@ -857,14 +865,6 @@
       "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
       "published": "Sun, 20 Dec 2026 11:00:00 +0000",
       "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-      "published": "Sat, 19 Dec 2026 12:58:06 +0000",
-      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -1301,6 +1301,14 @@
     },
     {
       "source": "Rapid7",
+      "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
+      "url": "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
+      "published": "Mon, 21 Dec 2026 15:32:08 GMT",
+      "summary": "An offline review of an ARTEX operator’s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked ho",
+      "cves": []
+    },
+    {
+      "source": "Rapid7",
       "title": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit",
       "url": "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin",
       "published": "Fri, 18 Dec 2026 14:00:00 GMT",
@@ -1456,16 +1464,6 @@
       "published": "Wed, 02 Dec 2026 10:18:44 GMT",
       "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have different patch and disclosure timelines. Part 1 , published in October, examined account compromise, email impersonation and unauthorized mailbox access. This second blog post covers nine vulnerabilitie",
       "cves": []
-    },
-    {
-      "source": "Rapid7",
-      "title": "CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
-      "url": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
-      "published": "Mon, 30 Nov 2026 14:00:00 GMT",
-      "summary": "Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two ",
-      "cves": [
-        "CVE-2026-125958"
-      ]
     },
     {
       "source": "Google Threat Intelligence",
@@ -3446,6 +3444,14 @@
     },
     {
       "source": "Canadian Centre for Cyber Security",
+      "title": "ConnectWise security advisory (AV26-1292)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292",
+      "published": "2026-12-21T16:07:23Z",
+      "summary": "Serial Number: AV26-1292 Date: December 21, 2026 As of December 19, 2026, ConnectWise is affected by a vulnerability in the following products: R1Soft Server Backup Manager Prior to 6.18.8.275 R1Soft Linux Server Backup Agent Prior to 6.18.8.275 R1Soft Windows Server Backup Agent Prior to 6.18.8.274 Continuity Backup Linux Server Backup Agent Prior to 6.18.8.275 Continuity Backup Windows Server Ba",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
       "title": "Red Hat security advisory (AV26-1291)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291",
       "published": "2026-12-21T14:37:35Z",
@@ -3727,16 +3733,6 @@
       "published": "2026-12-14T18:21:14Z",
       "summary": "Serial Number: AV26-1265 Date: December 14, 2026 As of December 14, 2026, Progress is affected by vulnerabilities in the following product: ShareFile Storage Zones Controller Prior to or equal to v5.12.8 Prior to or equal to v6.1.x The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security vulnerability f",
       "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "Red Hat security advisory (AV26-1264)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264",
-      "published": "2026-12-14T13:25:50Z",
-      "summary": "Serial number: AV26-1264 Date: December 14, 2026 As of December 12, 2026, Red Hat is affected by vulnerabilities in the following products: OpenShift Virtualization 4 and 5 All versions Red Hat Openshift Data Foundation 4 and 5 All versions The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2026-123146",
-      "cves": [
-        "CVE-2026-123146"
-      ]
     },
     {
       "source": "Australian Cyber Security Centre",
@@ -4030,6 +4026,14 @@
     },
     {
       "source": "The Record",
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "url": "https://therecord.media/quest-cyberattack-data-sec",
+      "published": "Mon, 21 Dec 2026 16:15:00 GMT",
+      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
       "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
       "published": "Mon, 21 Dec 2026 15:00:00 GMT",
@@ -4061,11 +4065,11 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-      "url": "https://therecord.media/italy-social-media-ban-children",
-      "published": "Fri, 18 Dec 2026 18:32:00 GMT",
-      "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+      "source": "CyberScoop",
+      "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
+      "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/",
+      "published": "Mon, 21 Dec 2026 15:53:57 +0000",
+      "summary": "In a year-end essay, Microsoft’s chief executive says attackers now exploit flaws faster than defenders can patch, and argues for giving defenders a “structural advantage.” The post Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4141,11 +4145,11 @@
       "cves": []
     },
     {
-      "source": "CyberScoop",
-      "title": "Com-linked extortion group shows signs of using ARTEX",
-      "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
-      "published": "Wed, 16 Dec 2026 16:43:53 +0000",
-      "summary": "Unit 42 says the \"moderate to high confidence\" finding is a first for the Com, but can't say whether Inception ran the AI framework itself or partnered with an access broker. The post Com-linked extortion group shows signs of using ARTEX appeared first on CyberScoop .",
+      "source": "Cybersecurity Dive",
+      "title": "SonicWall flags attempted exploitation of critical SMA 1000 flaw",
+      "url": "https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/",
+      "published": "Mon, 21 Dec 2026 10:36:08 -0500",
+      "summary": "Exploitation, which hasn&rsquo;t been confirmed in customer environments, can allow attackers to read configurations and change security settings.",
       "cves": []
     },
     {
@@ -4218,14 +4222,6 @@
       "url": "https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/",
       "published": "Wed, 16 Dec 2026 11:37:06 -0500",
       "summary": "Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks.&nbsp;",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Multiple ransomware groups hit Microsoft NemesIIS vulnerability",
-      "url": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
-      "published": "Tue, 15 Dec 2026 11:31:06 -0500",
-      "summary": "Researchers warn that hackers have deployed Weaxor and Sorry ransomware after exploiting the Microsoft defect.",
       "cves": []
     }
   ],
