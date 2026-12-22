@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:03:59.106889+00:00",
+  "generatedAt": "2026-12-22T03:55:00.316392+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "published": "Tue, 22 Dec 2026 02:00:02 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
       "url": "https://isc.sans.edu/diary/rss/33644",
       "published": "Mon, 21 Dec 2026 12:07:47 GMT",
@@ -191,14 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33628",
       "published": "Wed, 16 Dec 2026 00:11:40 GMT",
       "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "published": "Tue, 15 Dec 2026 13:33:19 GMT",
-      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.&#xd;",
       "cves": []
     },
     {
@@ -499,6 +499,32 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "published": "Tue, 22 Dec 2026 08:09:40 +0530",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+      "cves": [
+        "CVE-2026-145459"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "published": "Tue, 22 Dec 2026 07:58:11 +0530",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "published": "Tue, 22 Dec 2026 07:56:28 +0530",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
       "published": "Tue, 22 Dec 2026 00:23:31 +0530",
@@ -761,30 +787,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
       "published": "Thu, 17 Dec 2026 18:27:41 +0530",
       "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "published": "Thu, 17 Dec 2026 18:10:00 +0530",
-      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp; On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "published": "Thu, 17 Dec 2026 17:00:39 +0530",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "published": "Thu, 17 Dec 2026 14:17:35 +0530",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
       "cves": []
     },
     {
