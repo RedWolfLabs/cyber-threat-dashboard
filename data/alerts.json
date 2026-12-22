@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:35:10.213582+00:00",
+  "generatedAt": "2026-12-22T04:15:38.103587+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,9 +9,9 @@
   "sourceCounts": {
     "kev": 1861,
     "nvd": 4735,
-    "epss": 6555
+    "epss": 6134
   },
-  "newAlerts": 34,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2026-120392",
