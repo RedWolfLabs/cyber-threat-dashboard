@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-22T07:08:02.626918+00:00",
+  "generatedAt": "2026-12-22T09:54:28.994317+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "published": "Tue, 22 Dec 2026 04:01:11 -0500",
+      "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
       "published": "Fri, 18 Dec 2026 16:11:31 -0500",
       "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
       "cves": []
     },
     {
@@ -499,6 +499,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "published": "Tue, 22 Dec 2026 14:21:20 +0530",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "published": "Tue, 22 Dec 2026 13:03:08 +0530",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
       "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
       "published": "Tue, 22 Dec 2026 08:09:40 +0530",
@@ -565,7 +581,7 @@
     },
     {
       "source": "The Hacker News",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
       "published": "Mon, 21 Dec 2026 17:59:54 +0530",
       "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
@@ -774,20 +790,22 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "published": "Thu, 17 Dec 2026 19:21:19 +0530",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+      "source": "SecurityWeek",
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "published": "Tue, 22 Dec 2026 09:44:41 +0000",
+      "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "published": "Thu, 17 Dec 2026 18:27:41 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
-      "cves": []
+      "source": "SecurityWeek",
+      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "published": "Tue, 22 Dec 2026 07:06:58 +0000",
+      "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-145459"
+      ]
     },
     {
       "source": "SecurityWeek",
@@ -851,22 +869,6 @@
       "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
       "published": "Mon, 21 Dec 2026 08:37:18 +0000",
       "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Konami Data Breach May Affect 2.2 Million Records",
-      "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-      "published": "Mon, 21 Dec 2026 08:26:35 +0000",
-      "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-      "published": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -1637,6 +1639,30 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+      "published": "Tue, 22 Dec 2026 09:38:23 +0000",
+      "summary": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners&#8217; Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. The campaign was spotted in early December and involves two kits, Coruna and DarkSword. Coruna targets iPhones running iOS 13 through 17, while DarkSword goes after those on iOS 18. If the ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+      "published": "Tue, 22 Dec 2026 09:30:18 +0000",
+      "summary": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching According to OpenAI’s evaluations, GPT-6.2 Cyber and GPT-6.3 Astra outperformed previous models in cyber",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
+      "published": "Tue, 22 Dec 2026 07:17:13 +0000",
+      "summary": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can d",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Approving AI requests all day? The fix is fewer approvals, not more attention",
       "url": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
       "published": "Tue, 22 Dec 2026 07:00:22 +0000",
@@ -1689,30 +1715,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
       "published": "Mon, 21 Dec 2026 12:59:31 +0000",
       "summary": "Two Polish energy companies, Orlen and Tauron, experienced cyber incidents that disrupted operations and may have exposed customer data. Orlen fuel deliveries and card payments disrupted Orlen, an oil and fuel company with refineries in Poland, Lithuania and Czechia and some 3,500 fuel stations in seven countries, wrote on X that its infrastructure had been hit by &#8220;a serious cyberattack&#822",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
-      "published": "Mon, 21 Dec 2026 10:38:11 +0000",
-      "summary": "A cyberattack on Konami Style, the Japanese game publisher&#8217;s online store, may have exposed customer records going back to 2003. Konami Digital Entertainment, maker of the Metal Gear and Silent Hill video games and the Yu-Gi-Oh! trading card game, said the intrusion happened on December 16 and affects up to about 2.24 million customers who registered between July 24, 2003 and the day of the ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
-      "published": "Mon, 21 Dec 2026 08:28:26 +0000",
-      "summary": "Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor. &#8220;On 1 December 2026, Native Instruments identified that a technical access credential belonging to a related party had been used to copy a",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Your compromised AI agent may look like a productive one",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
-      "published": "Mon, 21 Dec 2026 07:00:30 +0000",
-      "summary": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent&#8217;s log to the system it changed. She",
       "cves": []
     },
     {
@@ -2781,6 +2783,14 @@
     },
     {
       "source": "Securelist",
+      "title": "How I taught a fly to detect vishing emails",
+      "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "published": "Tue, 22 Dec 2026 08:00:17 +0000",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
       "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
       "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
       "published": "Mon, 21 Dec 2026 10:00:34 +0000",
@@ -2851,14 +2861,6 @@
       "url": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
       "published": "Tue, 08 Dec 2026 07:05:39 +0000",
       "summary": "Kaspersky Security Bulletin 2026 contains global and regional statistics on malware and potentially unwanted software for the period from November 2025 to October 2026.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "published": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "summary": "How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains in Russia.",
       "cves": []
     },
     {
