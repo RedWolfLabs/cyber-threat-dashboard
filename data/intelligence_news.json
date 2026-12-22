@@ -1,9 +1,17 @@
 {
-  "generatedAt": "2026-12-21T21:46:54.145560+00:00",
+  "generatedAt": "2026-12-22T01:03:59.106889+00:00",
   "items": [
     {
       "source": "BleepingComputer",
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "published": "Mon, 21 Dec 2026 18:00:16 -0500",
+      "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "published": "Mon, 21 Dec 2026 16:02:55 -0500",
       "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "published": "Fri, 18 Dec 2026 15:12:09 -0500",
       "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "published": "Fri, 18 Dec 2026 14:54:51 -0500",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
       "cves": []
     },
     {
@@ -869,6 +869,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "published": "Mon, 21 Dec 2026 21:48:37 GMT",
+      "summary": "A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
       "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
       "published": "Mon, 21 Dec 2026 19:31:58 GMT",
@@ -1137,14 +1145,6 @@
       "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
       "published": "Thu, 10 Dec 2026 19:38:50 GMT",
       "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Emperador Ransomware Attack Spills From One Company to Another",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-      "published": "Thu, 10 Dec 2026 16:33:02 GMT",
-      "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
       "cves": []
     },
     {
@@ -2655,6 +2655,14 @@
     },
     {
       "source": "Palo Alto Unit 42",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "published": "Mon, 21 Dec 2026 22:15:05 +0000",
+      "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
       "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
       "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
       "published": "Fri, 18 Dec 2026 15:00:21 +0000",
@@ -2768,16 +2776,6 @@
       "published": "Wed, 25 Nov 2026 15:00:09 +0000",
       "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
       "cves": []
-    },
-    {
-      "source": "Palo Alto Unit 42",
-      "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
-      "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
-      "published": "Tue, 24 Nov 2026 23:00:14 +0000",
-      "summary": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance. The post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42 .",
-      "cves": [
-        "CVE-2026-123633"
-      ]
     },
     {
       "source": "Securelist",
@@ -3817,14 +3815,6 @@
       "cves": []
     },
     {
-      "source": "Australian Cyber Security Centre",
-      "title": "Active exploitation of Adobe Commerce and Magento Open Source vulnerability",
-      "url": "https://www.cyber.gov.au/alert/active-exploitation-of-adobe-commerce-and-magento-open-source-vulnerability",
-      "published": "Wed, 09 Sep 2026 12:58:57 +1000",
-      "summary": "Alert on active exploitation of a critical vulnerability in Adobe Commerce and Magento Open Source.",
-      "cves": []
-    },
-    {
       "source": "CERT Coordination Center",
       "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
       "url": "https://kb.cert.org/vuls/id/234332",
@@ -3946,6 +3936,14 @@
     },
     {
       "source": "Krebs on Security",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "published": "Mon, 21 Dec 2026 23:05:56 +0000",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at G",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "published": "Wed, 16 Dec 2026 03:00:29 +0000",
@@ -4017,14 +4015,6 @@
       "cves": []
     },
     {
-      "source": "Krebs on Security",
-      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-      "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-      "published": "Tue, 03 Nov 2026 02:24:31 +0000",
-      "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised ",
-      "cves": []
-    },
-    {
       "source": "The Record",
       "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
       "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
@@ -4062,6 +4052,14 @@
       "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
       "published": "Sun, 20 Dec 2026 16:43:00 GMT",
       "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
+      "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
+      "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
+      "published": "Mon, 21 Dec 2026 22:03:55 +0000",
+      "summary": "Federal prosecutors charged the men with running BreachForums and extorting dozens of companies under the ShinyHunters moniker, demanding more than $30 million in ransoms. The post Unsealed indictment names 2 more members of ShinyHunters hacking group appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4134,14 +4132,6 @@
       "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
       "published": "Thu, 17 Dec 2026 12:00:00 +0000",
       "summary": "Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile. The post Vibecoding comes to the mercenary spyware business appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
-      "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
-      "published": "Wed, 16 Dec 2026 21:09:31 +0000",
-      "summary": "The company does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns. The post ESET identifies new wiper malware targeting Israeli critical infrastructure appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4249,7 +4239,7 @@
     "FBI IC3": 5,
     "UK NCSC": 20,
     "Canadian Centre for Cyber Security": 35,
-    "Australian Cyber Security Centre": 11,
+    "Australian Cyber Security Centre": 10,
     "CERT Coordination Center": 15,
     "Krebs on Security": 10,
     "The Record": 5,
