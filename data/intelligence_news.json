@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-22T15:53:34.335109+00:00",
+  "generatedAt": "2026-12-22T18:56:22.268007+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "published": "Tue, 22 Dec 2026 13:50:58 -0500",
+      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "published": "Tue, 22 Dec 2026 11:32:08 -0500",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
       "published": "Mon, 21 Dec 2026 06:38:02 -0500",
       "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "published": "Sun, 20 Dec 2026 22:53:54 -0500",
-      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "published": "Sun, 20 Dec 2026 10:26:44 -0500",
-      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
       "cves": []
     },
     {
@@ -499,6 +499,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "published": "Tue, 22 Dec 2026 23:12:41 +0530",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "published": "Tue, 22 Dec 2026 23:01:20 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "published": "Tue, 22 Dec 2026 20:23:38 +0530",
@@ -774,19 +790,11 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "published": "Fri, 18 Dec 2026 01:18:21 +0530",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "published": "Fri, 18 Dec 2026 00:25:47 +0530",
-      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "source": "SecurityWeek",
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "published": "Tue, 22 Dec 2026 16:33:51 +0000",
+      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -862,14 +870,6 @@
       "cves": [
         "CVE-2026-145459"
       ]
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "published": "Mon, 21 Dec 2026 16:59:49 +0000",
-      "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
-      "cves": []
     },
     {
       "source": "Dark Reading",
@@ -1305,6 +1305,18 @@
     },
     {
       "source": "Rapid7",
+      "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+      "url": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+      "published": "Tue, 22 Dec 2026 17:17:56 GMT",
+      "summary": "Overview While performing continuous red-teaming exercises through Vector Command , Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an unauthenticated deserialization leading to RCE, an unauthenticated arbitrary file write, and an unauthenticated directory read. Product description ScanWorkX is a barcode-driven warehouse solution to help facilitate production pickin",
+      "cves": [
+        "CVE-2026-113805",
+        "CVE-2026-113806",
+        "CVE-2026-113807"
+      ]
+    },
+    {
+      "source": "Rapid7",
       "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
       "url": "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
       "published": "Mon, 21 Dec 2026 15:32:08 GMT",
@@ -1459,14 +1471,6 @@
       "url": "https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs",
       "published": "Wed, 02 Dec 2026 14:31:13 GMT",
       "summary": "Lisa Washburn is Senior Director, Product Management at Rapid7. We’re proud to share that Rapid7 has been named a Leader in the inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems . As a Leader, Gartner has recognized Rapid7’s vision and execution in a category they define as “a converged technology approach to performing threat detection, investigation, and r",
-      "cves": []
-    },
-    {
-      "source": "Rapid7",
-      "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
-      "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2",
-      "published": "Wed, 02 Dec 2026 10:18:44 GMT",
-      "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have different patch and disclosure timelines. Part 1 , published in October, examined account compromise, email impersonation and unauthorized mailbox access. This second blog post covers nine vulnerabilitie",
       "cves": []
     },
     {
@@ -3446,11 +3450,21 @@
     },
     {
       "source": "Canadian Centre for Cyber Security",
-      "title": "Apple security advisory (AV26-1294)",
+      "title": "Apple security advisory (AV26-1294) - Update 1",
       "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
-      "published": "2026-12-22T14:23:57Z",
+      "published": "2026-12-22T18:40:46Z",
       "summary": "Serial Number: AV26-1294 Date: December 22, 2026 As of December 21, 2026, Apple is affected by vulnerabilities in the following products: IOS and iPadOS Prior to 27.3.1 iPadOS 2 Prior to 6.7.5 IOS and iPadOS Prior to 18.7.13 iPadOS Prior to 17.7.12 macOS Golden Gate Prior to 27.3.1 macOS Tahoe Prior to 26.7.5 macOS Sequoia Prior to 15.8.5 macOS Sonoma 1 Prior to 4.8.10 tvOS Prior to 27.3.1 watchOS",
       "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Samba security advisory (AV26-1295)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/samba-security-advisory-av26-1295",
+      "published": "2026-12-22T16:30:17Z",
+      "summary": "Serial Number: AV26-1295 Date: December 22, 2026 As of December 22, 2026, Samba is affected by a vulnerability in the following product: Samba Prior to 4.25.4 Prior to 4.24.11 Prior to 4.23.15 Prior to 4.22 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2026-125632&nbsp;- Red Hat Customer Portal Sa",
+      "cves": [
+        "CVE-2026-125632"
+      ]
     },
     {
       "source": "Canadian Centre for Cyber Security",
@@ -3726,14 +3740,6 @@
       "url": "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268",
       "published": "2026-12-15T18:47:12Z",
       "summary": "Serial Number: AV26-1268 Date: December 15, 2026 As of December 15, 2026, Mozilla is affected by a vulnerability in the following product: Firefox Prior to 162.0.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security Vulnerabilities fixed in Firefox 162.0.1&nbsp;— Mozilla Mozilla Foundation Security",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "GitLab security advisory (AV26-1267)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267",
-      "published": "2026-12-15T16:09:22Z",
-      "summary": "Serial number: AV26-1267 Date: December 15, 2026 As of December 15, 2026, GitLab is affected by vulnerabilities in the following products: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.4 Prior to 19.5.11 Prior to 19.4.13 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. GitLab Cr",
       "cves": []
     },
     {
@@ -4020,6 +4026,30 @@
     },
     {
       "source": "The Record",
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "published": "Tue, 22 Dec 2026 18:14:00 GMT",
+      "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "url": "https://therecord.media/uk-labor-party-data-breach",
+      "published": "Tue, 22 Dec 2026 17:39:00 GMT",
+      "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "published": "Tue, 22 Dec 2026 16:20:00 GMT",
+      "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
       "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
       "published": "Tue, 22 Dec 2026 15:30:00 GMT",
@@ -4035,27 +4065,19 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "AI agents used in hacking campaign targeting US, European defense industries",
-      "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-      "published": "Tue, 22 Dec 2026 12:19:00 GMT",
-      "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.",
+      "source": "CyberScoop",
+      "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+      "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+      "published": "Tue, 22 Dec 2026 17:49:30 +0000",
+      "summary": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appeared first on CyberScoop .",
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
-      "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "published": "Tue, 22 Dec 2026 11:55:00 GMT",
-      "summary": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-      "published": "Mon, 21 Dec 2026 21:20:00 GMT",
-      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+      "source": "CyberScoop",
+      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+      "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+      "published": "Tue, 22 Dec 2026 17:06:17 +0000",
+      "summary": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4123,19 +4145,19 @@
       "cves": []
     },
     {
-      "source": "CyberScoop",
-      "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
-      "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
-      "published": "Thu, 17 Dec 2026 23:20:14 +0000",
-      "summary": "A 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure in the United States and Europe, and for a scheme that used stolen credit card numbers and identities to book hotel rooms. Artem Vladimirovich Revenskii of Moscow, known online as [&#8230;] The post Russian man gets 100 months in pris",
+      "source": "Cybersecurity Dive",
+      "title": "Enterprises find technical debt lurking in AI-generated code",
+      "url": "https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/",
+      "published": "Tue, 22 Dec 2026 11:00:00 -0500",
+      "summary": "Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.",
       "cves": []
     },
     {
-      "source": "CyberScoop",
-      "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
-      "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
-      "published": "Thu, 17 Dec 2026 19:41:41 +0000",
-      "summary": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms. The post Iranian espionage campaign targeting academics, former officials tracks alongside war appeared first on CyberScoop .",
+      "source": "Cybersecurity Dive",
+      "title": "Senate leaves Trump’s cyber posts unfilled, prolonging leadership void at perilous moment",
+      "url": "https://www.cybersecuritydive.com/news/trump-cyber-nominees-senate-white-house-leadership-void/886549/",
+      "published": "Tue, 22 Dec 2026 10:15:00 -0500",
+      "summary": "Experts urged the president to pick mainstream nominees with broader support.",
       "cves": []
     },
     {
@@ -4200,22 +4222,6 @@
       "url": "https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/",
       "published": "Thu, 17 Dec 2026 10:35:06 -0500",
       "summary": "The vulnerability triggers denial of service or full compromise of an affected device.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
-      "url": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/",
-      "published": "Wed, 16 Dec 2026 12:44:00 -0500",
-      "summary": "Hackers breached more than a dozen federal agencies within hours. Congressional Democrats are promising action.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector",
-      "url": "https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/",
-      "published": "Wed, 16 Dec 2026 11:37:06 -0500",
-      "summary": "Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks.&nbsp;",
       "cves": []
     }
   ],
