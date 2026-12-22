@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-22T12:59:47.793509+00:00",
+  "generatedAt": "2026-12-22T15:53:34.335109+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "published": "Tue, 22 Dec 2026 10:36:47 -0500",
+      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "published": "Sun, 20 Dec 2026 10:26:44 -0500",
       "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "published": "Sat, 19 Dec 2026 10:26:32 -0500",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
       "cves": []
     },
     {
@@ -499,6 +499,14 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "published": "Tue, 22 Dec 2026 20:23:38 +0530",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
       "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
       "published": "Tue, 22 Dec 2026 17:31:04 +0530",
@@ -782,11 +790,27 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "published": "Thu, 17 Dec 2026 20:25:00 +0530",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+      "source": "SecurityWeek",
+      "title": "Game Over: Continue?",
+      "url": "https://www.securityweek.com/game-over-continue/",
+      "published": "Tue, 22 Dec 2026 14:30:00 +0000",
+      "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "published": "Tue, 22 Dec 2026 13:47:29 +0000",
+      "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "published": "Tue, 22 Dec 2026 13:33:46 +0000",
+      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -848,27 +872,11 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-      "published": "Mon, 21 Dec 2026 14:00:00 +0000",
-      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-      "published": "Mon, 21 Dec 2026 13:45:35 +0000",
-      "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-      "published": "Mon, 21 Dec 2026 13:10:55 +0000",
-      "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "published": "Mon, 21 Dec 2026 23:18:38 GMT",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
       "cves": []
     },
     {
@@ -1141,14 +1149,6 @@
       "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
       "published": "Thu, 10 Dec 2026 20:38:29 GMT",
       "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-      "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-      "published": "Thu, 10 Dec 2026 19:38:50 GMT",
-      "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
       "cves": []
     },
     {
@@ -1639,6 +1639,46 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+      "published": "Tue, 22 Dec 2026 14:48:47 +0000",
+      "summary": "The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up about €176 million in criminal proceeds. The site, Archetyp Market, was shut down by police in June 2025. “Archetyp Market operated for over five years, facilitating the sale of illicit drugs, including cocaine, heroin, cryst",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Abstract introduces real-time detection and response for AI-driven threats",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+      "published": "Tue, 22 Dec 2026 14:34:10 +0000",
+      "summary": "Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no mi",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+      "published": "Tue, 22 Dec 2026 13:48:11 +0000",
+      "summary": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers&#8217; screens. &#8220;On Saturday, December 19, an unauthorized party gained access to Yodeck&#8217;s cloud infrastructure. As a result, additional code was sent to Yodeck Players, which is why screens may show a blank display or behave unexpectedly. Content ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Airia expands AI control plane with agent identity and delegation controls",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+      "published": "Tue, 22 Dec 2026 13:33:50 +0000",
+      "summary": "Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms. Ident",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Brava Voyage brings real-world SecOps to the CTF arena",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
+      "published": "Tue, 22 Dec 2026 13:00:15 +0000",
+      "summary": "Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores t",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Microsoft CEO warns AI could drive up the price of staying safe",
       "url": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/",
       "published": "Tue, 22 Dec 2026 12:27:55 +0000",
@@ -1675,46 +1715,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
       "published": "Tue, 22 Dec 2026 07:17:13 +0000",
       "summary": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said. Open-weight models are those whose trained weights are published, so anyone can d",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Approving AI requests all day? The fix is fewer approvals, not more attention",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
-      "published": "Tue, 22 Dec 2026 07:00:22 +0000",
-      "summary": "In this interview with Help Net Security, Ricardo Amper, CEO at Incode, discusses AI agent security and what companies get wrong when they hand work to agents. He explains why asking one person to approve hundreds of requests a day does not work, and why human sign-off should be kept for a few critical decisions. Amper says each agent needs its own identity, limited permissions and a record of its",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Your AI agent installed a package, but who checked what came with it?",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
-      "published": "Tue, 22 Dec 2026 06:30:51 +0000",
-      "summary": "AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it install",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Federal Authorization to Operate (ATO) is a decision about trust",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/",
-      "published": "Tue, 22 Dec 2026 06:00:13 +0000",
-      "summary": "Government leaders are not simply approving documentation. They are accepting mission risk. The central challenge for vendors is often not whether a product performs well, but about whether government stakeholders can clearly understand how the system works, what it depends on, how it is governed, and what happens if it fails. The difference between capability and explainability can determine whet",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/",
-      "published": "Tue, 22 Dec 2026 05:30:08 +0000",
-      "summary": "Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices. Device security scanning The Home screen provides access to two scanning options: Qui",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Cybersecurity jobs available right now: December 22, 2026",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/",
-      "published": "Tue, 22 Dec 2026 05:00:03 +0000",
-      "summary": "AI Red Teamer, Cybersecurity Handshake &#124; USA &#124; Remote &#8211; View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and de",
       "cves": []
     },
     {
@@ -2865,6 +2865,22 @@
     },
     {
       "source": "ESET WeLiveSecurity",
+      "title": "AI, quantum computers and your encryption: What changed and what to do now",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+      "published": "Mon, 21 Dec 2026 15:07:49 +0000",
+      "summary": "AI models found new cracks in the math behind encryption, governments told organizations to hurry, and big tech pulled its deadlines forward. Here is what happened, how worried you should be, and what to do about it.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+      "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "summary": "AI lets businesses build more with less, even without technical expertise. But what happens when the ability to create technology outpaces the ability to secure it?",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
       "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
       "published": "Fri, 18 Dec 2026 10:30:30 +0000",
@@ -3128,19 +3144,11 @@
       "cves": []
     },
     {
-      "source": "ESET WeLiveSecurity",
-      "title": "Can iPhones get viruses? What’s real, what’s malware, what’s a scam, and what actually protects you?",
-      "url": "https://www.eset.com/blog/en/home-topics/device-protection/iphones-viruses/",
-      "published": "Mon, 09 Nov 2026 09:13:47 +0000",
-      "summary": "Understand the difference between viruses and malware, scams, and hacks so you can respond with confidence.",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Is ChatGPT safe for kids and teens? What ChatGPT for Teens changes",
-      "url": "https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/",
-      "published": "Thu, 05 Nov 2026 08:00:00 +0000",
-      "summary": "ChatGPT can help teenagers study, answer questions and explore new interests. But can it also put them at risk? Here's what parents should know about ChatGPT for Teens, its safety features, and the risks that remain.",
+      "source": "Cofense",
+      "title": "5 Questions That Catch an AI-Written Phishing Email",
+      "url": "https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email",
+      "published": "Tue, 22 Dec 2026 00:00:00 -0600",
+      "summary": "AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlight",
       "cves": []
     },
     {
@@ -3229,14 +3237,6 @@
       "url": "https://cofense.com/blog/cofense-advances-ai-driven-phishing-defense-with-adaptive-classification-and-automation",
       "published": "Thu, 12 Nov 2026 00:00:00 -0600",
       "summary": "Cofense, the leader in AI-driven post-perimeter phishing defense, today announced enhancements to its Phishing Defense Platform with an updated AI Classification Engine (AICE) within its Phishing Remediation solution. &nbsp;AICE uses customer-trained AI to classify reported emails based on an organization's unique categories and enables automated processing of high-confidence decisions. This helps",
-      "cves": []
-    },
-    {
-      "source": "Cofense",
-      "title": "Would Your Employees Join a Fake Anthropic AI Preview?",
-      "url": "https://cofense.com/blog/would-your-employees-join-a-fake-anthropic-ai-preview",
-      "published": "Thu, 29 Oct 2026 00:00:00 -0500",
-      "summary": "Cofense Intelligence has identified a credential phishing campaign that exploits interest in emerging AI technology by sending fake invitations to an exclusive Anthropic AI preview. Threat actors abuse legitimate services, URL shorteners, and multiple CAPTCHAs to bypass traditional email security defenses and redirect victims to convincing Google and Microsoft login pages designed to steal credent",
       "cves": []
     },
     {
@@ -3442,6 +3442,22 @@
       "url": "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
       "published": "Mon, 12 Oct 2026 12:00:00 +0000",
       "summary": "We're looking to hear from people involved in evaluating, selecting or adopting EASM.",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Apple security advisory (AV26-1294)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294",
+      "published": "2026-12-22T14:23:57Z",
+      "summary": "Serial Number: AV26-1294 Date: December 22, 2026 As of December 21, 2026, Apple is affected by vulnerabilities in the following products: IOS and iPadOS Prior to 27.3.1 iPadOS 2 Prior to 6.7.5 IOS and iPadOS Prior to 18.7.13 iPadOS Prior to 17.7.12 macOS Golden Gate Prior to 27.3.1 macOS Tahoe Prior to 26.7.5 macOS Sequoia Prior to 15.8.5 macOS Sonoma 1 Prior to 4.8.10 tvOS Prior to 27.3.1 watchOS",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Trellix security advisory (AV26-1293)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293",
+      "published": "2026-12-22T14:16:57Z",
+      "summary": "Serial Number: AV26-1293 Date: December 22, 2026 As of December 14, 2026, Trellix is affected by vulnerabilities in the following products: Trellix HX Primary Prior to 10.0.5 Prior to 5.3.3 Trellix HX-DMZ Prior to 10.0.5 Trellix indicates that a vulnerability impacting Trellix HX is exploited in the wild. The Cyber Centre encourages users and administrators to review the provided web links and app",
       "cves": []
     },
     {
@@ -3718,22 +3734,6 @@
       "url": "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267",
       "published": "2026-12-15T16:09:22Z",
       "summary": "Serial number: AV26-1267 Date: December 15, 2026 As of December 15, 2026, GitLab is affected by vulnerabilities in the following products: GitLab Community Edition (CE) and Enterprise Edition (EE) Prior to 19.6.4 Prior to 19.5.11 Prior to 19.4.13 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. GitLab Cr",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "Apple security advisory (AV26-1266)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266",
-      "published": "2026-12-15T15:55:37Z",
-      "summary": "Serial number: AV26-1266 Date: December 15, 2026 As of December 14, 2026, Apple is affected by vulnerabilities in the following products: iOS and iPadOS Prior to 26.7.4 Prior to 27.3 MacOS Golden Gate Prior to 27.3 MacOS Tahoe Prior to 26.7.4 MacOS Sequoia Prior to 15.8.4 Safari Prior to 27.3 tvOS Prior to 27.3 visionOS Prior to 27.3 watchOS Prior to 27.3 XcodeOS Prior to 27.3 The Cyber Centre enc",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "Progress security advisory (AV26-1265)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265",
-      "published": "2026-12-14T18:21:14Z",
-      "summary": "Serial Number: AV26-1265 Date: December 14, 2026 As of December 14, 2026, Progress is affected by vulnerabilities in the following product: ShareFile Storage Zones Controller Prior to or equal to v5.12.8 Prior to or equal to v6.1.x The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security vulnerability f",
       "cves": []
     },
     {
@@ -4020,6 +4020,22 @@
     },
     {
       "source": "The Record",
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "published": "Tue, 22 Dec 2026 15:30:00 GMT",
+      "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+      "published": "Tue, 22 Dec 2026 14:15:00 GMT",
+      "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "AI agents used in hacking campaign targeting US, European defense industries",
       "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
       "published": "Tue, 22 Dec 2026 12:19:00 GMT",
@@ -4030,7 +4046,7 @@
       "source": "The Record",
       "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
       "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "published": "Tue, 22 Dec 2026 11:55:00 GMT",
       "summary": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.",
       "cves": []
     },
@@ -4043,19 +4059,11 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "url": "https://therecord.media/quest-cyberattack-data-sec",
-      "published": "Mon, 21 Dec 2026 16:15:00 GMT",
-      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "published": "Mon, 21 Dec 2026 15:00:00 GMT",
-      "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+      "source": "CyberScoop",
+      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+      "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+      "published": "Tue, 22 Dec 2026 15:46:05 +0000",
+      "summary": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4128,14 +4136,6 @@
       "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
       "published": "Thu, 17 Dec 2026 19:41:41 +0000",
       "summary": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms. The post Iranian espionage campaign targeting academics, former officials tracks alongside war appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "Finland sounds alarm over Russian spies targeting Signal users",
-      "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
-      "published": "Thu, 17 Dec 2026 15:09:11 +0000",
-      "summary": "The alert joins a bevy of them over the last two years about attempts to penetrate messaging apps. The post Finland sounds alarm over Russian spies targeting Signal users appeared first on CyberScoop .",
       "cves": []
     },
     {
