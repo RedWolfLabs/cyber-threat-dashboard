@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:55:00.316392+00:00",
+  "generatedAt": "2026-12-22T07:08:02.626918+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "published": "Tue, 22 Dec 2026 06:48:16 GMT",
+      "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses&#x5b;1&#x5d;. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) mo",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
       "url": "https://isc.sans.edu/diary/rss/33646",
       "published": "Tue, 22 Dec 2026 02:00:02 GMT",
@@ -191,14 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33630",
       "published": "Wed, 16 Dec 2026 04:25:11 GMT",
       "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33628",
-      "published": "Wed, 16 Dec 2026 00:11:40 GMT",
-      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.&#xd;",
       "cves": []
     },
     {
@@ -1637,6 +1637,46 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Approving AI requests all day? The fix is fewer approvals, not more attention",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/",
+      "published": "Tue, 22 Dec 2026 07:00:22 +0000",
+      "summary": "In this interview with Help Net Security, Ricardo Amper, CEO at Incode, discusses AI agent security and what companies get wrong when they hand work to agents. He explains why asking one person to approve hundreds of requests a day does not work, and why human sign-off should be kept for a few critical decisions. Amper says each agent needs its own identity, limited permissions and a record of its",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Your AI agent installed a package, but who checked what came with it?",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/",
+      "published": "Tue, 22 Dec 2026 06:30:51 +0000",
+      "summary": "AI coding agents will install software with known security holes if a project asks for it. Two researchers at the Qatar Computing Research Institute have built a tool that checks each package first. In their tests, it stopped every risky install command the agents issued. Developers who let an agent run commands on their machines are the ones exposed. A Python package can run code while it install",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Federal Authorization to Operate (ATO) is a decision about trust",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/",
+      "published": "Tue, 22 Dec 2026 06:00:13 +0000",
+      "summary": "Government leaders are not simply approving documentation. They are accepting mission risk. The central challenge for vendors is often not whether a product performs well, but about whether government stakeholders can clearly understand how the system works, what it depends on, how it is governed, and what happens if it fails. The difference between capability and explainability can determine whet",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/",
+      "published": "Tue, 22 Dec 2026 05:30:08 +0000",
+      "summary": "Certo AntiSpy, developed by Certo Software, is a mobile security app designed to identify potential signs of compromise, assess device settings and protect personal information. It is available for iOS, iPadOS and Android, with companion software for Windows PC and Mac that supports deeper scans of Apple devices. Device security scanning The Home screen provides access to two scanning options: Qui",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Cybersecurity jobs available right now: December 22, 2026",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/",
+      "published": "Tue, 22 Dec 2026 05:00:03 +0000",
+      "summary": "AI Red Teamer, Cybersecurity Handshake &#124; USA &#124; Remote &#8211; View job details As an AI Red Teamer, Cybersecurity, you will design adversarial prompts and evaluate AI model responses across the cyber kill chain, assessing technical accuracy, real-world exploitability, and potential harm. You will test dual-use boundaries, simulate attacker personas and multi-step attack scenarios, and de",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "China-linked attackers used AI agents to target nearly 300 organizations",
       "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
       "published": "Mon, 21 Dec 2026 14:34:12 +0000",
@@ -1673,46 +1713,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
       "published": "Mon, 21 Dec 2026 07:00:30 +0000",
       "summary": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent&#8217;s log to the system it changed. She",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "RedAmon: Open-source AI penetration testing",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
-      "published": "Mon, 21 Dec 2026 06:30:56 +0000",
-      "summary": "Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It&#8217;s released under the MIT license and runs in Docker on your infrastructure. You pick the AI model behind it, including a local on",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Your browser tabs can spy on each other through the GPU",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
-      "published": "Mon, 21 Dec 2026 06:00:02 +0000",
-      "summary": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox. The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy, reported the problem to Google, Mozilla, and Apple. All three acknowledged the risk. They are putting",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Why fake a customer when you can hijack a real one?",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
-      "published": "Mon, 21 Dec 2026 05:30:52 +0000",
-      "summary": "Fraudsters are breaking into real customers&#8217; accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year&#8217;s leader, synthetic identity fraud, where a criminal signs up as a made-up person, has dropped to fifth. Survey findings (Source: Alloy) The Harris Poll su",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Signs of sensitive data keep turning up in workplace AI prompts",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
-      "published": "Mon, 21 Dec 2026 05:00:17 +0000",
-      "summary": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more apps AI is turning into a habit at work. About one in four employees now uses it at least once a week, ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "GitHub AI Scan now flags weak cryptography by default",
-      "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
-      "published": "Mon, 21 Dec 2026 03:34:26 +0000",
-      "summary": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm names across repositories shows where they appear, but it cannot tell a reviewer whether the code use",
       "cves": []
     },
     {
@@ -2863,6 +2863,22 @@
     },
     {
       "source": "ESET WeLiveSecurity",
+      "title": "AI, quantum computers and your encryption: What changed and what to do now",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+      "published": "Mon, 21 Dec 2026 15:07:49 +0000",
+      "summary": "AI models found new cracks in the math behind encryption, governments told organizations to hurry, and big tech pulled its deadlines forward. Here is what happened, how worried you should be, and what to do about it.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
+      "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+      "published": "Mon, 21 Dec 2026 10:00:00 +0000",
+      "summary": "AI lets businesses build more with less, even without technical expertise. But what happens when the ability to create technology outpaces the ability to secure it?",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
       "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
       "published": "Fri, 18 Dec 2026 10:30:30 +0000",
@@ -3123,22 +3139,6 @@
       "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/",
       "published": "Mon, 09 Nov 2026 10:00:00 +0000",
       "summary": "Some cyberattacks leave nothing to chance.",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Can iPhones get viruses? What’s real, what’s malware, what’s a scam, and what actually protects you?",
-      "url": "https://www.eset.com/blog/en/home-topics/device-protection/iphones-viruses/",
-      "published": "Mon, 09 Nov 2026 09:13:47 +0000",
-      "summary": "Understand the difference between viruses and malware, scams, and hacks so you can respond with confidence.",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "Is ChatGPT safe for kids and teens? What ChatGPT for Teens changes",
-      "url": "https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/",
-      "published": "Thu, 05 Nov 2026 08:00:00 +0000",
-      "summary": "ChatGPT can help teenagers study, answer questions and explore new interests. But can it also put them at risk? Here's what parents should know about ChatGPT for Teens, its safety features, and the risks that remain.",
       "cves": []
     },
     {
