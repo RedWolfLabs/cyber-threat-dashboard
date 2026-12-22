@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:34:34.056808+00:00",
+  "generatedAt": "2026-12-22T04:14:36.788035+00:00",
   "items": [
     {
       "source": "Microsoft Security Response Center",
@@ -786,6 +786,14 @@
     },
     {
       "source": "Microsoft Security Blog",
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "published": "Tue, 22 Dec 2026 02:00:00 +0000",
+      "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
+      "cves": []
+    },
+    {
+      "source": "Microsoft Security Blog",
       "title": "Accelerating the transition to stronger cryptography",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
       "published": "Fri, 18 Dec 2026 17:00:00 +0000",
@@ -814,14 +822,6 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
       "published": "Tue, 15 Dec 2026 19:15:00 +0000",
       "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
-      "cves": []
-    },
-    {
-      "source": "Microsoft Security Blog",
-      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-      "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-      "published": "Thu, 10 Dec 2026 20:37:18 +0000",
-      "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog .",
       "cves": []
     }
   ],
