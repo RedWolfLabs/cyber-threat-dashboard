@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-23T13:00:41.785162+00:00",
+  "generatedAt": "2026-12-23T15:54:16.627492+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "published": "Wed, 23 Dec 2026 10:00:10 -0500",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "published": "Wed, 23 Dec 2026 08:54:39 -0500",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Financial services giant Voya discloses data breach affecting advisors",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
       "published": "Mon, 21 Dec 2026 18:00:16 -0500",
       "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "published": "Mon, 21 Dec 2026 16:02:55 -0500",
-      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "published": "Mon, 21 Dec 2026 14:02:59 -0500",
-      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
       "cves": []
     },
     {
@@ -502,6 +502,46 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "published": "Wed, 23 Dec 2026 21:13:25 +0530",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "published": "Wed, 23 Dec 2026 20:59:06 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "published": "Wed, 23 Dec 2026 18:26:04 +0530",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "published": "Wed, 23 Dec 2026 17:46:48 +0530",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "published": "Wed, 23 Dec 2026 17:39:21 +0530",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Why Helpdesk Verification Has to Work Both Ways",
       "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
       "published": "Wed, 23 Dec 2026 17:13:04 +0530",
@@ -745,46 +785,12 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "published": "Fri, 18 Dec 2026 17:32:23 +0530",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "source": "SecurityWeek",
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "published": "Wed, 23 Dec 2026 13:49:52 +0000",
+      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
       "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "published": "Fri, 18 Dec 2026 17:07:38 +0530",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "published": "Fri, 18 Dec 2026 16:55:19 +0530",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "published": "Fri, 18 Dec 2026 16:43:35 +0530",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "published": "Fri, 18 Dec 2026 14:26:08 +0530",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-      "cves": [
-        "CVE-2026-133146"
-      ]
     },
     {
       "source": "SecurityWeek",
@@ -859,19 +865,19 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-      "published": "Tue, 22 Dec 2026 12:18:55 +0000",
-      "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
       "source": "Dark Reading",
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
       "published": "Tue, 22 Dec 2026 22:27:55 GMT",
       "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "published": "Tue, 22 Dec 2026 21:30:16 GMT",
+      "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
       "cves": []
     },
     {
@@ -1139,14 +1145,6 @@
       "cves": []
     },
     {
-      "source": "Dark Reading",
-      "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-      "published": "Fri, 11 Dec 2026 18:24:17 GMT",
-      "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-      "cves": []
-    },
-    {
       "source": "watchTowr Labs",
       "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)",
       "url": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
@@ -1315,7 +1313,7 @@
       "title": "Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access",
       "url": "https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access",
       "published": "Mon, 21 Dec 2026 15:32:08 GMT",
-      "summary": "An offline review of an ARTEX operator’s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked ho",
+      "summary": "Update (December 23, 2026): Security Joes has published independent research into an exposed ARTEX operation that overlaps significantly with the findings below, including the n8n credential export of 174 records across 14 container identifiers. We recommend reading both reports together. Thanks to Ido Naor and the Security Joes team for reaching out. An offline review of an ARTEX operator’s worki",
       "cves": []
     },
     {
@@ -3445,6 +3443,30 @@
     },
     {
       "source": "Canadian Centre for Cyber Security",
+      "title": "PHP Group security advisory (AV26-1299)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/php-group-security-advisory-av26-1299",
+      "published": "2026-12-23T15:40:47Z",
+      "summary": "Serial Number: AV26-1299 Date: December 23, 2026 As of December 17, 2026, PHP Group is affected by a vulnerability in the following product: PHP Prior to 8.2.37 Prior to 8.3.38 Prior to 8.4.29 Prior to 8.5.14 Prior to 8.6.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. PHP Security Advisories PHP Secu",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "HPE security advisory (AV26-1298)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1298",
+      "published": "2026-12-23T15:30:27Z",
+      "summary": "Serial Number: AV26-1298 Date: December 23, 2026 As of December 18, 2026, Hewlett Packard Enterprise (HPE) is affected by a vulnerability in the following product: HPE Integrated Lights-Out Prior to or equal to 1.25.02 Prior to or equal to 1.79 Prior to or equal to 3.22 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they bec",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "TeamViewer security advisory (AV26-1297)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1297",
+      "published": "2026-12-23T12:58:44Z",
+      "summary": "Serial Number: AV26-1297 Date: December 23, 2026 As of December 22, 2026, TeamViewer is affected by vulnerabilities in the following products: TeamViewer Full Client (Linux) Prior to 15.85.6 Prior to 14.7.48901 Prior to 13.2.154041 TeamViewer Host (Linux) Prior to 15.85.6 Prior to 14.7.48901 Prior to 13.2.154041 TeamViewer Full Client (Windows) Prior to 15.64.14 TeamViewer Host (Windows) Prior to ",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
       "title": "Webmin security advisory (AV26-1296)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/webmin-security-advisory-av26-1296",
       "published": "2026-12-22T19:38:44Z",
@@ -3714,120 +3736,6 @@
       "cves": []
     },
     {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "Oracle Corporation security advisory (AV26-1270)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270",
-      "published": "2026-12-16T15:07:39Z",
-      "summary": "Serial number: AV26-1270 Date: December 16, 2026 As of December 15, 2026, Oracle Corporation is affected by vulnerabilities in the following products: Helidon JD Edwards EnterpriseOne Tools Management Cloud Engine Oracle AI Database Private Agent Factory Oracle Access Manager Oracle Agile Engineering Data Management Oracle Application Testing Suite Oracle Autonomous Database Serverless Oracle Auto",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "SolarWinds security advisory (AV26-1269)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269",
-      "published": "2026-12-16T14:55:15Z",
-      "summary": "Serial number: AV26-1269 Date: December 16, 2026 As of December 15, 2026, SolarWinds is affected by a vulnerability in the following product: SolarWinds Observability Prior to or equal to 5.3.0 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. SolarWinds Observability Kubernetes Collector Information Disc",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "VMware security advisory (AV26-1203) – Update 2",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203",
-      "published": "2026-12-16T14:41:48Z",
-      "summary": "Serial Number: AV26-1203 Date: November 24, 2026 Updated: December 16, 2026 As of November 24, 2026, VMware is affected by vulnerabilities in the following products: VMware Cloud Foundation / VMware vSphere Foundation&nbsp;- vCenter 9.1.x.x versions prior to 9.1.2 9.0.x.x versions prior to 9.0.2.0300 VMware vCenter 8.0 versions prior to 8.0 U3m Version 7.0 VMware Cloud Foundation vCenter 5.x versi",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Scammers impersonating the ASD's ACSC",
-      "url": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
-      "published": "Wed, 23 Dec 2026 15:33:25 +1100",
-      "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
-      "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
-      "published": "Thu, 17 Dec 2026 13:21:32 +1100",
-      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Critical vulnerability in Microsoft .NET Framework",
-      "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework",
-      "published": "Thu, 10 Dec 2026 12:40:10 +1100",
-      "summary": "Critical vulnerability in Microsoft’s .NET Framework (CVE-2026-142748) that could allow remote code execution on vulnerable web services.",
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Further critical vulnerabilities in Microsoft web applications",
-      "url": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
-      "published": "Fri, 11 Dec 2026 16:26:22 +1100",
-      "summary": "ASD’s ACSC is aware of&nbsp;two additional vulnerabilities impacting Microsoft web applications and recommends urgent action.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Australian businesses targeted with fake IT support calls",
-      "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
-      "published": "Thu, 10 Dec 2026 15:23:32 +1100",
-      "summary": "Alert on malicious cyber actors impersonating IT support through Microsoft Teams to gain remote access and steal organisational data in under 10 minutes.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Vulnerabilities are moving quickly, so patch, protect, prevent",
-      "url": "https://www.cyber.gov.au/alert/vulnerabilities-are-moving-quickly-so-patch-protect-prevent",
-      "published": "Tue, 17 Nov 2026 12:41:43 +1100",
-      "summary": "Actions&nbsp;organisations can take to identify internet-exposed systems, address vulnerabilities and reduce cyber security risk.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Critical vulnerabilities in Fortinet products",
-      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-fortinet-products",
-      "published": "Fri, 23 Oct 2026 16:11:47 +1100",
-      "summary": "Fortinet have announced critical vulnerabilities in Fortinet products, and are releasing security updates which customers should implement as a priority.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Critical vulnerabilities in PHP",
-      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-php",
-      "published": "Wed, 21 Oct 2026 14:01:26 +1100",
-      "summary": "A security release for two critical PHP vulnerabilities is set for public disclosure on 22 October 2026. PHP is widely used to power web applications.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Protecting operational technology and edge devices",
-      "url": "https://www.cyber.gov.au/alert/protecting-operational-technology-and-edge-devices",
-      "published": "Wed, 14 Oct 2026 13:17:37 +1100",
-      "summary": "Alert on the cyber security risks to operational technology (OT), including refrigeration and cooling technology, with mitigation advice and guidance for businesses and organisations that operate this technology.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Critical vulnerabilities in Citrix NetScaler ADC and Citrix NetScaler Gateway products",
-      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-citrix-netscaler-adc-and-citrix-netscaler-gateway-products",
-      "published": "Thu, 01 Oct 2026 10:39:24 +1000",
-      "summary": "Alert for organisations to implement a high-priority patch addressing new vulnerabilities, under active exploitation in Citrix NetScaler ADC and Citrix NetScaler Gateway products.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Risks of AI misalignment to Australian organisations",
-      "url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
-      "published": "Fri, 25 Sep 2026 09:43:51 +1000",
-      "summary": "Alert on the risks of AI misalignment to Australian organisations, with mitigation advice and guidance on secure AI practices for organisations.",
-      "cves": []
-    },
-    {
       "source": "CERT Coordination Center",
       "title": "VU#234332: Rowhammer-based fault-injection attacks can expose keys in CRYSTALS-Kyber and CRYSTALS-Dilithium",
       "url": "https://kb.cert.org/vuls/id/234332",
@@ -4029,6 +3937,22 @@
     },
     {
       "source": "The Record",
+      "title": "Suspected scam compound boss extradited to US from Japan",
+      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+      "published": "Wed, 23 Dec 2026 15:20:00 GMT",
+      "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "published": "Wed, 23 Dec 2026 14:33:00 GMT",
+      "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
       "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
       "published": "Tue, 22 Dec 2026 18:51:00 GMT",
@@ -4049,22 +3973,6 @@
       "url": "https://therecord.media/uk-labor-party-data-breach",
       "published": "Tue, 22 Dec 2026 17:39:00 GMT",
       "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-      "published": "Tue, 22 Dec 2026 16:20:00 GMT",
-      "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
-      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-      "published": "Tue, 22 Dec 2026 15:30:00 GMT",
-      "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
       "cves": []
     },
     {
@@ -4226,6 +4134,96 @@
       "published": "Thu, 17 Dec 2026 10:35:06 -0500",
       "summary": "The vulnerability triggers denial of service or full compromise of an affected device.",
       "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Scammers impersonating the ASD's ACSC",
+      "url": "https://www.cyber.gov.au/alert/email-scammers-impersonating-asds-acsc",
+      "published": "Wed, 23 Dec 2026 15:33:25 +1100",
+      "summary": "Alert on phishing emails and calls impersonating ASD’s ACSC. Stay vigilant and do not open suspicious links or attachments, or give away personal information.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Multiple vulnerabilities in Cisco Secure Firewall ASA and FTD",
+      "url": "https://www.cyber.gov.au/alert/multiple-vulnerabilities-in-cisco-secure-firewall-asa-and-ftd",
+      "published": "Thu, 17 Dec 2026 13:21:32 +1100",
+      "summary": "ASD's ACSC is aware of vulnerabilities in Cisco ASA and FTD that could enable unauthenticated remote code execution on, or access to, vulnerable VPN web servers.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerability in Microsoft .NET Framework",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerability-in-microsoft-net-framework",
+      "published": "Thu, 10 Dec 2026 12:40:10 +1100",
+      "summary": "Critical vulnerability in Microsoft’s .NET Framework (CVE-2026-142748) that could allow remote code execution on vulnerable web services.",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Further critical vulnerabilities in Microsoft web applications",
+      "url": "https://www.cyber.gov.au/alert/further-critical-vulnerabilities-in-microsoft-web-applications",
+      "published": "Fri, 11 Dec 2026 16:26:22 +1100",
+      "summary": "ASD’s ACSC is aware of&nbsp;two additional vulnerabilities impacting Microsoft web applications and recommends urgent action.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Australian businesses targeted with fake IT support calls",
+      "url": "https://www.cyber.gov.au/alert/australian-businesses-targeted-with-fake-it-support-calls",
+      "published": "Thu, 10 Dec 2026 15:23:32 +1100",
+      "summary": "Alert on malicious cyber actors impersonating IT support through Microsoft Teams to gain remote access and steal organisational data in under 10 minutes.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Vulnerabilities are moving quickly, so patch, protect, prevent",
+      "url": "https://www.cyber.gov.au/alert/vulnerabilities-are-moving-quickly-so-patch-protect-prevent",
+      "published": "Tue, 17 Nov 2026 12:41:43 +1100",
+      "summary": "Actions&nbsp;organisations can take to identify internet-exposed systems, address vulnerabilities and reduce cyber security risk.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in Fortinet products",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-fortinet-products",
+      "published": "Fri, 23 Oct 2026 16:11:47 +1100",
+      "summary": "Fortinet have announced critical vulnerabilities in Fortinet products, and are releasing security updates which customers should implement as a priority.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in PHP",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-php",
+      "published": "Wed, 21 Oct 2026 14:01:26 +1100",
+      "summary": "A security release for two critical PHP vulnerabilities is set for public disclosure on 22 October 2026. PHP is widely used to power web applications.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Protecting operational technology and edge devices",
+      "url": "https://www.cyber.gov.au/alert/protecting-operational-technology-and-edge-devices",
+      "published": "Wed, 14 Oct 2026 13:17:37 +1100",
+      "summary": "Alert on the cyber security risks to operational technology (OT), including refrigeration and cooling technology, with mitigation advice and guidance for businesses and organisations that operate this technology.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Critical vulnerabilities in Citrix NetScaler ADC and Citrix NetScaler Gateway products",
+      "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-citrix-netscaler-adc-and-citrix-netscaler-gateway-products",
+      "published": "Thu, 01 Oct 2026 10:39:24 +1000",
+      "summary": "Alert for organisations to implement a high-priority patch addressing new vulnerabilities, under active exploitation in Citrix NetScaler ADC and Citrix NetScaler Gateway products.",
+      "cves": []
+    },
+    {
+      "source": "Australian Cyber Security Centre",
+      "title": "Risks of AI misalignment to Australian organisations",
+      "url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
+      "published": "Fri, 25 Sep 2026 09:43:51 +1000",
+      "summary": "Alert on the risks of AI misalignment to Australian organisations, with mitigation advice and guidance on secure AI practices for organisations.",
+      "cves": []
     }
   ],
   "sourceCounts": {
@@ -4252,12 +4250,13 @@
     "FBI IC3": 5,
     "UK NCSC": 20,
     "Canadian Centre for Cyber Security": 35,
-    "Australian Cyber Security Centre": 11,
     "CERT Coordination Center": 15,
     "Krebs on Security": 10,
     "The Record": 5,
     "CyberScoop": 10,
     "Cybersecurity Dive": 10
   },
-  "errors": {}
+  "errors": {
+    "Australian Cyber Security Centre": "HTTP Error 403: Forbidden"
+  }
 }
