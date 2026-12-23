@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:35:17.872112+00:00",
+  "generatedAt": "2026-12-23T04:16:37.038419+00:00",
   "items": [
     {
       "source": "Microsoft Security Response Center",
@@ -703,6 +703,24 @@
     },
     {
       "source": "Microsoft Threat Intelligence",
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "published": "Wed, 23 Dec 2026 03:35:12 +0000",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog .",
+      "cves": []
+    },
+    {
+      "source": "Microsoft Threat Intelligence",
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "published": "Wed, 23 Dec 2026 02:43:08 +0000",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog .",
+      "cves": [
+        "CVE-2026-143945"
+      ]
+    },
+    {
+      "source": "Microsoft Threat Intelligence",
       "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
       "published": "Mon, 21 Dec 2026 16:48:41 +0000",
@@ -766,22 +784,6 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
       "published": "Tue, 01 Dec 2026 22:34:57 +0000",
       "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
-      "cves": []
-    },
-    {
-      "source": "Microsoft Threat Intelligence",
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "published": "Wed, 25 Nov 2026 18:09:06 +0000",
-      "summary": "The agentic offensive framework (AOF) ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. The post What defenders need to know about ARTEX, the agentic AI framework threat actors abuse appeared fir",
-      "cves": []
-    },
-    {
-      "source": "Microsoft Threat Intelligence",
-      "title": "The risks of device code authentication for AI coding agents",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/",
-      "published": "Tue, 17 Nov 2026 15:00:00 +0000",
-      "summary": "Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft Security Blog .",
       "cves": []
     },
     {
