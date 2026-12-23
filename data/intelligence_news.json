@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-22T21:44:09.808121+00:00",
+  "generatedAt": "2026-12-23T01:07:20.418508+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "published": "Tue, 22 Dec 2026 17:32:06 -0500",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
       "published": "Mon, 21 Dec 2026 10:01:11 -0500",
       "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "published": "Mon, 21 Dec 2026 07:56:24 -0500",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
       "cves": []
     },
     {
@@ -876,6 +876,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "published": "Tue, 22 Dec 2026 22:27:55 GMT",
+      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
       "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
       "published": "Tue, 22 Dec 2026 19:22:06 GMT",
@@ -1144,14 +1152,6 @@
       "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "published": "Fri, 11 Dec 2026 18:24:17 GMT",
       "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-      "published": "Thu, 10 Dec 2026 21:43:49 GMT",
-      "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
       "cves": []
     },
     {
@@ -2666,6 +2666,14 @@
     },
     {
       "source": "Palo Alto Unit 42",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "published": "Tue, 22 Dec 2026 23:00:48 +0000",
+      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
       "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
       "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
       "published": "Mon, 21 Dec 2026 22:15:05 +0000",
@@ -2778,14 +2786,6 @@
       "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
       "published": "Mon, 30 Nov 2026 22:00:04 +0000",
       "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
-      "cves": []
-    },
-    {
-      "source": "Palo Alto Unit 42",
-      "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
-      "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/",
-      "published": "Wed, 25 Nov 2026 15:00:09 +0000",
-      "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
       "cves": []
     },
     {
