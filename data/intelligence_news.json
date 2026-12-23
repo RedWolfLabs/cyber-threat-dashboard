@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-23T18:56:18.485504+00:00",
+  "generatedAt": "2026-12-23T21:44:46.920201+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "published": "Wed, 23 Dec 2026 15:56:29 -0500",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "published": "Wed, 23 Dec 2026 15:19:22 -0500",
+      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "W3C resets all account passwords after hackers breach its systems",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
       "published": "Tue, 22 Dec 2026 07:17:34 -0500",
       "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "published": "Tue, 22 Dec 2026 06:11:31 -0500",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "published": "Tue, 22 Dec 2026 05:05:05 -0500",
-      "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
       "cves": []
     },
     {
@@ -504,6 +504,14 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "published": "Thu, 24 Dec 2026 01:06:16 +0530",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
       "published": "Wed, 23 Dec 2026 22:20:51 +0530",
@@ -779,14 +787,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "published": "Sat, 19 Dec 2026 12:19:06 +0530",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
@@ -864,6 +864,22 @@
       "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
       "published": "Tue, 22 Dec 2026 12:26:58 +0000",
       "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "published": "Wed, 23 Dec 2026 20:00:16 GMT",
+      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "published": "Wed, 23 Dec 2026 17:05:31 GMT",
+      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
       "cves": []
     },
     {
@@ -1128,22 +1144,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
       "published": "Mon, 14 Dec 2026 20:49:59 GMT",
       "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-      "published": "Mon, 14 Dec 2026 15:33:19 GMT",
-      "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-      "published": "Fri, 11 Dec 2026 21:13:30 GMT",
-      "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
       "cves": []
     },
     {
@@ -3445,6 +3445,14 @@
     },
     {
       "source": "Canadian Centre for Cyber Security",
+      "title": "MongoDB security advisory (AV26-1301)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1301",
+      "published": "2026-12-23T19:33:12Z",
+      "summary": "Serial Number: AV26-1301 Date: December 23, 2026 As of December 22, 2026, MongoDB is affected by a vulnerability in the following product: Ops Manager Prior to or equal to 8.0.29 Prior to or equal to 9.0.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security Related: Common Vulnerabilities and Expos",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
       "title": "Adobe security advisory (AV26-1300)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1300",
       "published": "2026-12-23T15:53:14Z",
@@ -3727,14 +3735,6 @@
       "url": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
       "published": "2026-12-16T18:28:33Z",
       "summary": "Serial number: AV26-1256 Date: December 10, 2026 Updated: December 16, 2026 As of December 9, 2026, Fortinet is affected by vulnerabilities in the following products: FortiAnalyzer Version 7.2.0 Version 8.0.0 Prior to or equal to 7.2.12 Prior to or equal to 7.4.11 Prior to or equal to 7.6.7 Prior to or equal to 8.0.3 FortiAnalyzer Cloud Version 7.6.8 Version 8.0.1 Prior to or equal to 7.2.12 Prior",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "JetBrains security advisory (AV26-1272)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272",
-      "published": "2026-12-16T15:31:03Z",
-      "summary": "Serial number: AV26-1272 Date: December 16, 2026 As of December 15, 2026, JetBrains is affected by vulnerabilities in the following products: Bazel plugin Prior to 2026.3.2 Exposed Prior to 1.6.2 Hub Prior to 2026.3.2121 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. JetBrains Fixed Security Advisories",
       "cves": []
     },
     {
@@ -4029,6 +4029,22 @@
     },
     {
       "source": "The Record",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "published": "Wed, 23 Dec 2026 21:25:00 GMT",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "published": "Wed, 23 Dec 2026 20:00:00 GMT",
+      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Fidelity becomes latest UK investment platform to report data breach",
       "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
       "published": "Wed, 23 Dec 2026 16:30:00 GMT",
@@ -4049,22 +4065,6 @@
       "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
       "published": "Wed, 23 Dec 2026 14:33:00 GMT",
       "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "published": "Tue, 22 Dec 2026 18:51:00 GMT",
-      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-      "published": "Tue, 22 Dec 2026 18:14:00 GMT",
-      "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
       "cves": []
     },
     {
