@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:07:20.418508+00:00",
+  "generatedAt": "2026-12-23T03:55:03.604234+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33652",
+      "published": "Wed, 23 Dec 2026 02:00:02 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
       "url": "https://isc.sans.edu/diary/rss/33648",
       "published": "Tue, 22 Dec 2026 06:48:16 GMT",
@@ -191,14 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33632",
       "published": "Wed, 16 Dec 2026 15:38:20 GMT",
       "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33630",
-      "published": "Wed, 16 Dec 2026 04:25:11 GMT",
-      "summary": "",
       "cves": []
     },
     {
