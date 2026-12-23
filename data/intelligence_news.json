@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-23T07:08:03.291788+00:00",
+  "generatedAt": "2026-12-23T09:54:50.391860+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "published": "Wed, 23 Dec 2026 03:30:49 -0500",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -114,11 +122,11 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "published": "Mon, 21 Dec 2026 10:01:11 -0500",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+      "source": "SANS Internet Storm Center",
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "published": "Wed, 23 Dec 2026 08:24:03 GMT",
+      "summary": "Wireshark has a new feature: process metadata capture.&#xd;",
       "cves": []
     },
     {
@@ -191,14 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33634",
       "published": "Thu, 17 Dec 2026 02:55:12 GMT",
       "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "url": "https://isc.sans.edu/diary/rss/33632",
-      "published": "Wed, 16 Dec 2026 15:38:20 GMT",
-      "summary": "I&#x27m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.&#xd;",
       "cves": []
     },
     {
@@ -502,6 +502,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "published": "Wed, 23 Dec 2026 13:51:46 +0530",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "published": "Wed, 23 Dec 2026 13:36:55 +0530",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
       "published": "Tue, 22 Dec 2026 23:12:41 +0530",
@@ -773,24 +789,20 @@
       ]
     },
     {
-      "source": "The Hacker News",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "published": "Fri, 18 Dec 2026 10:51:26 +0530",
-      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
-      "cves": [
-        "CVE-2026-152654"
-      ]
+      "source": "SecurityWeek",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "published": "Wed, 23 Dec 2026 09:22:29 +0000",
+      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "published": "Fri, 18 Dec 2026 10:48:19 +0530",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
-      "cves": [
-        "CVE-2026-149556"
-      ]
+      "source": "SecurityWeek",
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "published": "Wed, 23 Dec 2026 09:15:10 +0000",
+      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+      "cves": []
     },
     {
       "source": "SecurityWeek",
@@ -854,22 +866,6 @@
       "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
       "published": "Tue, 22 Dec 2026 11:52:33 +0000",
       "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-      "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-      "published": "Tue, 22 Dec 2026 10:50:26 +0000",
-      "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-      "published": "Tue, 22 Dec 2026 09:44:41 +0000",
-      "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -1644,6 +1640,30 @@
     },
     {
       "source": "Help Net Security",
+      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+      "published": "Wed, 23 Dec 2026 09:18:19 +0000",
+      "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Google DeepMind adds security checks between AI agents and their actions",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+      "published": "Wed, 23 Dec 2026 09:06:57 +0000",
+      "summary": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Defending against agentic attacks without replacing your security stack",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+      "published": "Wed, 23 Dec 2026 08:08:56 +0000",
+      "summary": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously, putting pressure on detection systems and incident response processes built arou",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
       "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
       "published": "Wed, 23 Dec 2026 07:00:10 +0000",
@@ -1696,30 +1716,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
       "published": "Tue, 22 Dec 2026 14:34:10 +0000",
       "summary": "Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no mi",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
-      "published": "Tue, 22 Dec 2026 13:48:11 +0000",
-      "summary": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers&#8217; screens. &#8220;On Saturday, December 19, an unauthorized party gained access to Yodeck&#8217;s cloud infrastructure. As a result, additional code was sent to Yodeck Players, which is why screens may show a blank display or behave unexpectedly. Content ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Airia expands AI control plane with agent identity and delegation controls",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
-      "published": "Tue, 22 Dec 2026 13:33:50 +0000",
-      "summary": "Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms. Ident",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Brava Voyage brings real-world SecOps to the CTF arena",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/",
-      "published": "Tue, 22 Dec 2026 13:00:15 +0000",
-      "summary": "Security operations teams no longer work alone with a keyboard and a manual. The people who monitor networks, investigate alerts and respond to threats now rely on AI assistants, scripts and a growing set of automated tools to keep up with the volume of their work. Security operations (SecOps) has become a blend of human judgment and machine speed, and any test of practitioner skill that ignores t",
       "cves": []
     },
     {
@@ -2870,6 +2866,14 @@
     },
     {
       "source": "ESET WeLiveSecurity",
+      "title": "What is attack surface management (ASM)?",
+      "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
+      "published": "Tue, 22 Dec 2026 09:51:35 +0000",
+      "summary": "Your attack surface never stands still, and neither should your defenses.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
       "title": "AI, quantum computers and your encryption: What changed and what to do now",
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
       "published": "Mon, 21 Dec 2026 15:07:49 +0000",
@@ -3138,14 +3142,6 @@
       "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
       "published": "Tue, 10 Nov 2026 09:57:00 +0000",
       "summary": "ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&C mechanism, and sophisticated .NET execution tricks",
-      "cves": []
-    },
-    {
-      "source": "ESET WeLiveSecurity",
-      "title": "What is wiper malware and why is it so dangerous?",
-      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/",
-      "published": "Mon, 09 Nov 2026 10:00:00 +0000",
-      "summary": "Some cyberattacks leave nothing to chance.",
       "cves": []
     },
     {
