@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:29:57.841549+00:00",
+  "generatedAt": "2026-12-23T16:13:50.007566+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,9 +9,9 @@
   "sourceCounts": {
     "kev": 1863,
     "nvd": 4992,
-    "epss": 5726
+    "epss": 6795
   },
-  "newAlerts": 5,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2026-123821",
