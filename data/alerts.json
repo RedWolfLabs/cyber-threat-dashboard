@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:29:21.656513+00:00",
+  "generatedAt": "2026-12-24T16:11:40.419622+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,10 +9,19 @@
   "sourceCounts": {
     "kev": 1867,
     "nvd": 4805,
-    "epss": 6041
+    "epss": 6645
   },
-  "newAlerts": 3,
+  "newAlerts": 1,
   "history": [
+    {
+      "key": "EPSS_HIGH:CVE-2026-125615",
+      "cve": "CVE-2026-125615",
+      "rule": "EPSS_HIGH",
+      "severity": "High",
+      "detail": "EPSS 74.6% (threshold 70%)",
+      "source": "FIRST EPSS",
+      "detectedAt": "2026-12-24T16:11:40.419622+00:00"
+    },
     {
       "key": "CVSS_CRITICAL:CVE-2026-155576",
       "cve": "CVE-2026-155576",
