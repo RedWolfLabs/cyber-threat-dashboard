@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:55:18.950558+00:00",
+  "generatedAt": "2026-12-24T07:08:16.680140+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -504,6 +504,24 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "published": "Thu, 24 Dec 2026 12:02:03 +0530",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "published": "Thu, 24 Dec 2026 11:18:28 +0530",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "cves": [
+        "CVE-2026-156441"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
       "published": "Thu, 24 Dec 2026 01:06:16 +0530",
@@ -771,19 +789,11 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-      "published": "Sat, 19 Dec 2026 12:53:54 +0530",
-      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "published": "Sat, 19 Dec 2026 12:27:04 +0530",
-      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+      "source": "SecurityWeek",
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "published": "Thu, 24 Dec 2026 06:29:15 +0000",
+      "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -856,14 +866,6 @@
       "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
       "published": "Tue, 22 Dec 2026 13:33:46 +0000",
       "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "published": "Tue, 22 Dec 2026 12:26:58 +0000",
-      "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -1638,6 +1640,30 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+      "published": "Thu, 24 Dec 2026 06:00:09 +0000",
+      "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company&#8217;s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven action",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Healthcare has the worst record on identity recovery testing",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+      "published": "Thu, 24 Dec 2026 05:30:29 +0000",
+      "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow ap",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Mobile phishing on employee devices is up 380%",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+      "published": "Thu, 24 Dec 2026 05:00:27 +0000",
+      "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company&#8217;s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees cl",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
       "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
       "published": "Wed, 23 Dec 2026 09:58:27 +0000",
@@ -1690,30 +1716,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
       "published": "Wed, 23 Dec 2026 06:00:30 +0000",
       "summary": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts of the attack surface: shadow AI, data leakage, prompt injection, and AI agents. He explains why bl",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
-      "published": "Wed, 23 Dec 2026 05:30:12 +0000",
-      "summary": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 technology leaders at organizations with 250 or more employees in the UK and US. Source: Gravitee Blame",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "They had backups, but 54% got only part of their data back",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-      "published": "Wed, 23 Dec 2026 05:00:01 +0000",
-      "summary": "Backups let down 60% of the U.S. organizations Apricorn surveyed this year. When they went to restore their data, some or all of it didn&#8217;t come back. Last year, that figure was 21%. Apricorn, which sells encrypted external drives, questioned 400 IT security decision makers across the U.S. and UK. Among the Americans, 41% had recovered everything, down from 73% in 2025. Another 54% got only s",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
-      "url": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
-      "published": "Tue, 22 Dec 2026 14:48:47 +0000",
-      "summary": "The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up about €176 million in criminal proceeds. The site, Archetyp Market, was shut down by police in June 2025. “Archetyp Market operated for over five years, facilitating the sale of illicit drugs, including cocaine, heroin, cryst",
       "cves": []
     },
     {
