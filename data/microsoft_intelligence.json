@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-23T22:00:40.639293+00:00",
+  "generatedAt": "2026-12-24T01:33:49.187811+00:00",
   "items": [
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+      "published": "Wed, 23 Dec 2026 08:00:00 -0800",
+      "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 security updates do not need to take any further action. Customers who have not yet installed the December 2026 security updates should install them as part of their regular security",
+      "cves": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+      "published": "Wed, 23 Dec 2026 08:00:00 -0800",
+      "summary": "Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read,",
+      "cves": [
+        "CVE-2026-126983"
+      ]
+    },
     {
       "source": "Microsoft Security Response Center",
       "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
@@ -682,24 +702,12 @@
       ]
     },
     {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153224: Race condition in Turbolev in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153224",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153224"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153225: Use after free in Media in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153225",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153225"
-      ]
+      "source": "Microsoft Threat Intelligence",
+      "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "published": "Wed, 23 Dec 2026 22:22:29 +0000",
+      "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog .",
+      "cves": []
     },
     {
       "source": "Microsoft Threat Intelligence",
@@ -776,14 +784,6 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
       "published": "Thu, 03 Dec 2026 02:34:26 +0000",
       "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
-      "cves": []
-    },
-    {
-      "source": "Microsoft Threat Intelligence",
-      "title": "Threat actors use AI-assisted framework to target Linux systems",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-      "published": "Tue, 01 Dec 2026 22:34:57 +0000",
-      "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
       "cves": []
     },
     {
