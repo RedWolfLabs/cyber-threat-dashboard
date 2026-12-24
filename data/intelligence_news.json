@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-24T07:08:16.680140+00:00",
+  "generatedAt": "2026-12-24T09:55:07.394389+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
+      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "published": "Tue, 22 Dec 2026 10:36:47 -0500",
       "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "published": "Tue, 22 Dec 2026 07:17:34 -0500",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
       "cves": []
     },
     {
@@ -504,6 +504,24 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "published": "Thu, 24 Dec 2026 14:54:19 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "published": "Thu, 24 Dec 2026 14:54:16 +0530",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+      "cves": [
+        "CVE-2026-107101"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
       "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
       "published": "Thu, 24 Dec 2026 12:02:03 +0530",
@@ -773,19 +791,11 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "published": "Mon, 21 Dec 2026 17:00:00 +0530",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-      "published": "Mon, 21 Dec 2026 12:57:23 +0530",
-      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
+      "source": "SecurityWeek",
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "published": "Thu, 24 Dec 2026 08:59:53 +0000",
+      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -858,14 +868,6 @@
       "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
       "published": "Tue, 22 Dec 2026 13:47:29 +0000",
       "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "published": "Tue, 22 Dec 2026 13:33:46 +0000",
-      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -2784,6 +2786,14 @@
     },
     {
       "source": "Securelist",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "published": "Thu, 24 Dec 2026 08:00:08 +0000",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
       "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
       "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
       "published": "Wed, 23 Dec 2026 10:00:34 +0000",
@@ -2853,16 +2863,6 @@
       "published": "Fri, 11 Dec 2026 10:00:07 +0000",
       "summary": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works.",
       "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
-      "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
-      "published": "Thu, 10 Dec 2026 14:00:31 +0000",
-      "summary": ".NET, CVE-2026-142748, Microsoft, Microsoft Windows, NemesIIS, Vulnerabilities and exploits, Zero-day vulnerabilities",
-      "cves": [
-        "CVE-2026-142748"
-      ]
     },
     {
       "source": "ESET WeLiveSecurity",
@@ -4031,6 +4031,14 @@
     },
     {
       "source": "The Record",
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "published": "Thu, 24 Dec 2026 00:00:00 GMT",
+      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
       "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
       "published": "Wed, 23 Dec 2026 21:25:00 GMT",
@@ -4059,14 +4067,6 @@
       "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
       "published": "Wed, 23 Dec 2026 15:20:00 GMT",
       "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-      "published": "Wed, 23 Dec 2026 14:33:00 GMT",
-      "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
       "cves": []
     },
     {
