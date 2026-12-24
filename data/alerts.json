@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:16:09.792684+00:00",
+  "generatedAt": "2026-12-24T22:00:27.770300+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,9 +9,9 @@
   "sourceCounts": {
     "kev": 1867,
     "nvd": 4299,
-    "epss": 6645
+    "epss": 6032
   },
-  "newAlerts": 10,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2020-37295",
