@@ -1,0 +1,33 @@
+name: Update executive SOC snapshots
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 8 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: redwolf-soc-feeds
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh existing SOC feeds
+        env:
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+        run: |
+          python update_kev.py
+          python update_nvd.py
+      - name: Convert verified snapshots
+        run: |
+          python scripts/build_soc_snapshots.py --kev data/kev.json --nvd data/nvd_recent.json --out previews/8.0/assets/data
+      - name: Commit updated data only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add previews/8.0/assets/data/soc-kev.json previews/8.0/assets/data/soc-nvd.json
+          if ! git diff --cached --quiet; then git commit -m 'Refresh executive SOC snapshots'; git push; fi
