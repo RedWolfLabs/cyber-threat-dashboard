@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-24T18:52:45.679478+00:00",
+  "generatedAt": "2026-12-24T21:43:25.179399+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "published": "Thu, 24 Dec 2026 15:35:45 -0500",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
       "published": "Tue, 22 Dec 2026 17:32:06 -0500",
       "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "published": "Tue, 22 Dec 2026 16:25:12 -0500",
-      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
       "cves": []
     },
     {
@@ -504,10 +504,10 @@
     },
     {
       "source": "The Hacker News",
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "published": "Thu, 24 Dec 2026 21:32:30 +0530",
-      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
       "cves": []
     },
     {
@@ -4071,6 +4071,14 @@
     },
     {
       "source": "CyberScoop",
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "published": "Thu, 24 Dec 2026 18:55:23 +0000",
+      "summary": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after the US government appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
       "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
       "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
       "published": "Thu, 24 Dec 2026 17:36:29 +0000",
@@ -4139,14 +4147,6 @@
       "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
       "published": "Tue, 22 Dec 2026 11:00:00 +0000",
       "summary": "Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S. companies to look beyond individual employees and scrutinize the backers behind them. The post Beijing is recruiting the engineers behind American AI appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
-      "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
-      "published": "Mon, 21 Dec 2026 22:03:55 +0000",
-      "summary": "Federal prosecutors charged the men with running BreachForums and extorting dozens of companies under the ShinyHunters moniker, demanding more than $30 million in ransoms. The post Unsealed indictment names 2 more members of ShinyHunters hacking group appeared first on CyberScoop .",
       "cves": []
     },
     {
