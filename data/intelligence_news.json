@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:53:34.146535+00:00",
+  "generatedAt": "2026-12-24T18:52:45.679478+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -504,6 +504,14 @@
     },
     {
       "source": "The Hacker News",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "published": "Thu, 24 Dec 2026 21:32:30 +0530",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
       "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
       "published": "Thu, 24 Dec 2026 19:39:37 +0530",
@@ -783,14 +791,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "published": "Mon, 21 Dec 2026 17:59:54 +0530",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
       "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
@@ -888,7 +888,7 @@
     },
     {
       "source": "Dark Reading",
-      "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "published": "Wed, 23 Dec 2026 22:51:14 GMT",
       "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
@@ -900,6 +900,14 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
       "published": "Wed, 23 Dec 2026 20:00:16 GMT",
       "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "published": "Wed, 23 Dec 2026 18:49:38 GMT",
+      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
       "cves": []
     },
     {
@@ -1140,14 +1148,6 @@
       "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
       "published": "Tue, 15 Dec 2026 22:06:45 GMT",
       "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "published": "Tue, 15 Dec 2026 21:06:58 GMT",
-      "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
       "cves": []
     },
     {
@@ -4071,6 +4071,14 @@
     },
     {
       "source": "CyberScoop",
+      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+      "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+      "published": "Thu, 24 Dec 2026 17:36:29 +0000",
+      "summary": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
       "title": "Trump’s AI task force tells agencies to address risks with existing laws",
       "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
       "published": "Thu, 24 Dec 2026 14:56:44 +0000",
@@ -4139,14 +4147,6 @@
       "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
       "published": "Mon, 21 Dec 2026 22:03:55 +0000",
       "summary": "Federal prosecutors charged the men with running BreachForums and extorting dozens of companies under the ShinyHunters moniker, demanding more than $30 million in ransoms. The post Unsealed indictment names 2 more members of ShinyHunters hacking group appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
-      "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
-      "published": "Mon, 21 Dec 2026 20:35:50 +0000",
-      "summary": "The authorization goes through June, putting a more lasting overhaul in the hands of Democrats. The post Section 702 spying powers re-upped temporarily, with some changes and an uncertain future appeared first on CyberScoop .",
       "cves": []
     },
     {
