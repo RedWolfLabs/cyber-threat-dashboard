@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:45:44.286144+00:00",
+ "generatedAt": "2026-12-25T07:50:15.226854+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -37,7 +37,7 @@
     "last": "2026-12-24"
    },
    "the gentlemen": {
-    "posts": 199,
+    "posts": 185,
     "last": "2026-12-24"
    },
    "2027 dataleaks": {
@@ -88,6 +88,14 @@
     "posts": 21,
     "last": "2026-12-13"
    },
+   "emperador": {
+    "posts": 21,
+    "last": "2026-12-25"
+   },
+   "redwire": {
+    "posts": 21,
+    "last": "2026-12-25"
+   },
    "leakeddata": {
     "posts": 20,
     "last": "2026-12-24"
@@ -103,14 +111,6 @@
    "akira": {
     "posts": 20,
     "last": "2026-12-14"
-   },
-   "emperador": {
-    "posts": 20,
-    "last": "2026-12-19"
-   },
-   "redwire": {
-    "posts": 20,
-    "last": "2026-12-25"
    },
    "memory hole": {
     "posts": 20,
@@ -140,13 +140,9 @@
     "posts": 16,
     "last": "2026-12-24"
    },
-   "space bears": {
-    "posts": 14,
-    "last": "2026-12-22"
-   },
    "whitearmor": {
-    "posts": 14,
-    "last": "2026-12-22"
+    "posts": 15,
+    "last": "2026-12-25"
    },
    "iah647": {
     "posts": 14,
@@ -219,6 +215,10 @@
    "anubis": {
     "posts": 10,
     "last": "2026-12-24"
+   },
+   "space bears": {
+    "posts": 10,
+    "last": "2026-12-22"
    },
    "h4x0r laab": {
     "posts": 10,
@@ -667,19 +667,19 @@
    "cisa": "2026-12-23"
   },
   {
-   "c": "CVE-2026-150101",
+   "c": "CVE-2026-151466",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-151466",
+   "c": "CVE-2026-150101",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -2926,19 +2926,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-9580",
-   "v": "lb-link",
-   "p": "bl-x26_firmware",
-   "n": "lb-link bl-x26_firmware Improper Neutralization of Special Elements used in a Command",
+   "c": "CVE-2025-28039",
+   "v": "TOTOLINK",
+   "p": "ex1200t_firmware",
+   "n": "TOTOLINK ex1200t_firmware Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-12-06",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2025-28039",
-   "v": "TOTOLINK",
-   "p": "ex1200t_firmware",
-   "n": "TOTOLINK ex1200t_firmware Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2025-9580",
+   "v": "lb-link",
+   "p": "bl-x26_firmware",
+   "n": "lb-link bl-x26_firmware Improper Neutralization of Special Elements used in a Command",
    "a": "2026-12-06",
    "r": 1,
    "cisa": ""
@@ -4384,24 +4384,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-110662",
-   "v": "mxchat",
-   "p": "MxChat – AI Chatbot & Content Generation for WordPress",
-   "n": "mxchat mxchat Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-109997",
-   "v": "kstover",
-   "p": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
-   "n": "ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-110899",
    "v": "Kevin Stover",
    "p": "Ninja Forms",
@@ -4415,6 +4397,24 @@
    "v": "amentotechpvtltd",
    "p": "One to one user Chat by WPGuppy",
    "n": "amentotechprivatelimited wpguppy Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-110662",
+   "v": "mxchat",
+   "p": "MxChat – AI Chatbot & Content Generation for WordPress",
+   "n": "mxchat mxchat Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-109997",
+   "v": "kstover",
+   "p": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
+   "n": "ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation",
    "a": "2026-11-23",
    "r": 1,
    "cisa": ""
