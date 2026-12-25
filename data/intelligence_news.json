@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:51:40.025673+00:00",
+  "generatedAt": "2026-12-25T12:55:34.102191+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "published": "Fri, 25 Dec 2026 10:15:10 GMT",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
       "url": "https://isc.sans.edu/diary/rss/33650",
       "published": "Wed, 23 Dec 2026 08:24:03 GMT",
@@ -191,14 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33596",
       "published": "Thu, 17 Dec 2026 11:41:08 GMT",
       "summary": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33634",
-      "published": "Thu, 17 Dec 2026 02:55:12 GMT",
-      "summary": "",
       "cves": []
     },
     {
@@ -504,6 +504,22 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "published": "Fri, 25 Dec 2026 15:31:01 +0530",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "published": "Fri, 25 Dec 2026 14:45:38 +0530",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
       "published": "Fri, 25 Dec 2026 12:23:34 +0530",
@@ -777,19 +793,11 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "published": "Tue, 22 Dec 2026 00:23:31 +0530",
-      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "published": "Tue, 22 Dec 2026 00:03:29 +0530",
-      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
+      "source": "SecurityWeek",
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "published": "Fri, 25 Dec 2026 12:33:46 +0000",
+      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -862,14 +870,6 @@
       "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
       "published": "Wed, 23 Dec 2026 09:15:10 +0000",
       "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "published": "Wed, 23 Dec 2026 06:47:22 +0000",
-      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
       "cves": []
     },
     {
