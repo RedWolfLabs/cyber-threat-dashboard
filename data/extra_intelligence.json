@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:35:53.007083+00:00",
+ "generatedAt": "2026-12-25T19:27:07.428098+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -20,7 +20,7 @@
  },
  "errors": {},
  "counts": {
-  "ransomware": 98,
+  "ransomware": 100,
   "vulncheck_kev": 481,
   "breaches": 18,
   "sec_incidents": 2
@@ -29,35 +29,35 @@
   "days": 30,
   "groups": {
    "n0n": {
-    "posts": 331,
-    "last": "2026-12-23"
+    "posts": 322,
+    "last": "2026-12-25"
    },
    "bavacai": {
     "posts": 294,
     "last": "2026-12-24"
    },
    "the gentlemen": {
-    "posts": 185,
-    "last": "2026-12-24"
+    "posts": 197,
+    "last": "2026-12-25"
    },
    "2027 dataleaks": {
     "posts": 146,
     "last": "2026-12-21"
    },
    "qilin": {
-    "posts": 96,
-    "last": "2026-12-24"
+    "posts": 100,
+    "last": "2026-12-25"
    },
    "brain cipher": {
     "posts": 51,
     "last": "2026-12-23"
    },
    "rhysida": {
-    "posts": 46,
+    "posts": 48,
     "last": "2026-12-25"
    },
    "inc ransom": {
-    "posts": 41,
+    "posts": 43,
     "last": "2026-12-25"
    },
    "alduin": {
@@ -84,9 +84,17 @@
     "posts": 29,
     "last": "2026-12-24"
    },
+   "memory hole": {
+    "posts": 25,
+    "last": "2026-12-25"
+   },
    "inception": {
     "posts": 21,
     "last": "2026-12-13"
+   },
+   "pear": {
+    "posts": 21,
+    "last": "2026-12-25"
    },
    "emperador": {
     "posts": 21,
@@ -96,33 +104,21 @@
     "posts": 21,
     "last": "2026-12-25"
    },
-   "leakeddata": {
-    "posts": 20,
-    "last": "2026-12-24"
-   },
    "orova": {
     "posts": 20,
     "last": "2026-12-13"
-   },
-   "pear": {
-    "posts": 20,
-    "last": "2026-12-21"
    },
    "akira": {
     "posts": 20,
     "last": "2026-12-14"
    },
-   "memory hole": {
-    "posts": 20,
-    "last": "2026-12-16"
+   "leakeddata": {
+    "posts": 19,
+    "last": "2026-12-24"
    },
    "ven0m": {
     "posts": 19,
     "last": "2026-12-20"
-   },
-   "aurora": {
-    "posts": 18,
-    "last": "2026-12-23"
    },
    "metaencryptor": {
     "posts": 18,
@@ -140,6 +136,10 @@
     "posts": 16,
     "last": "2026-12-24"
    },
+   "aurora": {
+    "posts": 15,
+    "last": "2026-12-23"
+   },
    "whitearmor": {
     "posts": 15,
     "last": "2026-12-25"
@@ -156,10 +156,6 @@
     "posts": 14,
     "last": "2026-12-17"
    },
-   "dark project": {
-    "posts": 13,
-    "last": "2026-12-21"
-   },
    "netrunner": {
     "posts": 13,
     "last": "2026-12-22"
@@ -172,7 +168,15 @@
     "posts": 13,
     "last": "2026-12-15"
    },
+   "x corp": {
+    "posts": 13,
+    "last": "2026-12-25"
+   },
    "interlock": {
+    "posts": 12,
+    "last": "2026-12-21"
+   },
+   "dark project": {
     "posts": 12,
     "last": "2026-12-21"
    },
@@ -191,10 +195,6 @@
    "tempest": {
     "posts": 12,
     "last": "2026-12-18"
-   },
-   "scarlettgroup": {
-    "posts": 11,
-    "last": "2026-12-15"
    },
    "pixelleaks": {
     "posts": 11,
@@ -219,6 +219,10 @@
    "space bears": {
     "posts": 10,
     "last": "2026-12-22"
+   },
+   "scarlettgroup": {
+    "posts": 10,
+    "last": "2026-12-15"
    },
    "h4x0r laab": {
     "posts": 10,
@@ -267,10 +271,6 @@
    "barracuda": {
     "posts": 7,
     "last": "2026-12-21"
-   },
-   "x corp": {
-    "posts": 7,
-    "last": "2026-12-23"
    },
    "bravox": {
     "posts": 6,
@@ -384,6 +384,10 @@
     "posts": 2,
     "last": "2026-12-23"
    },
+   "rooklocker": {
+    "posts": 2,
+    "last": "2026-12-25"
+   },
    "beast": {
     "posts": 1,
     "last": "2026-11-29"
@@ -419,6 +423,10 @@
    "abyss-data": {
     "posts": 1,
     "last": "2026-12-24"
+   },
+   "ammit": {
+    "posts": 1,
+    "last": "2026-12-25"
    }
   }
  },
@@ -667,19 +675,19 @@
    "cisa": "2026-12-23"
   },
   {
-   "c": "CVE-2026-150101",
+   "c": "CVE-2026-151466",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-151466",
+   "c": "CVE-2026-150101",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -2278,15 +2286,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145705",
-   "v": "Microsoft",
-   "p": "Windows",
-   "n": "Microsoft Windows Out-of-bounds Read Vulnerability",
-   "a": "2026-12-10",
-   "r": 1,
-   "cisa": "2026-12-16"
-  },
-  {
    "c": "CVE-2026-105519",
    "v": "Microsoft",
    "p": "Windows",
@@ -2294,6 +2293,15 @@
    "a": "2026-12-10",
    "r": 1,
    "cisa": "2026-12-10"
+  },
+  {
+   "c": "CVE-2026-145705",
+   "v": "Microsoft",
+   "p": "Windows",
+   "n": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "a": "2026-12-10",
+   "r": 1,
+   "cisa": "2026-12-16"
   },
   {
    "c": "CVE-2026-138005",
@@ -2926,19 +2934,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-9580",
-   "v": "lb-link",
-   "p": "bl-x26_firmware",
-   "n": "lb-link bl-x26_firmware Improper Neutralization of Special Elements used in a Command",
+   "c": "CVE-2025-28039",
+   "v": "TOTOLINK",
+   "p": "ex1200t_firmware",
+   "n": "TOTOLINK ex1200t_firmware Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-12-06",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2025-28039",
-   "v": "TOTOLINK",
-   "p": "ex1200t_firmware",
-   "n": "TOTOLINK ex1200t_firmware Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2025-9580",
+   "v": "lb-link",
+   "p": "bl-x26_firmware",
+   "n": "lb-link bl-x26_firmware Improper Neutralization of Special Elements used in a Command",
    "a": "2026-12-06",
    "r": 1,
    "cisa": ""
@@ -4384,24 +4392,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-110662",
-   "v": "mxchat",
-   "p": "MxChat – AI Chatbot & Content Generation for WordPress",
-   "n": "mxchat mxchat Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-109997",
-   "v": "kstover",
-   "p": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
-   "n": "ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-110899",
    "v": "Kevin Stover",
    "p": "Ninja Forms",
@@ -4415,6 +4405,24 @@
    "v": "amentotechpvtltd",
    "p": "One to one user Chat by WPGuppy",
    "n": "amentotechprivatelimited wpguppy Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-110662",
+   "v": "mxchat",
+   "p": "MxChat – AI Chatbot & Content Generation for WordPress",
+   "n": "mxchat mxchat Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-109997",
+   "v": "kstover",
+   "p": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
+   "n": "ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation",
    "a": "2026-11-23",
    "r": 1,
    "cisa": ""
