@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:23:00.042159+00:00",
+  "generatedAt": "2026-12-25T16:02:13.575145+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,9 +9,9 @@
   "sourceCounts": {
     "kev": 1867,
     "nvd": 3966,
-    "epss": 5723
+    "epss": 5792
   },
-  "newAlerts": 1,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2026-159700",
