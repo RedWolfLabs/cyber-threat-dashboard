@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-25T12:55:34.102191+00:00",
+  "generatedAt": "2026-12-25T15:47:38.609268+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "published": "Fri, 25 Dec 2026 10:21:32 -0500",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
       "published": "Wed, 23 Dec 2026 03:30:49 -0500",
       "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "published": "Tue, 22 Dec 2026 17:32:06 -0500",
-      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
       "cves": []
     },
     {
