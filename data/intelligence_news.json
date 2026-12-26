@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:03:03.504811+00:00",
+  "generatedAt": "2026-12-26T03:50:02.483597+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -1638,6 +1638,86 @@
       "url": "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/",
       "published": "Fri, 24 Jul 2026 14:00:00 +0000",
       "summary": "Update (July 30): A table listing the new names of select prominent threat actors was appended to this post. Introduction Today, Google Threat Intelligence Group (GTIG) will begin rolling out a unified naming schema for tracking threat actors. This new naming taxonomy represents an effort to standardize tracking across platforms and public reporting. Why are we Adopting a Different Naming System? ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+      "published": "Thu, 24 Dec 2026 06:00:09 +0000",
+      "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company&#8217;s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven action",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Healthcare has the worst record on identity recovery testing",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+      "published": "Thu, 24 Dec 2026 05:30:29 +0000",
+      "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow ap",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Mobile phishing on employee devices is up 380%",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+      "published": "Thu, 24 Dec 2026 05:00:27 +0000",
+      "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company&#8217;s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees cl",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+      "published": "Wed, 23 Dec 2026 09:58:27 +0000",
+      "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+      "published": "Wed, 23 Dec 2026 09:18:19 +0000",
+      "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Google DeepMind adds security checks between AI agents and their actions",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+      "published": "Wed, 23 Dec 2026 09:06:57 +0000",
+      "summary": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Defending against agentic attacks without replacing your security stack",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+      "published": "Wed, 23 Dec 2026 08:08:56 +0000",
+      "summary": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously, putting pressure on detection systems and incident response processes built arou",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
+      "published": "Wed, 23 Dec 2026 07:00:10 +0000",
+      "summary": "In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets out the questions to ask an employee who pasted confidential material into a chatbot, and the words t",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
+      "published": "Wed, 23 Dec 2026 06:30:17 +0000",
+      "summary": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework that fills a computer network with simulated people. Carnegie Mellon University&#8217;s Software Engineering Institute built it for cyber training, exercises, and research. Its fake users work in Office applications, browse the web, and connect to remote machines, much like staff in a real office. A cy",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "A 90-day plan for securing enterprise AI",
+      "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+      "published": "Wed, 23 Dec 2026 06:00:30 +0000",
+      "summary": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts of the attack surface: shadow AI, data leakage, prompt injection, and AI agents. He explains why bl",
       "cves": []
     },
     {
@@ -4074,7 +4154,23 @@
       "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
       "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
       "published": "Wed, 23 Dec 2026 11:00:00 -0500",
-      "summary": "Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
+      "summary": "The health system, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Congress tees up cybersecurity help for water utilities in 2 major bills",
+      "url": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/",
+      "published": "Wed, 23 Dec 2026 10:47:00 -0500",
+      "summary": "Lawmakers authorized aid that experts say is long overdue &mdash;&nbsp;but the programs still need funding.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
+      "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
+      "published": "Wed, 23 Dec 2026 09:44:00 -0500",
+      "summary": "The incident is the latest in a series of recent attacks hitting insurance and financial services firms.&nbsp;",
       "cves": []
     },
     {
@@ -4132,102 +4228,6 @@
       "published": "Fri, 18 Dec 2026 10:57:32 -0500",
       "summary": "Regulators are working with the intelligence community and sharing information with banks to bolster cyber resilience plans.",
       "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "US government agencies fail to prevent hackers from impersonating them",
-      "url": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
-      "published": "Fri, 18 Dec 2026 09:00:00 -0500",
-      "summary": "Many agencies, including some with national-security roles, aren&rsquo;t consistently using a simple technology that blocks email-spoofing attacks, according to Sen. Ron Wyden.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
-      "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
-      "published": "Thu, 17 Dec 2026 11:44:00 -0500",
-      "summary": "The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
-      "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
-      "published": "Thu, 24 Dec 2026 06:00:09 +0000",
-      "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company&#8217;s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven action",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Healthcare has the worst record on identity recovery testing",
-      "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
-      "published": "Thu, 24 Dec 2026 05:30:29 +0000",
-      "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow ap",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Mobile phishing on employee devices is up 380%",
-      "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
-      "published": "Thu, 24 Dec 2026 05:00:27 +0000",
-      "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company&#8217;s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees cl",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-      "published": "Wed, 23 Dec 2026 09:58:27 +0000",
-      "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-      "published": "Wed, 23 Dec 2026 09:18:19 +0000",
-      "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Google DeepMind adds security checks between AI agents and their actions",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-      "published": "Wed, 23 Dec 2026 09:06:57 +0000",
-      "summary": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Defending against agentic attacks without replacing your security stack",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-      "published": "Wed, 23 Dec 2026 08:08:56 +0000",
-      "summary": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses autonomously, putting pressure on detection systems and incident response processes built arou",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-      "published": "Wed, 23 Dec 2026 07:00:10 +0000",
-      "summary": "In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets out the questions to ask an employee who pasted confidential material into a chatbot, and the words t",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
-      "published": "Wed, 23 Dec 2026 06:30:17 +0000",
-      "summary": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework that fills a computer network with simulated people. Carnegie Mellon University&#8217;s Software Engineering Institute built it for cyber training, exercises, and research. Its fake users work in Office applications, browse the web, and connect to remote machines, much like staff in a real office. A cy",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "A 90-day plan for securing enterprise AI",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
-      "published": "Wed, 23 Dec 2026 06:00:30 +0000",
-      "summary": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts of the attack surface: shadow AI, data leakage, prompt injection, and AI agents. He explains why bl",
-      "cves": []
     }
   ],
   "sourceCounts": {
@@ -4241,6 +4241,7 @@
     "watchTowr Labs": 15,
     "Rapid7": 20,
     "Google Threat Intelligence": 20,
+    "Help Net Security": 10,
     "FortiGuard Labs": 10,
     "Fortinet PSIRT": 35,
     "The DFIR Report": 10,
@@ -4260,7 +4261,5 @@
     "CyberScoop": 10,
     "Cybersecurity Dive": 10
   },
-  "errors": {
-    "Help Net Security": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
-  }
+  "errors": {}
 }
