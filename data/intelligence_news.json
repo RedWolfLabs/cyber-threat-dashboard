@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:42:33.314463+00:00",
+  "generatedAt": "2026-12-26T12:52:15.616127+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -4154,23 +4154,7 @@
       "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
       "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
       "published": "Wed, 23 Dec 2026 11:00:00 -0500",
-      "summary": "The health system, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Congress tees up cybersecurity help for water utilities in 2 major bills",
-      "url": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/",
-      "published": "Wed, 23 Dec 2026 10:47:00 -0500",
-      "summary": "Lawmakers authorized aid that experts say is long overdue &mdash;&nbsp;but the programs still need funding.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
-      "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
-      "published": "Wed, 23 Dec 2026 09:44:00 -0500",
-      "summary": "The incident is the latest in a series of recent attacks hitting insurance and financial services firms.&nbsp;",
+      "summary": "Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
       "cves": []
     },
     {
@@ -4227,6 +4211,22 @@
       "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
       "published": "Fri, 18 Dec 2026 10:57:32 -0500",
       "summary": "Regulators are working with the intelligence community and sharing information with banks to bolster cyber resilience plans.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "US government agencies fail to prevent hackers from impersonating them",
+      "url": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
+      "published": "Fri, 18 Dec 2026 09:00:00 -0500",
+      "summary": "Many agencies, including some with national-security roles, aren&rsquo;t consistently using a simple technology that blocks email-spoofing attacks, according to Sen. Ron Wyden.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
+      "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
+      "published": "Thu, 17 Dec 2026 11:44:00 -0500",
+      "summary": "The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.",
       "cves": []
     }
   ],
