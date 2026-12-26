@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-26T15:39:10.097101+00:00",
+  "generatedAt": "2026-12-26T18:47:28.818130+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "published": "Sat, 26 Dec 2026 11:49:38 -0500",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "published": "Wed, 23 Dec 2026 08:54:39 -0500",
       "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "published": "Wed, 23 Dec 2026 05:40:05 -0500",
-      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
       "cves": []
     },
     {
