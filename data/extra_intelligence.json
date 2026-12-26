@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:41:17.470874+00:00",
+ "generatedAt": "2026-12-26T07:37:49.962118+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 100,
-  "vulncheck_kev": 465,
+  "vulncheck_kev": 468,
   "breaches": 18,
   "sec_incidents": 2
  },
@@ -81,8 +81,8 @@
     "last": "2026-12-18"
    },
    "everest": {
-    "posts": 29,
-    "last": "2026-12-24"
+    "posts": 28,
+    "last": "2026-12-26"
    },
    "memory hole": {
     "posts": 25,
@@ -432,6 +432,33 @@
  },
  "vulncheck_kev": [
   {
+   "c": "CVE-2026-80428",
+   "v": "ilias",
+   "p": "ilias",
+   "n": "ilias ilias Deserialization of Untrusted Data",
+   "a": "2026-12-26",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-110245",
+   "v": "Langflow",
+   "p": "Langflow",
+   "n": "Langflow Langflow Improper Authentication",
+   "a": "2026-12-26",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-81735",
+   "v": "",
+   "p": "",
+   "n": "  Missing Authentication for Critical Functionality",
+   "a": "2026-12-26",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-155121",
    "v": "Mitel",
    "p": "MiCollab",
@@ -477,15 +504,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-136823",
-   "v": "D-Link",
-   "p": "R32",
-   "n": "  Improper Neutralization of Special Elements used in a Command",
-   "a": "2026-12-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-137989",
    "v": "SpeedyCache",
    "p": "SpeedyCache",
@@ -495,11 +513,11 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-120706",
-   "v": "OSGeo",
-   "p": "GeoServer",
-   "n": "OSGeo GeoServer Server-Side Request Forgery",
-   "a": "2026-12-23",
+   "c": "CVE-2026-136823",
+   "v": "D-Link",
+   "p": "R32",
+   "n": "  Improper Neutralization of Special Elements used in a Command",
+   "a": "2026-12-24",
    "r": 1,
    "cisa": ""
   },
@@ -526,6 +544,15 @@
    "v": "Sneeit",
    "p": "Sneeit Framework",
    "n": "sneeit sneeit_framework Improper Control of Generation of Code",
+   "a": "2026-12-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-120706",
+   "v": "OSGeo",
+   "p": "GeoServer",
+   "n": "OSGeo GeoServer Server-Side Request Forgery",
    "a": "2026-12-23",
    "r": 1,
    "cisa": ""
@@ -1125,6 +1152,24 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-107811",
+   "v": "nginxui",
+   "p": "nginx_ui",
+   "n": "nginxui nginx_ui Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-19",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-110631",
+   "v": "moghtech",
+   "p": "Komodo",
+   "n": "  Initialization of a Resource with an Insecure Default",
+   "a": "2026-12-19",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2021-39141",
    "v": "XStream",
    "p": "XStream",
@@ -1147,24 +1192,6 @@
    "v": "netapp",
    "p": "oncommand_insight",
    "n": "netapp oncommand_insight Unrestricted Upload of File with Dangerous Type",
-   "a": "2026-12-19",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-107811",
-   "v": "nginxui",
-   "p": "nginx_ui",
-   "n": "nginxui nginx_ui Exposure of Sensitive Information to an Unauthorized Actor",
-   "a": "2026-12-19",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-110631",
-   "v": "moghtech",
-   "p": "Komodo",
-   "n": "  Initialization of a Resource with an Insecure Default",
    "a": "2026-12-19",
    "r": 1,
    "cisa": ""
@@ -2502,15 +2529,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145672",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM External Control of File Name or Path",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2017-12629",
    "v": "Apache",
    "p": "Solr",
@@ -2533,6 +2551,15 @@
    "v": "LiteLLM",
    "p": "LiteLLM",
    "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145672",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM External Control of File Name or Path",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -2763,15 +2790,6 @@
    "cisa": "2026-12-09"
   },
   {
-   "c": "CVE-2026-108917",
-   "v": "Edimax",
-   "p": "br-6208ac_firmware",
-   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
-   "a": "2026-12-07",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-3643",
    "v": "onthemapmarketing",
    "p": "Accessibly",
@@ -2853,6 +2871,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-108917",
+   "v": "Edimax",
+   "p": "br-6208ac_firmware",
+   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "a": "2026-12-07",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-118203",
    "v": "netweblogic",
    "p": "Events Manager",
@@ -2880,19 +2907,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-6021",
-   "v": "ray_project",
-   "p": "ray",
-   "n": "ray_project ray Path Traversal: '\\..\\filename'",
+   "c": "CVE-2026-122051",
+   "v": "Edimax",
+   "p": "br-6208ac_firmware",
+   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
    "a": "2026-12-07",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-122051",
-   "v": "Edimax",
-   "p": "br-6208ac_firmware",
-   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "c": "CVE-2023-6021",
+   "v": "ray_project",
+   "p": "ray",
+   "n": "ray_project ray Path Traversal: '\\..\\filename'",
    "a": "2026-12-07",
    "r": 1,
    "cisa": ""
@@ -3123,15 +3150,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-108916",
-   "v": "Edimax",
-   "p": "br-6208ac_firmware",
-   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
-   "a": "2026-12-04",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-142596",
    "v": "Automattic",
    "p": "Mongoose",
@@ -3145,6 +3163,15 @@
    "v": "trendnet",
    "p": "tew-733gr",
    "n": "trendnet tew-733gr Improper Neutralization of Special Elements used in a Command",
+   "a": "2026-12-04",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-108916",
+   "v": "Edimax",
+   "p": "br-6208ac_firmware",
+   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
    "a": "2026-12-04",
    "r": 1,
    "cisa": ""
@@ -3168,19 +3195,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-68155",
-   "v": "vitejs",
-   "p": "vite-plugin-react",
-   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-120707",
+   "v": "GeoServer",
+   "p": "GeoServer GeoFence extension",
+   "n": "GeoServer GeoFence Source IP Rules Bypass via X-Forwarded-For Vulnerability",
    "a": "2026-12-03",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-120707",
-   "v": "GeoServer",
-   "p": "GeoServer GeoFence extension",
-   "n": "GeoServer GeoFence Source IP Rules Bypass via X-Forwarded-For Vulnerability",
+   "c": "CVE-2025-68155",
+   "v": "vitejs",
+   "p": "vite-plugin-react",
+   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-12-03",
    "r": 1,
    "cisa": ""
@@ -3492,24 +3519,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-47422",
-   "v": "Tenda",
-   "p": "tx9_firmware",
-   "n": "Tenda tx9_firmware Improper Access Control",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-136547",
-   "v": "Tenda",
-   "p": "rx3_firmware",
-   "n": "Tenda rx3_firmware Improper Authentication",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-133637",
    "v": "Apache",
    "p": "Struts",
@@ -3541,6 +3550,24 @@
    "v": "vitejs",
    "p": "Vite",
    "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2023-47422",
+   "v": "Tenda",
+   "p": "tx9_firmware",
+   "n": "Tenda tx9_firmware Improper Access Control",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-136547",
+   "v": "Tenda",
+   "p": "rx3_firmware",
+   "n": "Tenda rx3_firmware Improper Authentication",
    "a": "2026-12-01",
    "r": 1,
    "cisa": ""
@@ -3969,19 +3996,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-136535",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2009-3548",
+   "v": "Apache",
+   "p": "Tomcat",
+   "n": "Apache Tomcat Windows Installer Insecure Default Administrator Password Vulnerability",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2009-3548",
-   "v": "Apache",
-   "p": "Tomcat",
-   "n": "Apache Tomcat Windows Installer Insecure Default Administrator Password Vulnerability",
+   "c": "CVE-2026-136535",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
@@ -4077,19 +4104,19 @@
    "cisa": "2026-11-25"
   },
   {
-   "c": "CVE-2026-47892",
-   "v": "VMware",
-   "p": "spring_framework",
-   "n": "VMware spring_framework Incorrect Authorization",
+   "c": "CVE-2026-136536",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Server-Side Request Forgery",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-136536",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Server-Side Request Forgery",
+   "c": "CVE-2026-47892",
+   "v": "VMware",
+   "p": "spring_framework",
+   "n": "VMware spring_framework Incorrect Authorization",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
