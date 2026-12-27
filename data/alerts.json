@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:30:39.383971+00:00",
+  "generatedAt": "2026-12-27T04:16:41.791923+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -11,7 +11,7 @@
     "nvd": 4046,
     "epss": 5757
   },
-  "newAlerts": 3,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2026-160414",
