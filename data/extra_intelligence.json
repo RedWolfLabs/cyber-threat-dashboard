@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:29:12.293674+00:00",
+ "generatedAt": "2026-12-27T19:20:23.055448+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 111,
-  "vulncheck_kev": 470,
+  "vulncheck_kev": 471,
   "breaches": 17,
   "sec_incidents": 2
  },
@@ -37,7 +37,7 @@
     "last": "2026-12-24"
    },
    "the gentlemen": {
-    "posts": 193,
+    "posts": 192,
     "last": "2026-12-25"
    },
    "2027 dataleaks": {
@@ -45,28 +45,28 @@
     "last": "2026-12-21"
    },
    "qilin": {
-    "posts": 108,
-    "last": "2026-12-26"
+    "posts": 110,
+    "last": "2026-12-27"
    },
    "brain cipher": {
     "posts": 50,
     "last": "2026-12-23"
    },
-   "inc ransom": {
-    "posts": 43,
-    "last": "2026-12-25"
-   },
    "rhysida": {
+    "posts": 45,
+    "last": "2026-12-27"
+   },
+   "inc ransom": {
     "posts": 42,
     "last": "2026-12-25"
+   },
+   "m3rx": {
+    "posts": 36,
+    "last": "2026-12-27"
    },
    "alduin": {
     "posts": 36,
     "last": "2026-12-21"
-   },
-   "m3rx": {
-    "posts": 35,
-    "last": "2026-12-17"
    },
    "booba team": {
     "posts": 33,
@@ -96,11 +96,11 @@
     "posts": 23,
     "last": "2026-12-26"
    },
-   "pear": {
-    "posts": 21,
-    "last": "2026-12-25"
-   },
    "emperador": {
+    "posts": 22,
+    "last": "2026-12-27"
+   },
+   "pear": {
     "posts": 21,
     "last": "2026-12-25"
    },
@@ -155,10 +155,6 @@
    "gorgona": {
     "posts": 14,
     "last": "2026-12-17"
-   },
-   "iah647": {
-    "posts": 13,
-    "last": "2026-12-14"
    },
    "netrunner": {
     "posts": 13,
@@ -248,10 +244,6 @@
     "posts": 9,
     "last": "2026-12-26"
    },
-   "soul": {
-    "posts": 8,
-    "last": "2026-12-18"
-   },
    "anubis": {
     "posts": 8,
     "last": "2026-12-24"
@@ -271,6 +263,10 @@
    "global secret group": {
     "posts": 8,
     "last": "2026-12-23"
+   },
+   "iah647": {
+    "posts": 8,
+    "last": "2026-12-14"
    },
    "mimori": {
     "posts": 8,
@@ -300,6 +296,14 @@
     "posts": 6,
     "last": "2026-12-22"
    },
+   "bravox": {
+    "posts": 6,
+    "last": "2026-12-27"
+   },
+   "soul": {
+    "posts": 6,
+    "last": "2026-12-18"
+   },
    "osiris2026": {
     "posts": 6,
     "last": "2026-12-26"
@@ -312,13 +316,9 @@
     "posts": 6,
     "last": "2026-12-21"
    },
-   "bravox": {
-    "posts": 5,
-    "last": "2026-12-12"
-   },
    "everstake": {
-    "posts": 4,
-    "last": "2026-12-23"
+    "posts": 5,
+    "last": "2026-12-27"
    },
    "black nevas": {
     "posts": 4,
@@ -367,10 +367,6 @@
    "exfs team": {
     "posts": 3,
     "last": "2026-12-26"
-   },
-   "deadlock": {
-    "posts": 2,
-    "last": "2026-12-08"
    },
    "panzer": {
     "posts": 2,
@@ -439,6 +435,10 @@
    "securotrop": {
     "posts": 1,
     "last": "2026-12-04"
+   },
+   "deadlock": {
+    "posts": 1,
+    "last": "2026-12-08"
    },
    "onslaught": {
     "posts": 1,
@@ -660,6 +660,15 @@
    "v": "OSGeo",
    "p": "GeoServer",
    "n": "OSGeo GeoServer Server-Side Request Forgery",
+   "a": "2026-12-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-146670",
+   "v": "Evidian",
+   "p": "Web Access Manager",
+   "n": "evidian web_access_manager Missing Authentication for Critical Functionality",
    "a": "2026-12-23",
    "r": 1,
    "cisa": ""
@@ -1772,15 +1781,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-43472",
-   "v": "lfprojects",
-   "p": "MLflow",
-   "n": "lfprojects MLflow Exposure of Sensitive Information to an Unauthorized Actor",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-42203",
    "v": "LiteLLM",
    "p": "LiteLLM",
@@ -1871,6 +1871,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2023-43472",
+   "v": "lfprojects",
+   "p": "MLflow",
+   "n": "lfprojects MLflow Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2024-9464",
    "v": "Palo Alto Networks",
    "p": "Expedition",
@@ -1925,15 +1934,6 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2020-17526",
-   "v": "Apache",
-   "p": "Airflow",
-   "n": "Apache Airflow Incorrect Session Validation Vulnerability",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-10180",
    "v": "trendnet",
    "p": "tew-432brp",
@@ -1950,6 +1950,15 @@
    "a": "2026-12-16",
    "r": 1,
    "cisa": "2026-12-16"
+  },
+  {
+   "c": "CVE-2020-17526",
+   "v": "Apache",
+   "p": "Airflow",
+   "n": "Apache Airflow Incorrect Session Validation Vulnerability",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-143965",
@@ -2645,15 +2654,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-27584",
-   "v": "linuxfoundation",
-   "p": "dragonfly",
-   "n": "linuxfoundation dragonfly Use of Hard-coded Cryptographic Key",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-147684",
    "v": "LiteLLM",
    "p": "LiteLLM",
@@ -2672,6 +2672,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2023-27584",
+   "v": "linuxfoundation",
+   "p": "dragonfly",
+   "n": "linuxfoundation dragonfly Use of Hard-coded Cryptographic Key",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-142155",
    "v": "codeigniter",
    "p": "codeigniter",
@@ -2685,15 +2694,6 @@
    "v": "Ollama",
    "p": "Ollama",
    "n": "Ollama Ollama Relative Path Traversal",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-100284",
-   "v": "Western Digital",
-   "p": "My Cloud OS 3",
-   "n": "Western Digital my_cloud_os_5 Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -2721,6 +2721,15 @@
    "v": "djangoproject",
    "p": "django",
    "n": "djangoproject django Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-100284",
+   "v": "Western Digital",
+   "p": "My Cloud OS 3",
+   "n": "Western Digital my_cloud_os_5 Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -4067,15 +4076,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-134643",
-   "v": "Webmin",
-   "p": "Webmin",
-   "n": "Webmin Webmin Incorrect Implementation of Authentication Algorithm",
-   "a": "2026-11-26",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-94589",
    "v": "htplugins",
    "p": "Extensions For CF7 (Contact form 7 Database, Conditional Fields and Redirection)",
@@ -4116,6 +4116,15 @@
    "v": "LiteLLM",
    "p": "LiteLLM",
    "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
+   "a": "2026-11-26",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-134643",
+   "v": "Webmin",
+   "p": "Webmin",
+   "n": "Webmin Webmin Incorrect Implementation of Authentication Algorithm",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
@@ -4166,19 +4175,19 @@
    "cisa": "2026-11-27"
   },
   {
-   "c": "CVE-2026-84939",
-   "v": "Apache",
-   "p": "freemarker",
-   "n": "Apache freemarker Relative Path Traversal",
+   "c": "CVE-2026-47884",
+   "v": "VMware",
+   "p": "spring_framework",
+   "n": "VMware spring_framework Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-47884",
-   "v": "VMware",
-   "p": "spring_framework",
-   "n": "VMware spring_framework Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-84939",
+   "v": "Apache",
+   "p": "freemarker",
+   "n": "Apache freemarker Relative Path Traversal",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
