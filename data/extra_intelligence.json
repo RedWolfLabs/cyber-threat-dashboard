@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T19:19:17.197534+00:00",
+ "generatedAt": "2026-12-27T01:41:29.027009+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -20,9 +20,9 @@
  },
  "errors": {},
  "counts": {
-  "ransomware": 105,
-  "vulncheck_kev": 475,
-  "breaches": 18,
+  "ransomware": 110,
+  "vulncheck_kev": 470,
+  "breaches": 17,
   "sec_incidents": 2
  },
  "ransomware": {
@@ -37,7 +37,7 @@
     "last": "2026-12-24"
    },
    "the gentlemen": {
-    "posts": 195,
+    "posts": 193,
     "last": "2026-12-25"
    },
    "2027 dataleaks": {
@@ -84,15 +84,15 @@
     "posts": 28,
     "last": "2026-12-26"
    },
+   "redwire": {
+    "posts": 26,
+    "last": "2026-12-26"
+   },
    "memory hole": {
     "posts": 25,
     "last": "2026-12-25"
    },
    "lockbit5": {
-    "posts": 23,
-    "last": "2026-12-26"
-   },
-   "redwire": {
     "posts": 23,
     "last": "2026-12-26"
    },
@@ -134,7 +134,7 @@
    },
    "whitearmor": {
     "posts": 15,
-    "last": "2026-12-25"
+    "last": "2026-12-26"
    },
    "inception": {
     "posts": 15,
@@ -180,6 +180,10 @@
     "posts": 13,
     "last": "2026-12-25"
    },
+   "exodus": {
+    "posts": 13,
+    "last": "2026-12-26"
+   },
    "hyflock": {
     "posts": 12,
     "last": "2026-12-26"
@@ -224,6 +228,10 @@
     "posts": 10,
     "last": "2026-12-15"
    },
+   "obsoft": {
+    "posts": 10,
+    "last": "2026-12-26"
+   },
    "h4x0r laab": {
     "posts": 10,
     "last": "2026-12-10"
@@ -232,17 +240,9 @@
     "posts": 10,
     "last": "2026-12-26"
    },
-   "anubis": {
-    "posts": 9,
-    "last": "2026-12-24"
-   },
    "kotik": {
     "posts": 9,
     "last": "2026-12-12"
-   },
-   "obsoft": {
-    "posts": 9,
-    "last": "2026-12-26"
    },
    "silentvault": {
     "posts": 9,
@@ -251,6 +251,14 @@
    "soul": {
     "posts": 8,
     "last": "2026-12-18"
+   },
+   "anubis": {
+    "posts": 8,
+    "last": "2026-12-24"
+   },
+   "payload": {
+    "posts": 8,
+    "last": "2026-12-26"
    },
    "payoutsking": {
     "posts": 8,
@@ -280,6 +288,10 @@
     "posts": 7,
     "last": "2026-12-21"
    },
+   "vantacore": {
+    "posts": 7,
+    "last": "2026-12-26"
+   },
    "bravox": {
     "posts": 6,
     "last": "2026-12-12"
@@ -292,24 +304,16 @@
     "posts": 6,
     "last": "2026-12-22"
    },
+   "osiris2026": {
+    "posts": 6,
+    "last": "2026-12-26"
+   },
    "azur group": {
     "posts": 6,
     "last": "2026-12-15"
    },
    "syntax": {
     "posts": 6,
-    "last": "2026-12-21"
-   },
-   "pixelleaks": {
-    "posts": 5,
-    "last": "2026-11-27"
-   },
-   "payload": {
-    "posts": 5,
-    "last": "2026-12-15"
-   },
-   "osiris2026": {
-    "posts": 5,
     "last": "2026-12-21"
    },
    "everstake": {
@@ -332,6 +336,10 @@
     "posts": 4,
     "last": "2026-12-26"
    },
+   "team13": {
+    "posts": 4,
+    "last": "2026-12-26"
+   },
    "termite": {
     "posts": 3,
     "last": "2026-12-17"
@@ -351,6 +359,10 @@
    "shiba": {
     "posts": 3,
     "last": "2026-12-20"
+   },
+   "exfs team": {
+    "posts": 3,
+    "last": "2026-12-26"
    },
    "direwolf": {
     "posts": 2,
@@ -447,6 +459,14 @@
    "blackout": {
     "posts": 1,
     "last": "2026-12-26"
+   },
+   "rx00rx": {
+    "posts": 1,
+    "last": "2026-12-26"
+   },
+   "samurai": {
+    "posts": 1,
+    "last": "2026-12-26"
    }
   }
  },
@@ -515,19 +535,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-154961",
-   "v": "XWiki",
-   "p": "XWiki Platform",
-   "n": "XWiki xwiki Improper Neutralization of Directives in Dynamically Evaluated Code",
+   "c": "CVE-2026-81735",
+   "v": "bytedance",
+   "p": "UI-TARS-desktop",
+   "n": "  Missing Authentication for Critical Functionality",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-81735",
-   "v": "bytedance",
-   "p": "UI-TARS-desktop",
-   "n": "  Missing Authentication for Critical Functionality",
+   "c": "CVE-2026-154961",
+   "v": "XWiki",
+   "p": "XWiki Platform",
+   "n": "XWiki xwiki Improper Neutralization of Directives in Dynamically Evaluated Code",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
@@ -713,19 +733,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-17633",
-   "v": "Langflow",
-   "p": "Langflow",
-   "n": "Langflow Langflow Improper Control of Generation of Code",
+   "c": "CVE-2026-22755",
+   "v": "Vivotek",
+   "p": "FD8365, FD8365v2, FD9165, FD9171, FD9187, FD9189, FD9365, FD9371, FD9381, FD9387, FD9389, FD9391, FE9180, FE9181, FE9191, FE9381, FE9382, FE9391, FE9582, IB9365, IB93587LPR, IB9371, IB9381, IB9387, IB9389, IB939, IP9165, IP9171, IP9172, IP9181, IP9191, IT9389, MA9321, MA9322, MS9321, MS9390, TB9330",
+   "n": "  Improper Neutralization of Special Elements used in a Command",
    "a": "2026-12-23",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-22755",
-   "v": "Vivotek",
-   "p": "FD8365, FD8365v2, FD9165, FD9171, FD9187, FD9189, FD9365, FD9371, FD9381, FD9387, FD9389, FD9391, FE9180, FE9181, FE9191, FE9381, FE9382, FE9391, FE9582, IB9365, IB93587LPR, IB9371, IB9381, IB9387, IB9389, IB939, IP9165, IP9171, IP9172, IP9181, IP9191, IT9389, MA9321, MA9322, MS9321, MS9390, TB9330",
-   "n": "  Improper Neutralization of Special Elements used in a Command",
+   "c": "CVE-2026-17633",
+   "v": "Langflow",
+   "p": "Langflow",
+   "n": "Langflow Langflow Improper Control of Generation of Code",
    "a": "2026-12-23",
    "r": 1,
    "cisa": ""
@@ -1820,15 +1840,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-14094",
-   "v": "Edimax",
-   "p": "br-6478ac_v3_firmware",
-   "n": "Edimax br-6478ac_v3_firmware Improper Neutralization of Special Elements used in a Command",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2025-66516",
    "v": "Apache",
    "p": "tika",
@@ -1842,6 +1853,15 @@
    "v": "openbullet",
    "p": "OpenBullet2",
    "n": "  Improper Control of Generation of Code",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2025-14094",
+   "v": "Edimax",
+   "p": "br-6478ac_v3_firmware",
+   "n": "Edimax br-6478ac_v3_firmware Improper Neutralization of Special Elements used in a Command",
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
@@ -1901,15 +1921,6 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2026-10180",
-   "v": "trendnet",
-   "p": "tew-432brp",
-   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2020-17526",
    "v": "Apache",
    "p": "Airflow",
@@ -1926,6 +1937,15 @@
    "a": "2026-12-16",
    "r": 1,
    "cisa": "2026-12-16"
+  },
+  {
+   "c": "CVE-2026-10180",
+   "v": "trendnet",
+   "p": "tew-432brp",
+   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-143965",
@@ -2729,19 +2749,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-107505",
-   "v": "Apache",
-   "p": "camel",
-   "n": "Apache camel Improper Authentication",
+   "c": "CVE-2026-123135",
+   "v": "langgenius",
+   "p": "dify",
+   "n": "langgenius dify Use of Hard-coded Password",
    "a": "2026-12-08",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-123135",
-   "v": "langgenius",
-   "p": "dify",
-   "n": "langgenius dify Use of Hard-coded Password",
+   "c": "CVE-2026-107505",
+   "v": "Apache",
+   "p": "camel",
+   "n": "Apache camel Improper Authentication",
    "a": "2026-12-08",
    "r": 1,
    "cisa": ""
@@ -3611,15 +3631,6 @@
    "cisa": "2026-12-23"
   },
   {
-   "c": "CVE-2025-32395",
-   "v": "vitejs",
-   "p": "Vite",
-   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2023-47422",
    "v": "Tenda",
    "p": "tx9_firmware",
@@ -3654,6 +3665,15 @@
    "a": "2026-12-01",
    "r": 1,
    "cisa": "2026-12-11"
+  },
+  {
+   "c": "CVE-2025-32395",
+   "v": "vitejs",
+   "p": "Vite",
+   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-7049",
@@ -4142,19 +4162,19 @@
    "cisa": "2026-11-27"
   },
   {
-   "c": "CVE-2026-47884",
-   "v": "VMware",
-   "p": "spring_framework",
-   "n": "VMware spring_framework Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-84939",
+   "v": "Apache",
+   "p": "freemarker",
+   "n": "Apache freemarker Relative Path Traversal",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-84939",
-   "v": "Apache",
-   "p": "freemarker",
-   "n": "Apache freemarker Relative Path Traversal",
+   "c": "CVE-2026-47884",
+   "v": "VMware",
+   "p": "spring_framework",
+   "n": "VMware spring_framework Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
@@ -4187,19 +4207,19 @@
    "cisa": "2026-11-25"
   },
   {
-   "c": "CVE-2026-136536",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Server-Side Request Forgery",
+   "c": "CVE-2026-47892",
+   "v": "VMware",
+   "p": "spring_framework",
+   "n": "VMware spring_framework Incorrect Authorization",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-47892",
-   "v": "VMware",
-   "p": "spring_framework",
-   "n": "VMware spring_framework Incorrect Authorization",
+   "c": "CVE-2026-136536",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Server-Side Request Forgery",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
@@ -4680,51 +4700,6 @@
    "a": "2026-11-22",
    "r": 1,
    "cisa": ""
-  },
-  {
-   "c": "CVE-2023-6019",
-   "v": "ray_project",
-   "p": "ray",
-   "n": "ray_project ray Improper Neutralization of Special Elements used in an OS Command",
-   "a": "2026-11-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-129289",
-   "v": "PHP",
-   "p": "PHP",
-   "n": "PHP PHP Inconsistent Interpretation of HTTP Requests",
-   "a": "2026-11-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2024-28545",
-   "v": "Tenda",
-   "p": "ac18_firmware",
-   "n": "Tenda ac18_firmware Improper Neutralization of Special Elements used in a Command",
-   "a": "2026-11-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2019-17382",
-   "v": "Zabbix",
-   "p": "zabbix",
-   "n": "Zabbix zabbix Authorization Bypass Through User-Controlled Key",
-   "a": "2026-11-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-132165",
-   "v": "Drupal",
-   "p": "Drupal Core",
-   "n": "Drupal Core Remote Code Execution Vulnerability",
-   "a": "2026-11-21",
-   "r": 1,
-   "cisa": "2026-11-24"
   }
  ],
  "breaches": [
@@ -5000,19 +4975,6 @@
     "Employers",
     "Ethnicities",
     "Family members' names"
-   ],
-   "verified": true
-  },
-  {
-   "name": "AfD",
-   "title": "AfD",
-   "domain": "afd.de",
-   "breachDate": "2026-09-09",
-   "addedDate": "2026-10-27",
-   "count": 345439,
-   "data": [
-    "Email addresses",
-    "Email messages"
    ],
    "verified": true
   }
