@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-27T12:54:11.992509+00:00",
+  "generatedAt": "2026-12-27T15:39:15.252054+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "published": "Sun, 27 Dec 2026 10:37:46 -0500",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "published": "Wed, 23 Dec 2026 10:00:10 -0500",
       "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "published": "Wed, 23 Dec 2026 08:54:39 -0500",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
       "cves": []
     },
     {
