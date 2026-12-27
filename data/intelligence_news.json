@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-27T15:39:15.252054+00:00",
+  "generatedAt": "2026-12-27T18:48:08.939392+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Rogers warns of data breach impacting internet and TV customers",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "published": "Wed, 23 Dec 2026 12:40:49 -0500",
       "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "published": "Wed, 23 Dec 2026 10:00:10 -0500",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
       "cves": []
     },
     {
