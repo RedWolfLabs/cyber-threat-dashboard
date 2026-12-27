@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:57:46.765338+00:00",
+  "generatedAt": "2026-12-27T09:44:47.346469+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -123,6 +123,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "published": "Sun, 27 Dec 2026 09:37:43 GMT",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "url": "https://isc.sans.edu/diary/rss/33654",
       "published": "Fri, 25 Dec 2026 10:15:10 GMT",
@@ -191,14 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33636",
       "published": "Fri, 18 Dec 2026 01:04:20 GMT",
       "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s) are flooded with variations of the same message from senior leadership: \"Saw this",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-      "url": "https://isc.sans.edu/diary/rss/33596",
-      "published": "Thu, 17 Dec 2026 11:41:08 GMT",
-      "summary": "&#x5b;This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
       "cves": []
     },
     {
