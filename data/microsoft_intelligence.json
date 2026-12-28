@@ -1,704 +1,704 @@
 {
-  "generatedAt": "2026-12-28T13:35:26.642429+00:00",
+  "generatedAt": "2026-12-28T16:14:13.524967+00:00",
   "items": [
     {
       "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-      "published": "Wed, 23 Dec 2026 08:00:00 -0800",
-      "summary": "Microsoft has corrected an issue that prevented the December 2026 security updates from being offered to Hyper-V systems by updating the update offering metadata. Customers who have already installed the December 2026 security updates do not need to take any further action. Customers who have not yet installed the December 2026 security updates should install them as part of their regular security",
-      "cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
-      "published": "Wed, 23 Dec 2026 08:00:00 -0800",
-      "summary": "Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read,",
-      "cves": [
-        "CVE-2026-126983"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
+      "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-96321"
+        "CVE-2026-122920"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
+      "title": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-105537"
+        "CVE-2026-69918"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
-      "published": "Tue, 22 Dec 2026 00:28:00 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-70127 Windows  Domain Name Service Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141687"
+        "CVE-2026-70127"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
-      "published": "Tue, 22 Dec 2026 00:28:06 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141701"
+        "CVE-2026-70252"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
-      "published": "Tue, 22 Dec 2026 00:28:12 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141714"
+        "CVE-2026-72934"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
-      "published": "Tue, 22 Dec 2026 00:28:19 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141726"
+        "CVE-2026-83650"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
-      "published": "Tue, 22 Dec 2026 00:28:25 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141760"
+        "CVE-2026-84018"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
-      "published": "Tue, 22 Dec 2026 00:28:39 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141774"
+        "CVE-2026-85318"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
-      "published": "Tue, 22 Dec 2026 00:28:46 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-85365 Servicing Stack Updates Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85365",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141782"
+        "CVE-2026-85365"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
-      "published": "Tue, 22 Dec 2026 00:28:32 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-85809 Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85809",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141766"
+        "CVE-2026-85809"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859",
-      "published": "Tue, 22 Dec 2026 00:29:04 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-85814 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85814",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141859"
+        "CVE-2026-85814"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849",
-      "published": "Tue, 22 Dec 2026 00:28:58 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-85829 Windows Wired AutoConfig Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85829",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141849"
+        "CVE-2026-85829"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141843: Use after free in PDF in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843",
-      "published": "Tue, 22 Dec 2026 00:28:52 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-85834 Windows TCP/IP Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85834",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141843"
+        "CVE-2026-85834"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889",
-      "published": "Tue, 22 Dec 2026 00:29:39 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-70167 Windows  Domain Name Service Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70167",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141889"
+        "CVE-2026-70167"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141882: Use after free in Input in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882",
-      "published": "Tue, 22 Dec 2026 00:29:27 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-96921 Windows Message Queuing Queue Manager Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96921",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141882"
+        "CVE-2026-96921"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141881: Use after free in Animation in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881",
-      "published": "Tue, 22 Dec 2026 00:29:21 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-70294 Win32k Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70294",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141881"
+        "CVE-2026-70294"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906",
-      "published": "Tue, 22 Dec 2026 00:30:02 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-69577 Microsoft Azure Attestation service and Device Health Attestation Service Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69577",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141906"
+        "CVE-2026-69577"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141891: Information leak in Input in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891",
-      "published": "Tue, 22 Dec 2026 00:29:46 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-83634 Windows BitLocker Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83634",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141891"
+        "CVE-2026-83634"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879",
-      "published": "Tue, 22 Dec 2026 00:29:16 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-83685 Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83685",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141879"
+        "CVE-2026-83685"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900",
-      "published": "Tue, 22 Dec 2026 00:29:53 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-83895 Windows Win32 Kernel Subsystem Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83895",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141900"
+        "CVE-2026-83895"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872",
-      "published": "Tue, 22 Dec 2026 00:29:10 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-83904 HID Parser Library Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83904",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141872"
+        "CVE-2026-83904"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884",
-      "published": "Tue, 22 Dec 2026 00:29:33 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-88134 Windows Kernel Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88134",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141884"
+        "CVE-2026-88134"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-134401: Improper input validation in Variations in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
-      "published": "Tue, 22 Dec 2026 00:27:53 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-88115 Windows Server for NFS Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88115",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-134401"
+        "CVE-2026-88115"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-70054 Windows NetBIOS Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70054",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141751"
+        "CVE-2026-70054"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141823: Use after free in Accessibility in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-96912 Windows Client License Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96912",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141823"
+        "CVE-2026-96912"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-69675 Windows Network File System Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69675",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141858"
+        "CVE-2026-69675"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-108403 Windows Kernel Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-108403",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141800"
+        "CVE-2026-108403"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-96016 Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96016",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141908"
+        "CVE-2026-96016"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141842: Incorrect authorization in FileSystem in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-111294 Microsoft Office Word Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111294",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141842"
+        "CVE-2026-111294"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-119825 Win32k Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119825",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141702"
+        "CVE-2026-119825"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-119829 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119829",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153237"
+        "CVE-2026-119829"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-62801 Microsoft PowerShell Security Feature Bypass Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62801",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153241"
+        "CVE-2026-62801"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-141762: Incorrect authorization in Input in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "Information published.",
+      "title": "CVE-2026-69368 Windows Overlay Filter Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69368",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-141762"
+        "CVE-2026-69368"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69532 Windows NTFS Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69532",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155242"
+        "CVE-2026-69532"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69470 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69470",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155251"
+        "CVE-2026-69470"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69582 Windows Volume Manager Extension Driver Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69582",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155244"
+        "CVE-2026-69582"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155248"
+        "CVE-2026-69572"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69875 Windows NTFS Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69875",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155247"
+        "CVE-2026-69875"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69896 Windows Error Reporting Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69896",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155250"
+        "CVE-2026-69896"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-70584 Windows Core Messaging Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70584",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155255"
+        "CVE-2026-70584"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-71336 Windows Work Folder Service Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71336",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155252"
+        "CVE-2026-71336"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-71334 Windows NFS Portmapper Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71334",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155257"
+        "CVE-2026-71334"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256",
-      "published": "Tue, 22 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-72982 Windows Netlogon Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72982",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-155256"
+        "CVE-2026-72982"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-72940 Windows Schannel Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72940",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153200"
+        "CVE-2026-72940"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153201"
+        "CVE-2026-56172"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69266 Windows DHCP Server Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69266",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153202"
+        "CVE-2026-69266"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69270 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69270",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153096"
+        "CVE-2026-69270"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69283 Windows CD-ROM Driver Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69283",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153097"
+        "CVE-2026-69283"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69314 Windows Device Association Broker Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69314",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153203"
+        "CVE-2026-69314"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69301 Windows Win32k Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69301",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153204"
+        "CVE-2026-69301"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69331 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69331",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153205"
+        "CVE-2026-69331"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153206: Incorrect authorization in FileSystem in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153206",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69342 Windows DHCP Server Denial of Service Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69342",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153206"
+        "CVE-2026-69342"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153208: Use after free in Fullscreen in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153208",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69372 Windows Network File System Denial of Service Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69372",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153208"
+        "CVE-2026-69372"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153209: Missing authorization in MediaCapture in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153209",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69447 Windows Audio Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69447",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153209"
+        "CVE-2026-69447"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153210: Incorrect authorization in Canvas in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153210",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69591 Windows NTFS Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69591",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153210"
+        "CVE-2026-69591"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153211: Use after free in ViewTransitions in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153211",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69625 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69625",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153211"
+        "CVE-2026-69625"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153212: Uninitialized resource in ServiceWorker in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153212",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69618 Windows SMB Client Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69618",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153212"
+        "CVE-2026-69618"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153213: Improper initialization in Simple in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153213",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69619 Windows exFAT File System Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69619",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153213"
+        "CVE-2026-69619"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153214: Incorrect authorization in Bindings in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153214",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153214"
+        "CVE-2026-69620"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153215: Use after free in Grid in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153215",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69841 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69841",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153215"
+        "CVE-2026-69841"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153216: Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153216",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-70583 Windows Core Messaging Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70583",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153216"
+        "CVE-2026-70583"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153217: Use after free in DOMStorage in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153217",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153217"
+        "CVE-2026-71352"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153218: Non-equivalent data transformation in WebSQL in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153218",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153218"
+        "CVE-2026-69510"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153219: Use after free in Frames in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153219",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153219"
+        "CVE-2026-59127"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153220: Use after free in TabStrip in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153220",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153220"
+        "CVE-2026-61939"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153221: Use after free in Translate in Google Chrome on on Android",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153221",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-62695 Windows Storage Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62695",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153221"
+        "CVE-2026-62695"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153222: Type confusion in Workers in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153222",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153222"
+        "CVE-2026-62688"
       ]
     },
     {
       "source": "Microsoft Security Response Center",
-      "title": "Chromium CVE-2026-153223: Missing authorization in PDF in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153223",
-      "published": "Fri, 18 Dec 2026 08:00:00 -0800",
-      "summary": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+      "title": "CVE-2026-62748 Windows Telephony Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62748",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
-        "CVE-2026-153223"
+        "CVE-2026-62748"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-62783 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62783",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-62783"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787",
+      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-65787"
       ]
     },
     {
