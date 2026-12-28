@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:20:23.055448+00:00",
+ "generatedAt": "2026-12-28T01:51:34.174070+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 111,
-  "vulncheck_kev": 471,
+  "vulncheck_kev": 468,
   "breaches": 17,
   "sec_incidents": 2
  },
@@ -37,8 +37,8 @@
     "last": "2026-12-24"
    },
    "the gentlemen": {
-    "posts": 192,
-    "last": "2026-12-25"
+    "posts": 197,
+    "last": "2026-12-28"
    },
    "2027 dataleaks": {
     "posts": 146,
@@ -57,7 +57,7 @@
     "last": "2026-12-27"
    },
    "inc ransom": {
-    "posts": 42,
+    "posts": 40,
     "last": "2026-12-25"
    },
    "m3rx": {
@@ -156,10 +156,6 @@
     "posts": 14,
     "last": "2026-12-17"
    },
-   "netrunner": {
-    "posts": 13,
-    "last": "2026-12-22"
-   },
    "eclipse": {
     "posts": 13,
     "last": "2026-12-24"
@@ -244,10 +240,6 @@
     "posts": 9,
     "last": "2026-12-26"
    },
-   "anubis": {
-    "posts": 8,
-    "last": "2026-12-24"
-   },
    "payload": {
     "posts": 8,
     "last": "2026-12-26"
@@ -272,6 +264,10 @@
     "posts": 8,
     "last": "2026-12-27"
    },
+   "netrunner": {
+    "posts": 7,
+    "last": "2026-12-22"
+   },
    "the cabal": {
     "posts": 7,
     "last": "2026-12-25"
@@ -279,6 +275,10 @@
    "spirals": {
     "posts": 7,
     "last": "2026-12-23"
+   },
+   "anubis": {
+    "posts": 7,
+    "last": "2026-12-24"
    },
    "endzone": {
     "posts": 7,
@@ -1853,15 +1853,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-14094",
-   "v": "Edimax",
-   "p": "br-6478ac_v3_firmware",
-   "n": "Edimax br-6478ac_v3_firmware Improper Neutralization of Special Elements used in a Command",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-25856",
    "v": "openbullet",
    "p": "OpenBullet2",
@@ -1875,6 +1866,15 @@
    "v": "lfprojects",
    "p": "MLflow",
    "n": "lfprojects MLflow Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2025-14094",
+   "v": "Edimax",
+   "p": "br-6478ac_v3_firmware",
+   "n": "Edimax br-6478ac_v3_firmware Improper Neutralization of Special Elements used in a Command",
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
@@ -1934,15 +1934,6 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2026-10180",
-   "v": "trendnet",
-   "p": "tew-432brp",
-   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-142383",
    "v": "Fortinet",
    "p": "FortiWeb",
@@ -1956,6 +1947,15 @@
    "v": "Apache",
    "p": "Airflow",
    "n": "Apache Airflow Incorrect Session Validation Vulnerability",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-10180",
+   "v": "trendnet",
+   "p": "tew-432brp",
+   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
@@ -2429,15 +2429,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-105519",
-   "v": "Microsoft",
-   "p": "Windows",
-   "n": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "a": "2026-12-10",
-   "r": 1,
-   "cisa": "2026-12-10"
-  },
-  {
    "c": "CVE-2026-145705",
    "v": "Microsoft",
    "p": "Windows",
@@ -2445,6 +2436,15 @@
    "a": "2026-12-10",
    "r": 1,
    "cisa": "2026-12-16"
+  },
+  {
+   "c": "CVE-2026-105519",
+   "v": "Microsoft",
+   "p": "Windows",
+   "n": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "a": "2026-12-10",
+   "r": 1,
+   "cisa": "2026-12-10"
   },
   {
    "c": "CVE-2026-138005",
@@ -3896,19 +3896,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-103849",
-   "v": "Adobe",
-   "p": "commerce",
-   "n": "Adobe commerce Improper Neutralization of Special Elements Used in a Template Engine",
+   "c": "CVE-2026-35906",
+   "v": "T3 Technology",
+   "p": "CPE T625Pro, T6825G",
+   "n": "  Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-11-27",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-35906",
-   "v": "T3 Technology",
-   "p": "CPE T625Pro, T6825G",
-   "n": "  Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2026-103849",
+   "v": "Adobe",
+   "p": "commerce",
+   "n": "Adobe commerce Improper Neutralization of Special Elements Used in a Template Engine",
    "a": "2026-11-27",
    "r": 1,
    "cisa": ""
@@ -4684,33 +4684,6 @@
    "p": "motioneye",
    "n": "motioneye_project motioneye Initialization of a Resource with an Insecure Default",
    "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-134624",
-   "v": "N-able",
-   "p": "MailAssure",
-   "n": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "a": "2026-11-22",
-   "r": 1,
-   "cisa": "2026-11-23"
-  },
-  {
-   "c": "CVE-2022-40127",
-   "v": "Apache",
-   "p": "Airflow",
-   "n": "Apache Airflow Improper Control of Generation of Code",
-   "a": "2026-11-22",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2025-54322",
-   "v": "xspeeder",
-   "p": "sxzos",
-   "n": "xspeeder sxzos Improper Neutralization of Directives in Dynamically Evaluated Code",
-   "a": "2026-11-22",
    "r": 1,
    "cisa": ""
   }
