@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-28T10:05:26.805387+00:00",
+  "generatedAt": "2026-12-28T13:03:32.009247+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "published": "Mon, 28 Dec 2026 07:23:41 -0500",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
       "published": "Wed, 23 Dec 2026 13:33:14 -0500",
       "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "published": "Wed, 23 Dec 2026 12:40:49 -0500",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
       "cves": []
     },
     {
@@ -794,6 +794,14 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "published": "Mon, 28 Dec 2026 12:15:22 +0000",
+      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
       "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
       "published": "Mon, 28 Dec 2026 09:57:23 +0000",
@@ -862,14 +870,6 @@
       "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
       "published": "Thu, 24 Dec 2026 12:19:04 +0000",
       "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "published": "Thu, 24 Dec 2026 08:59:53 +0000",
-      "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -2791,6 +2791,14 @@
     },
     {
       "source": "Securelist",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "published": "Mon, 28 Dec 2026 11:00:16 +0000",
+      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
       "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
       "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
       "published": "Thu, 24 Dec 2026 08:00:08 +0000",
@@ -2859,14 +2867,6 @@
       "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
       "published": "Mon, 14 Dec 2026 10:00:49 +0000",
       "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "How we use ML tools to detect lateral movement",
-      "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
-      "published": "Fri, 11 Dec 2026 10:00:07 +0000",
-      "summary": "Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works.",
       "cves": []
     },
     {
@@ -4036,6 +4036,14 @@
     },
     {
       "source": "The Record",
+      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+      "published": "Mon, 28 Dec 2026 13:00:00 GMT",
+      "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
       "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
       "published": "Thu, 24 Dec 2026 15:00:00 GMT",
@@ -4064,14 +4072,6 @@
       "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
       "published": "Wed, 23 Dec 2026 20:00:00 GMT",
       "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "published": "Wed, 23 Dec 2026 16:30:00 GMT",
-      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
       "cves": []
     },
     {
@@ -4159,7 +4159,23 @@
       "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
       "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
       "published": "Wed, 23 Dec 2026 11:00:00 -0500",
-      "summary": "Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
+      "summary": "The health system, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Congress tees up cybersecurity help for water utilities in 2 major bills",
+      "url": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/",
+      "published": "Wed, 23 Dec 2026 10:47:00 -0500",
+      "summary": "Lawmakers authorized aid that experts say is long overdue &mdash;&nbsp;but the programs still need funding.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
+      "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
+      "published": "Wed, 23 Dec 2026 09:44:00 -0500",
+      "summary": "The incident is the latest in a series of recent attacks hitting insurance and financial services firms.&nbsp;",
       "cves": []
     },
     {
@@ -4216,22 +4232,6 @@
       "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
       "published": "Fri, 18 Dec 2026 10:57:32 -0500",
       "summary": "Regulators are working with the intelligence community and sharing information with banks to bolster cyber resilience plans.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "US government agencies fail to prevent hackers from impersonating them",
-      "url": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
-      "published": "Fri, 18 Dec 2026 09:00:00 -0500",
-      "summary": "Many agencies, including some with national-security roles, aren&rsquo;t consistently using a simple technology that blocks email-spoofing attacks, according to Sen. Ron Wyden.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
-      "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
-      "published": "Thu, 17 Dec 2026 11:44:00 -0500",
-      "summary": "The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.",
       "cves": []
     }
   ],
