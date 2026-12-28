@@ -215,6 +215,7 @@
     "CVSS_CRITICAL:CVE-2026-138351",
     "CVSS_CRITICAL:CVE-2026-138352",
     "CVSS_CRITICAL:CVE-2026-138442",
+    "CVSS_CRITICAL:CVE-2026-138599",
     "CVSS_CRITICAL:CVE-2026-138658",
     "CVSS_CRITICAL:CVE-2026-138659",
     "CVSS_CRITICAL:CVE-2026-138673",
@@ -715,6 +716,7 @@
     "CVSS_CRITICAL:CVE-2026-157089",
     "CVSS_CRITICAL:CVE-2026-157121",
     "CVSS_CRITICAL:CVE-2026-157122",
+    "CVSS_CRITICAL:CVE-2026-157206",
     "CVSS_CRITICAL:CVE-2026-157251",
     "CVSS_CRITICAL:CVE-2026-157252",
     "CVSS_CRITICAL:CVE-2026-157253",
@@ -809,11 +811,21 @@
     "CVSS_CRITICAL:CVE-2026-160414",
     "CVSS_CRITICAL:CVE-2026-160415",
     "CVSS_CRITICAL:CVE-2026-160417",
+    "CVSS_CRITICAL:CVE-2026-160487",
     "CVSS_CRITICAL:CVE-2026-160551",
     "CVSS_CRITICAL:CVE-2026-160555",
     "CVSS_CRITICAL:CVE-2026-160567",
     "CVSS_CRITICAL:CVE-2026-160579",
+    "CVSS_CRITICAL:CVE-2026-160603",
     "CVSS_CRITICAL:CVE-2026-160639",
+    "CVSS_CRITICAL:CVE-2026-160651",
+    "CVSS_CRITICAL:CVE-2026-160657",
+    "CVSS_CRITICAL:CVE-2026-160675",
+    "CVSS_CRITICAL:CVE-2026-160690",
+    "CVSS_CRITICAL:CVE-2026-160691",
+    "CVSS_CRITICAL:CVE-2026-160692",
+    "CVSS_CRITICAL:CVE-2026-160694",
+    "CVSS_CRITICAL:CVE-2026-160697",
     "CVSS_CRITICAL:CVE-2026-16820",
     "CVSS_CRITICAL:CVE-2026-16995",
     "CVSS_CRITICAL:CVE-2026-17205",
@@ -3581,6 +3593,114 @@
     "KEV_ADDED:CVE-2026-97229"
   ],
   "history": [
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-138599",
+      "cve": "CVE-2026-138599",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.8 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-157206",
+      "cve": "CVE-2026-157206",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.3 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160487",
+      "cve": "CVE-2026-160487",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.3 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160603",
+      "cve": "CVE-2026-160603",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 10 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160651",
+      "cve": "CVE-2026-160651",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 10 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160657",
+      "cve": "CVE-2026-160657",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.3 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160675",
+      "cve": "CVE-2026-160675",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.3 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160690",
+      "cve": "CVE-2026-160690",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.4 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160691",
+      "cve": "CVE-2026-160691",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.5 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160692",
+      "cve": "CVE-2026-160692",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160694",
+      "cve": "CVE-2026-160694",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.1 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160697",
+      "cve": "CVE-2026-160697",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.3 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-28T10:23:26.539408+00:00"
+    },
     {
       "key": "CVSS_CRITICAL:CVE-2026-160317",
       "cve": "CVE-2026-160317",
