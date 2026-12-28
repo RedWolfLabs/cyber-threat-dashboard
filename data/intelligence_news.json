@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:53:56.867520+00:00",
+  "generatedAt": "2026-12-28T18:54:27.264896+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -504,6 +504,46 @@
     },
     {
       "source": "The Hacker News",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "published": "Mon, 28 Dec 2026 22:30:39 +0530",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "published": "Mon, 28 Dec 2026 21:57:40 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "published": "Mon, 28 Dec 2026 21:39:24 +0530",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "published": "Mon, 28 Dec 2026 21:34:50 +0530",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "published": "Mon, 28 Dec 2026 21:17:05 +0530",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
       "published": "Mon, 28 Dec 2026 11:16:55 +0530",
@@ -753,46 +793,6 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "published": "Wed, 23 Dec 2026 17:39:21 +0530",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "published": "Wed, 23 Dec 2026 17:13:04 +0530",
-      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "published": "Wed, 23 Dec 2026 17:11:17 +0530",
-      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "published": "Wed, 23 Dec 2026 15:30:46 +0530",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "published": "Wed, 23 Dec 2026 13:51:46 +0530",
-      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
-      "cves": []
-    },
-    {
       "source": "SecurityWeek",
       "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
       "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
@@ -870,6 +870,14 @@
       "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
       "published": "Thu, 24 Dec 2026 12:19:04 +0000",
       "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "published": "Mon, 28 Dec 2026 14:00:00 GMT",
+      "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
       "cves": []
     },
     {
@@ -1142,14 +1150,6 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
       "published": "Tue, 15 Dec 2026 22:23:42 GMT",
       "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "published": "Tue, 15 Dec 2026 22:06:45 GMT",
-      "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
       "cves": []
     },
     {
@@ -2667,10 +2667,10 @@
     },
     {
       "source": "Palo Alto Unit 42",
-      "title": "Abuse with RMMs: The Needle in a Haystack",
+      "title": "Abuse With RMMs: The Needle in a Haystack",
       "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
       "published": "Mon, 28 Dec 2026 15:00:14 +0000",
-      "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse with RMMs: The Needle in a Haystack appeared first on Unit 42 .",
+      "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .",
       "cves": []
     },
     {
@@ -4036,6 +4036,22 @@
     },
     {
       "source": "The Record",
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "published": "Mon, 28 Dec 2026 17:15:00 GMT",
+      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "published": "Mon, 28 Dec 2026 16:45:00 GMT",
+      "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
       "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
       "published": "Mon, 28 Dec 2026 14:45:00 GMT",
@@ -4044,7 +4060,7 @@
     },
     {
       "source": "The Record",
-      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
       "url": "https://therecord.media/krakow-poland-cyberattack-outages",
       "published": "Mon, 28 Dec 2026 13:00:00 GMT",
       "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and access public transportation services.",
@@ -4059,19 +4075,11 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "published": "Thu, 24 Dec 2026 09:30:00 GMT",
-      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "published": "Wed, 23 Dec 2026 21:25:00 GMT",
-      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+      "source": "CyberScoop",
+      "title": "Google is putting crypto-cracking guardrails on Gemini",
+      "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+      "published": "Mon, 28 Dec 2026 16:59:13 +0000",
+      "summary": "Google is restricting how its newest Gemini models can be used against the cryptography that protects most of the internet. The post Google is putting crypto-cracking guardrails on Gemini appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4144,14 +4152,6 @@
       "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
       "published": "Tue, 22 Dec 2026 15:46:05 +0000",
       "summary": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "Beijing is recruiting the engineers behind American AI",
-      "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
-      "published": "Tue, 22 Dec 2026 11:00:00 +0000",
-      "summary": "Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S. companies to look beyond individual employees and scrutinize the backers behind them. The post Beijing is recruiting the engineers behind American AI appeared first on CyberScoop .",
       "cves": []
     },
     {
