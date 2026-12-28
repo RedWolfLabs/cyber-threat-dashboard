@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:20:02.266020+00:00",
+  "generatedAt": "2026-12-28T22:00:36.880821+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -7,12 +7,39 @@
     "epss_min": 0.7
   },
   "sourceCounts": {
-    "kev": 1867,
+    "kev": 1870,
     "nvd": 3786,
-    "epss": 5749
+    "epss": 5446
   },
-  "newAlerts": 26,
+  "newAlerts": 3,
   "history": [
+    {
+      "key": "KEV_ADDED:CVE-2026-139968",
+      "cve": "CVE-2026-139968",
+      "rule": "KEV_ADDED",
+      "severity": "Critical",
+      "detail": "Listed in CISA Known Exploited Vulnerabilities",
+      "source": "CISA KEV",
+      "detectedAt": "2026-12-28T22:00:36.880821+00:00"
+    },
+    {
+      "key": "KEV_ADDED:CVE-2026-152654",
+      "cve": "CVE-2026-152654",
+      "rule": "KEV_ADDED",
+      "severity": "Critical",
+      "detail": "Listed in CISA Known Exploited Vulnerabilities",
+      "source": "CISA KEV",
+      "detectedAt": "2026-12-28T22:00:36.880821+00:00"
+    },
+    {
+      "key": "KEV_ADDED:CVE-2026-155261",
+      "cve": "CVE-2026-155261",
+      "rule": "KEV_ADDED",
+      "severity": "Critical",
+      "detail": "Listed in CISA Known Exploited Vulnerabilities",
+      "source": "CISA KEV",
+      "detectedAt": "2026-12-28T22:00:36.880821+00:00"
+    },
     {
       "key": "CVSS_CRITICAL:CVE-2026-115737",
       "cve": "CVE-2026-115737",
