@@ -13,12 +13,28 @@ def build(source,kind,updated_at):
         ident=r.get('cveID' if kind=='kev' else 'id')
         if not isinstance(ident,str) or not CVE.fullmatch(ident) or ident in seen:raise ValueError('invalid/duplicate CVE')
         seen.add(ident)
-        if kind=='kev':out.append({'cveID':ident})
+        if kind=='kev':
+            record={'cveID':ident}
+            for field in ('vulnerabilityName','vendorProject','product','shortDescription','requiredAction','dueDate','dateAdded','notes'):
+                if isinstance(r.get(field),str) and r[field].strip():record[field]=r[field]
+            if 'shortDescription' in record:record['description']=record['shortDescription']
+            out.append(record)
         else:
             sev=((r.get('cvss') or {}).get('severity') or 'Unscored').upper()
             sev={'UNSCORED':'UNKNOWN'}.get(sev,sev)
             if sev not in ('CRITICAL','HIGH','MEDIUM','LOW','UNKNOWN'):raise ValueError('invalid severity')
-            out.append({'cveId':ident,'severity':sev})
+            record={'cveId':ident,'severity':sev}
+            desc=r.get('description')
+            if isinstance(desc,list):
+                english=next((x.get('value') for x in desc if isinstance(x,dict) and x.get('lang','').lower().startswith('en') and isinstance(x.get('value'),str)),None)
+                desc=english
+            if isinstance(desc,str) and desc.strip():record['description']=desc
+            for field in ('published','lastModified','references'):
+                val=r.get(field)
+                if field=='references' and isinstance(val,list):
+                    record[field]=[x for x in val if isinstance(x,str) and x.startswith('https://') or isinstance(x,dict) and isinstance(x.get('url'),str) and x['url'].startswith('https://')]
+                elif isinstance(val,str) and val.strip():record[field]=val
+            out.append(record)
     return {'source':kind,'updatedAt':updated_at,'scope':'CISA KEV full catalog' if kind=='kev' else 'NVD recently published CVEs, last 7 days','records':out}
 
 def main():
