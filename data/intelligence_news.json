@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-28T13:03:32.009247+00:00",
+  "generatedAt": "2026-12-28T15:53:56.867520+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "published": "Mon, 28 Dec 2026 10:45:22 -0500",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "published": "Mon, 28 Dec 2026 10:23:54 -0500",
+      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "published": "Mon, 28 Dec 2026 09:39:18 -0500",
+      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "published": "Mon, 28 Dec 2026 08:28:56 -0500",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Academic publishing giant Springer Nature hit by cyberattack",
@@ -87,38 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "published": "Thu, 24 Dec 2026 05:50:25 -0500",
       "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "published": "Thu, 24 Dec 2026 04:49:51 -0500",
-      "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "published": "Wed, 23 Dec 2026 15:56:29 -0500",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "published": "Wed, 23 Dec 2026 15:19:22 -0500",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "published": "Wed, 23 Dec 2026 13:33:14 -0500",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
       "cves": []
     },
     {
@@ -2667,6 +2667,14 @@
     },
     {
       "source": "Palo Alto Unit 42",
+      "title": "Abuse with RMMs: The Needle in a Haystack",
+      "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+      "published": "Mon, 28 Dec 2026 15:00:14 +0000",
+      "summary": "Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse with RMMs: The Needle in a Haystack appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
       "title": "2026 Wrapped: Unit 42 Insights Edition",
       "url": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
       "published": "Wed, 23 Dec 2026 23:00:36 +0000",
@@ -2779,14 +2787,6 @@
       "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
       "published": "Tue, 01 Dec 2026 23:00:43 +0000",
       "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
-      "cves": []
-    },
-    {
-      "source": "Palo Alto Unit 42",
-      "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-      "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-      "published": "Tue, 01 Dec 2026 21:45:59 +0000",
-      "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42 .",
       "cves": []
     },
     {
@@ -4036,6 +4036,14 @@
     },
     {
       "source": "The Record",
+      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "published": "Mon, 28 Dec 2026 14:45:00 GMT",
+      "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
       "url": "https://therecord.media/krakow-poland-cyberattack-outages",
       "published": "Mon, 28 Dec 2026 13:00:00 GMT",
@@ -4064,14 +4072,6 @@
       "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
       "published": "Wed, 23 Dec 2026 21:25:00 GMT",
       "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "published": "Wed, 23 Dec 2026 20:00:00 GMT",
-      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
       "cves": []
     },
     {
@@ -4159,23 +4159,7 @@
       "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
       "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
       "published": "Wed, 23 Dec 2026 11:00:00 -0500",
-      "summary": "The health system, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Congress tees up cybersecurity help for water utilities in 2 major bills",
-      "url": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/",
-      "published": "Wed, 23 Dec 2026 10:47:00 -0500",
-      "summary": "Lawmakers authorized aid that experts say is long overdue &mdash;&nbsp;but the programs still need funding.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
-      "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
-      "published": "Wed, 23 Dec 2026 09:44:00 -0500",
-      "summary": "The incident is the latest in a series of recent attacks hitting insurance and financial services firms.&nbsp;",
+      "summary": "Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
       "cves": []
     },
     {
@@ -4232,6 +4216,22 @@
       "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
       "published": "Fri, 18 Dec 2026 10:57:32 -0500",
       "summary": "Regulators are working with the intelligence community and sharing information with banks to bolster cyber resilience plans.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "US government agencies fail to prevent hackers from impersonating them",
+      "url": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
+      "published": "Fri, 18 Dec 2026 09:00:00 -0500",
+      "summary": "Many agencies, including some with national-security roles, aren&rsquo;t consistently using a simple technology that blocks email-spoofing attacks, according to Sen. Ron Wyden.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
+      "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
+      "published": "Thu, 17 Dec 2026 11:44:00 -0500",
+      "summary": "The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.",
       "cves": []
     }
   ],
