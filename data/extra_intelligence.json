@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:46:48.078073+00:00",
+ "generatedAt": "2026-12-28T19:29:58.546942+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,8 +21,8 @@
  "errors": {},
  "counts": {
   "ransomware": 111,
-  "vulncheck_kev": 468,
-  "breaches": 18,
+  "vulncheck_kev": 485,
+  "breaches": 19,
   "sec_incidents": 2
  },
  "ransomware": {
@@ -46,14 +46,14 @@
    },
    "qilin": {
     "posts": 109,
-    "last": "2026-12-27"
+    "last": "2026-12-28"
    },
    "brain cipher": {
     "posts": 50,
     "last": "2026-12-23"
    },
    "rhysida": {
-    "posts": 45,
+    "posts": 42,
     "last": "2026-12-27"
    },
    "inc ransom": {
@@ -132,9 +132,13 @@
     "posts": 17,
     "last": "2026-12-26"
    },
+   "wasp": {
+    "posts": 17,
+    "last": "2026-12-28"
+   },
    "whitearmor": {
-    "posts": 15,
-    "last": "2026-12-26"
+    "posts": 16,
+    "last": "2026-12-28"
    },
    "inception": {
     "posts": 15,
@@ -176,10 +180,6 @@
     "posts": 13,
     "last": "2026-12-26"
    },
-   "hyflock": {
-    "posts": 12,
-    "last": "2026-12-26"
-   },
    "ransomhouse": {
     "posts": 12,
     "last": "2026-12-23"
@@ -200,6 +200,10 @@
     "posts": 11,
     "last": "2026-12-18"
    },
+   "hyflock": {
+    "posts": 11,
+    "last": "2026-12-26"
+   },
    "takahashi": {
     "posts": 11,
     "last": "2026-12-26"
@@ -211,6 +215,10 @@
    "lamashtu": {
     "posts": 11,
     "last": "2026-12-07"
+   },
+   "falcon": {
+    "posts": 10,
+    "last": "2026-12-28"
    },
    "dark project": {
     "posts": 10,
@@ -248,10 +256,6 @@
     "posts": 8,
     "last": "2026-12-21"
    },
-   "falcon": {
-    "posts": 8,
-    "last": "2026-12-25"
-   },
    "global secret group": {
     "posts": 8,
     "last": "2026-12-23"
@@ -271,6 +275,10 @@
    "the cabal": {
     "posts": 7,
     "last": "2026-12-25"
+   },
+   "osiris2026": {
+    "posts": 7,
+    "last": "2026-12-28"
    },
    "spirals": {
     "posts": 7,
@@ -303,10 +311,6 @@
    "soul": {
     "posts": 6,
     "last": "2026-12-18"
-   },
-   "osiris2026": {
-    "posts": 6,
-    "last": "2026-12-26"
    },
    "azur group": {
     "posts": 6,
@@ -416,10 +420,6 @@
     "posts": 2,
     "last": "2026-12-25"
    },
-   "puppeteer": {
-    "posts": 1,
-    "last": "2026-11-28"
-   },
    "beast": {
     "posts": 1,
     "last": "2026-11-29"
@@ -476,6 +476,159 @@
  },
  "vulncheck_kev": [
   {
+   "c": "CVE-2004-2687",
+   "v": "Apple",
+   "p": "xcode",
+   "n": "Distcc Daemon Command Execution Vulnerability",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2024-13645",
+   "v": "tagDiv",
+   "p": "tagDiv Composer",
+   "n": "tagDiv composer Improper Control of Generation of Code",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145723",
+   "v": "Systancia",
+   "p": "CyberElements Gate, CyberElements Cleanroom",
+   "n": "systancia cyberelements_cleanroom Execution with Unnecessary Privileges",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-110355",
+   "v": "pirobase-imperia",
+   "p": "imperia CMS",
+   "n": "  Improper Neutralization of Special Elements Used in a Template Engine",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-155261",
+   "v": "Rocket Software",
+   "p": "Rocket Terminal Emulator",
+   "n": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": "2026-12-28"
+  },
+  {
+   "c": "CVE-2026-158844",
+   "v": "GROWI, Inc.",
+   "p": "GROWI",
+   "n": "weseek growi Missing Authorization",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-129713",
+   "v": "Danfoss",
+   "p": "AK-SM8xxA",
+   "n": "  Stack-based Buffer Overflow",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-6072",
+   "v": "oliverpos",
+   "p": "Oliver POS – A WooCommerce Point of Sale (POS)",
+   "n": "oliverpos oliver_pos Authorization Bypass Through User-Controlled Key",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2025-60247",
+   "v": "Bux",
+   "p": "Bux Woocommerce",
+   "n": "bux bux_woocommerce Missing Authorization",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2025-39470",
+   "v": "ThimPress",
+   "p": "Ivy School",
+   "n": "ThimPress ivy_school Path Traversal: '.../...//'",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2024-9636",
+   "v": "pickplugins",
+   "p": "Post Grid and Gutenberg Blocks – ComboBlocks",
+   "n": "pickplugins comboblocks Improper Privilege Management",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145722",
+   "v": "Systancia",
+   "p": "CyberElements Gate, CyberElements Cleanroom",
+   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-120119",
+   "v": "realmag777",
+   "p": "HUSKY – Products Filter for WooCommerce Professional. MCP is onboard",
+   "n": "pluginus husky_-_products_filter_professional_for_woocommerce Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2025-39473",
+   "v": "WebGeniusLab",
+   "p": "Seofy Core",
+   "n": "webgeniuslab seofy_core Improper Limitation of a Pathname to a Restricted Directory",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-114612",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Improper Privilege Management",
+   "a": "2026-12-27",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-136177",
+   "v": "RayLabsHQ",
+   "p": "gitea-mirror",
+   "n": "  Server-Side Request Forgery",
+   "a": "2026-12-27",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-156050",
+   "v": "wwbn",
+   "p": "avideo",
+   "n": "wwbn avideo Authorization Bypass Through User-Controlled Key",
+   "a": "2026-12-27",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-80428",
    "v": "ilias",
    "p": "ilias",
@@ -512,19 +665,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-115511",
-   "v": "sc0ttkclark",
-   "p": "Pods – Custom Content Types and Fields",
-   "n": "podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
+   "c": "CVE-2026-94182",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Weak Authentication",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-94182",
-   "v": "PaperCut",
-   "p": "PaperCut NG/MF",
-   "n": "  Weak Authentication",
+   "c": "CVE-2026-115511",
+   "v": "sc0ttkclark",
+   "p": "Pods – Custom Content Types and Fields",
+   "n": "podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
@@ -603,12 +756,12 @@
   },
   {
    "c": "CVE-2026-139968",
-   "v": "Six Apart Ltd.",
+   "v": "Six Apart",
    "p": "Movable Type",
-   "n": "sixapart movable_type Improper Control of Generation of Code",
+   "n": "Six Apart Movable Type Code Injection Vulnerability",
    "a": "2026-12-24",
    "r": 1,
-   "cisa": ""
+   "cisa": "2026-12-28"
   },
   {
    "c": "CVE-2026-137989",
@@ -818,19 +971,19 @@
    "cisa": "2026-12-23"
   },
   {
-   "c": "CVE-2026-150101",
+   "c": "CVE-2026-151466",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-151466",
+   "c": "CVE-2026-150101",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -1475,15 +1628,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-152654",
-   "v": "SonicWall",
-   "p": "SMA1000",
-   "n": "  Authentication Bypass Using an Alternate Path or Channel",
-   "a": "2026-12-17",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-98432",
    "v": "Linux",
    "p": "Kernel",
@@ -1500,6 +1644,15 @@
    "a": "2026-12-17",
    "r": 1,
    "cisa": ""
+  },
+  {
+   "c": "CVE-2026-152654",
+   "v": "SonicWall",
+   "p": "SMA1000 Appliances",
+   "n": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "a": "2026-12-17",
+   "r": 1,
+   "cisa": "2026-12-28"
   },
   {
    "c": "CVE-2026-135648",
@@ -1943,19 +2096,19 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2020-17526",
-   "v": "Apache",
-   "p": "Airflow",
-   "n": "Apache Airflow Incorrect Session Validation Vulnerability",
+   "c": "CVE-2026-10180",
+   "v": "trendnet",
+   "p": "tew-432brp",
+   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-10180",
-   "v": "trendnet",
-   "p": "tew-432brp",
-   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "c": "CVE-2020-17526",
+   "v": "Apache",
+   "p": "Airflow",
+   "n": "Apache Airflow Incorrect Session Validation Vulnerability",
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
@@ -2654,15 +2807,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147684",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2023-27584",
    "v": "linuxfoundation",
    "p": "dragonfly",
@@ -2676,6 +2820,15 @@
    "v": "LiteLLM",
    "p": "LiteLLM",
    "n": "LiteLLM LiteLLM External Control of File Name or Path",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-147684",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -3671,15 +3824,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-32395",
-   "v": "vitejs",
-   "p": "Vite",
-   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-140097",
    "v": "Vite",
    "p": "Vite",
@@ -3687,6 +3831,15 @@
    "a": "2026-12-01",
    "r": 1,
    "cisa": "2026-12-11"
+  },
+  {
+   "c": "CVE-2025-32395",
+   "v": "vitejs",
+   "p": "Vite",
+   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-7049",
@@ -4112,19 +4265,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-134643",
-   "v": "Webmin",
-   "p": "Webmin",
-   "n": "Webmin Webmin Incorrect Implementation of Authentication Algorithm",
+   "c": "CVE-2026-136535",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-136535",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2026-134643",
+   "v": "Webmin",
+   "p": "Webmin",
+   "n": "Webmin Webmin Incorrect Implementation of Authentication Algorithm",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
@@ -4220,19 +4373,19 @@
    "cisa": "2026-11-25"
   },
   {
-   "c": "CVE-2026-47892",
-   "v": "VMware",
-   "p": "spring_framework",
-   "n": "VMware spring_framework Incorrect Authorization",
+   "c": "CVE-2026-136536",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Server-Side Request Forgery",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-136536",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Server-Side Request Forgery",
+   "c": "CVE-2026-47892",
+   "v": "VMware",
+   "p": "spring_framework",
+   "n": "VMware spring_framework Incorrect Authorization",
    "a": "2026-11-25",
    "r": 1,
    "cisa": ""
@@ -4535,24 +4688,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-110662",
-   "v": "mxchat",
-   "p": "MxChat – AI Chatbot & Content Generation for WordPress",
-   "n": "mxchat mxchat Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-109997",
-   "v": "kstover",
-   "p": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
-   "n": "ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-11-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-110899",
    "v": "Kevin Stover",
    "p": "Ninja Forms",
@@ -4566,6 +4701,24 @@
    "v": "amentotechpvtltd",
    "p": "One to one user Chat by WPGuppy",
    "n": "amentotechprivatelimited wpguppy Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-110662",
+   "v": "mxchat",
+   "p": "MxChat – AI Chatbot & Content Generation for WordPress",
+   "n": "mxchat mxchat Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-11-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-109997",
+   "v": "kstover",
+   "p": "Ninja Forms – Contact Form Builder with Calculators, Quizzes, Signatures & AI Form Builder",
+   "n": "ninjaforms ninja_forms Improper Neutralization of Input During Web Page Generation",
    "a": "2026-11-23",
    "r": 1,
    "cisa": ""
@@ -4689,6 +4842,23 @@
   }
  ],
  "breaches": [
+  {
+   "name": "LeakedCx",
+   "title": "Leaked.cx",
+   "domain": "leaked.cx",
+   "breachDate": "2026-12-27",
+   "addedDate": "2026-12-28",
+   "count": 327296,
+   "data": [
+    "Email addresses",
+    "Geographic locations",
+    "IP addresses",
+    "Passwords",
+    "Private messages",
+    "Usernames"
+   ],
+   "verified": true
+  },
   {
    "name": "MR",
    "title": "Mouvement Réformateur",
