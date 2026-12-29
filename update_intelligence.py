@@ -41,14 +41,16 @@ FEEDS={
  'Ivanti Security Advisories':'https://www.ivanti.com/blog/topics/security-advisory/rss',
  # PROBE sector feeds
  'Health-ISAC':'https://health-isac.org/feed/',
- 'Health-ISAC Threat Bulletins':'https://health-isac.org/tag/threat-bulletin/feed/',
- 'H-ISAC Threat Intelligence':'https://h-isac.org/category/threat-intelligence/feed/',
  'HIPAA Journal':'https://www.hipaajournal.com/feed/',
- 'Dragos':'https://www.dragos.com/blog/feed/',
- 'Dragos insights':'https://www.dragos.com/insights/index.rss',
- 'Claroty Team82':'https://claroty.com/team82/research/rss.xml',
- 'Nozomi Networks Labs':'https://www.nozominetworks.com/blog/rss.xml',
- 'SANS ICS':'https://www.sans.org/blog/feed/',
+ 'Dragos A':'https://www.dragos.com/blog/index.rss',
+ 'Dragos B':'https://www.dragos.com/blog.rss',
+ 'Dragos C':'https://www.dragos.com/insights.rss',
+ 'Industrial Cyber':'https://industrialcyber.co/feed/',
+ 'SecurityWeek ICS/OT':'https://www.securityweek.com/category/ics-ot/feed/',
+ 'MFG-ISAC':'https://www.mfgisac.org/feed/',
+ 'Claroty B':'https://claroty.com/team82/feed',
+ 'Nozomi B':'https://www.nozominetworks.com/rss.xml',
+ 'SANS ICS B':'https://www.sans.org/blog/rss/',
 }
 # CISA publishes ICS advisories in the same feed: label them so readers can filter them
 def relabel(item):
