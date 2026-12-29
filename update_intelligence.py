@@ -45,6 +45,25 @@ FEEDS={
  'Dragos':'https://www.dragos.com/blog.rss',
  'Industrial Cyber':'https://industrialcyber.co/feed/',
  'SecurityWeek ICS/OT':'https://www.securityweek.com/category/ics-ot/feed/',
+ # PROBE round 3
+ 'P BankInfoSecurity':'https://www.bankinfosecurity.com/rss-feeds',
+ 'P BankInfoSecurity 2':'https://www.bankinfosecurity.com/rss/feed',
+ 'P Banking Dive':'https://www.bankingdive.com/feeds/news/',
+ 'P Banking Dive cyber':'https://www.bankingdive.com/feeds/topic/cybersecurity/',
+ 'P American Banker cyber':'https://www.americanbanker.com/feed?rss=true',
+ 'P FinCEN':'https://www.fincen.gov/news-room/rss.xml',
+ 'P MS-ISAC advisories':'https://www.cisecurity.org/feed/advisories',
+ 'P K12 SIX':'https://www.k12six.org/news?format=rss',
+ 'P StateScoop cyber':'https://statescoop.com/category/cybersecurity/feed/',
+ 'P EdScoop cyber':'https://edscoop.com/category/cybersecurity/feed/',
+ 'P GovTech security':'https://www.govtech.com/security/rss',
+ 'P EDUCAUSE':'https://er.educause.edu/rss',
+ 'P MSSP Alert':'https://www.msspalert.com/feed',
+ 'P ChannelE2E':'https://www.channele2e.com/feed',
+ 'P Huntress':'https://www.huntress.com/blog/rss.xml',
+ 'P ABA Journal cyber':'https://www.abajournal.com/topic/cybersecurity/feed',
+ 'P Law.com cyber':'https://www.law.com/legaltechnews/rss/',
+ 'P Accounting Today tech':'https://www.accountingtoday.com/feed?rss=true',
 }
 SECTOR={'Health-ISAC':'healthcare','HIPAA Journal':'healthcare','Dragos':'manufacturing','Industrial Cyber':'manufacturing','SecurityWeek ICS/OT':'manufacturing','CISA ICS Advisories':'manufacturing'}
 # CISA publishes ICS advisories in the same feed: label them so readers can filter them
