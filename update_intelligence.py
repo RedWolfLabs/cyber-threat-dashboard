@@ -39,22 +39,19 @@ FEEDS={
  'Cisco Security Advisories':'https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml',
  'Palo Alto Networks Security Advisories':'https://security.paloaltonetworks.com/rss.xml',
  'Ivanti Security Advisories':'https://www.ivanti.com/blog/topics/security-advisory/rss',
- # PROBE sector feeds
+ # Added Dec 2026: sector feeds. Items carry a sector, so the app can bring them forward for clients in that sector.
  'Health-ISAC':'https://health-isac.org/feed/',
  'HIPAA Journal':'https://www.hipaajournal.com/feed/',
- 'Dragos A':'https://www.dragos.com/blog/index.rss',
- 'Dragos B':'https://www.dragos.com/blog.rss',
- 'Dragos C':'https://www.dragos.com/insights.rss',
+ 'Dragos':'https://www.dragos.com/blog.rss',
  'Industrial Cyber':'https://industrialcyber.co/feed/',
  'SecurityWeek ICS/OT':'https://www.securityweek.com/category/ics-ot/feed/',
- 'MFG-ISAC':'https://www.mfgisac.org/feed/',
- 'Claroty B':'https://claroty.com/team82/feed',
- 'Nozomi B':'https://www.nozominetworks.com/rss.xml',
- 'SANS ICS B':'https://www.sans.org/blog/rss/',
 }
+SECTOR={'Health-ISAC':'healthcare','HIPAA Journal':'healthcare','Dragos':'manufacturing','Industrial Cyber':'manufacturing','SecurityWeek ICS/OT':'manufacturing','CISA ICS Advisories':'manufacturing'}
 # CISA publishes ICS advisories in the same feed: label them so readers can filter them
 def relabel(item):
+ if item['source']=='CISA Advisories' and re.search(r'/ics-medical-advisories/',item['url']):item['source']='CISA ICS Advisories';item['sector']='healthcare';return item
  if item['source']=='CISA Advisories' and re.search(r'/ics(-medical)?-advisories/',item['url']):item['source']='CISA ICS Advisories'
+ if item['source'] in SECTOR:item['sector']=SECTOR[item['source']]
  return item
 HEADERS={'User-Agent':'Mozilla/5.0 (compatible; RedWolfLabs/4.1; public-feed-reader)','Accept':'application/rss+xml,application/atom+xml,application/xml,text/xml,*/*'}
 def fetch(url):
