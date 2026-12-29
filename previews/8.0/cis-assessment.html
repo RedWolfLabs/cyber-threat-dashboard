@@ -57,18 +57,19 @@ function keysFor(v){
  const scenarios=found;
  return [...new Set(scenarios.flatMap(k=>mappingRules[k].keys))];
 }
+let mapSource='kev',mapPage=0;
 function render(safeguard){
  out.replaceChildren();
  const available=Object.entries(feeds).filter(([,rows])=>Array.isArray(rows));
  if(!available.length){status.textContent='Unavailable: no valid KEV or NVD snapshot loaded. '+Object.entries(errors).map(([k,v])=>k.toUpperCase()+': '+v).join(' · ');return;}
  const found=[];
- for(const [source,rows] of available){for(const v of rows){
+ for(const [source,rows] of available.filter(([source])=>source===mapSource)){for(const v of rows){
  const matches=keysFor(v).filter(k=>mappingCatalog[k]?.safeguards.includes(safeguard));
  if(matches.length)found.push({...v,reason:[...new Set(matches.map(k=>mappingCatalog[k].reason))].join(' ')});
  }}
  const counts=available.map(([source,rows])=>source.toUpperCase()+' '+rows.length+' records');
  status.textContent='Scanned '+counts.join(' and ')+'. '+mapSource.toUpperCase()+' safeguard '+safeguard+': '+found.length+' keyword-based suggestions (not verified mappings). '+Object.entries(errors).filter(([k])=>!feeds[k]).map(([k,v])=>k.toUpperCase()+' unavailable: '+v).join(' ');
- if(!found.length){const p=document.createElement('p');p.className='maphint';p.textContent='No suggested mappings in the available snapshots. This does not establish that the safeguard is unrelated to threats.';out.append(p);return;}
+ if(!found.length){document.getElementById('mapcount').textContent='Page 1 of 1';document.getElementById('prevmap').disabled=true;document.getElementById('nextmap').disabled=true;const p=document.createElement('p');p.className='maphint';p.textContent='No suggested mappings in the available snapshots. This does not establish that the safeguard is unrelated to threats.';out.append(p);return;}
  const pages=Math.max(1,Math.ceil(found.length/15));mapPage=Math.min(mapPage,pages-1);document.getElementById('mapcount').textContent='Page '+(mapPage+1)+' of '+pages;document.getElementById('prevmap').disabled=mapPage===0;document.getElementById('nextmap').disabled=mapPage>=pages-1;
    for(const v of found.slice(mapPage*15,(mapPage+1)*15)){
  const row=document.createElement('div');row.className='maprow';
@@ -80,7 +81,10 @@ function render(safeguard){
  }
  
 }
-window.redwolfRenderThreatMapping=render;
+document.getElementById('mapsource').addEventListener('change',e=>{mapSource=e.target.value;mapPage=0;render(window.redwolfSelectedSafeguard||'7.1')});
+document.getElementById('prevmap').addEventListener('click',()=>{mapPage=Math.max(0,mapPage-1);render(window.redwolfSelectedSafeguard||'7.1')});
+document.getElementById('nextmap').addEventListener('click',()=>{mapPage++;render(window.redwolfSelectedSafeguard||'7.1')});
+window.redwolfRenderThreatMapping=id=>{mapPage=0;render(id)};
 async function refresh(){
  status.textContent='Loading saved public intelligence snapshots…';
  await Promise.all(['kev','nvd'].map(async source=>{
