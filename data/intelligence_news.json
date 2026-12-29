@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-29T07:23:35.113972+00:00",
+  "generatedAt": "2026-12-29T09:56:22.859394+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "published": "Tue, 29 Dec 2026 04:16:32 -0500",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "published": "Tue, 29 Dec 2026 03:14:58 -0500",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Japan suspends some online services after My Number Portal breach",
@@ -103,22 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "published": "Sat, 26 Dec 2026 09:31:40 -0500",
       "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "published": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "published": "Thu, 24 Dec 2026 15:35:45 -0500",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
       "cves": []
     },
     {
@@ -508,6 +508,16 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "published": "Tue, 29 Dec 2026 13:20:25 +0530",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+      "cves": [
+        "CVE-2026-81735"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
       "published": "Tue, 29 Dec 2026 09:48:04 +0530",
@@ -564,7 +574,7 @@
     },
     {
       "source": "The Hacker News",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "published": "Mon, 28 Dec 2026 22:30:39 +0530",
       "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
@@ -575,7 +585,7 @@
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "published": "Mon, 28 Dec 2026 21:57:40 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
       "cves": []
     },
     {
@@ -785,14 +795,20 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "published": "Thu, 24 Dec 2026 11:18:28 +0530",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
-      "cves": [
-        "CVE-2026-156441"
-      ]
+      "source": "SecurityWeek",
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "published": "Tue, 29 Dec 2026 08:42:00 +0000",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "published": "Tue, 29 Dec 2026 08:22:46 +0000",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+      "cves": []
     },
     {
       "source": "SecurityWeek",
@@ -856,22 +872,6 @@
       "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
       "published": "Thu, 24 Dec 2026 12:34:14 +0000",
       "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-      "published": "Thu, 24 Dec 2026 12:25:47 +0000",
-      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "published": "Thu, 24 Dec 2026 12:19:04 +0000",
-      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -3323,14 +3323,6 @@
     },
     {
       "source": "UK NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-      "published": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "cves": []
-    },
-    {
-      "source": "UK NCSC",
       "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "published": "Wed, 02 Dec 2026 12:00:00 +0000",
@@ -3339,10 +3331,10 @@
     },
     {
       "source": "UK NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
       "cves": []
     },
     {
@@ -3355,10 +3347,10 @@
     },
     {
       "source": "UK NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
       "cves": []
     },
     {
@@ -3367,6 +3359,14 @@
       "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "published": "Tue, 24 Nov 2026 12:00:00 +0000",
       "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "cves": []
     },
     {
