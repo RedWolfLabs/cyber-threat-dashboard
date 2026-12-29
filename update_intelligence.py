@@ -39,6 +39,16 @@ FEEDS={
  'Cisco Security Advisories':'https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml',
  'Palo Alto Networks Security Advisories':'https://security.paloaltonetworks.com/rss.xml',
  'Ivanti Security Advisories':'https://www.ivanti.com/blog/topics/security-advisory/rss',
+ # PROBE sector feeds
+ 'Health-ISAC':'https://health-isac.org/feed/',
+ 'Health-ISAC Threat Bulletins':'https://health-isac.org/tag/threat-bulletin/feed/',
+ 'H-ISAC Threat Intelligence':'https://h-isac.org/category/threat-intelligence/feed/',
+ 'HIPAA Journal':'https://www.hipaajournal.com/feed/',
+ 'Dragos':'https://www.dragos.com/blog/feed/',
+ 'Dragos insights':'https://www.dragos.com/insights/index.rss',
+ 'Claroty Team82':'https://claroty.com/team82/research/rss.xml',
+ 'Nozomi Networks Labs':'https://www.nozominetworks.com/blog/rss.xml',
+ 'SANS ICS':'https://www.sans.org/blog/feed/',
 }
 # CISA publishes ICS advisories in the same feed: label them so readers can filter them
 def relabel(item):
