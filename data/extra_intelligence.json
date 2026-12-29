@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:43:31.465235+00:00",
+ "generatedAt": "2026-12-29T19:32:47.932455+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,9 +21,9 @@
  "errors": {},
  "counts": {
   "ransomware": 111,
-  "vulncheck_kev": 473,
+  "vulncheck_kev": 490,
   "breaches": 19,
-  "sec_incidents": 2
+  "sec_incidents": 3
  },
  "ransomware": {
   "days": 30,
@@ -52,13 +52,21 @@
     "posts": 51,
     "last": "2026-12-28"
    },
+   "inc ransom": {
+    "posts": 41,
+    "last": "2026-12-28"
+   },
    "rhysida": {
     "posts": 41,
     "last": "2026-12-29"
    },
-   "inc ransom": {
-    "posts": 41,
-    "last": "2026-12-28"
+   "booba team": {
+    "posts": 39,
+    "last": "2026-12-29"
+   },
+   "alduin": {
+    "posts": 37,
+    "last": "2026-12-29"
    },
    "play": {
     "posts": 36,
@@ -67,14 +75,6 @@
    "m3rx": {
     "posts": 36,
     "last": "2026-12-27"
-   },
-   "alduin": {
-    "posts": 36,
-    "last": "2026-12-21"
-   },
-   "booba team": {
-    "posts": 33,
-    "last": "2026-12-24"
    },
    "vortex": {
     "posts": 31,
@@ -160,10 +160,6 @@
     "posts": 14,
     "last": "2026-12-17"
    },
-   "eclipse": {
-    "posts": 13,
-    "last": "2026-12-24"
-   },
    "aurora": {
     "posts": 13,
     "last": "2026-12-23"
@@ -183,6 +179,10 @@
    "hyflock": {
     "posts": 12,
     "last": "2026-12-28"
+   },
+   "eclipse": {
+    "posts": 12,
+    "last": "2026-12-24"
    },
    "ransomhouse": {
     "posts": 12,
@@ -328,6 +328,10 @@
     "posts": 4,
     "last": "2026-12-26"
    },
+   "shiba": {
+    "posts": 4,
+    "last": "2026-12-29"
+   },
    "climax": {
     "posts": 4,
     "last": "2026-12-26"
@@ -363,10 +367,6 @@
    "majinahanashi": {
     "posts": 3,
     "last": "2026-12-12"
-   },
-   "shiba": {
-    "posts": 3,
-    "last": "2026-12-20"
    },
    "exfs team": {
     "posts": 3,
@@ -494,6 +494,51 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-137121",
+   "v": "techlabpro1",
+   "p": "Testimonial – Testimonial Slider and Showcase Plugin",
+   "n": "radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-139821",
+   "v": "Public Knowledge Project",
+   "p": "Open Preprint Systems",
+   "n": "public_knowledge_project open_journal_systems Incorrect Privilege Assignment",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-156569",
+   "v": "Webmin",
+   "p": "Webmin",
+   "n": "Webmin Webmin Improper Authentication",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-144079",
+   "v": "Mamunur Rashid",
+   "p": "Testimonial Slider",
+   "n": "radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-160620",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "PaperCut papercut_ng Improper Handling of Unicode Encoding",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-117614",
    "v": "Jenkins",
    "p": "Jenkins",
@@ -501,6 +546,60 @@
    "a": "2026-12-29",
    "r": 1,
    "cisa": ""
+  },
+  {
+   "c": "CVE-2026-118058",
+   "v": "techlabpro1",
+   "p": "Testimonial – Testimonial Slider and Showcase Plugin",
+   "n": "radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-160619",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Deserialization of Untrusted Data",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-160621",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Insecure Default Variable Initialization",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-150054",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Predictable from Observable State",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-113491",
+   "v": "AyeCode",
+   "p": "GeoDirectory",
+   "n": "AyeCode GeoDirectory Improper Limitation of a Pathname to a Restricted Directory",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2020-15175",
+   "v": "GLPI Project / Teclib",
+   "p": "GLPI",
+   "n": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": "2026-12-29"
   },
   {
    "c": "CVE-2026-6460",
@@ -519,6 +618,42 @@
    "a": "2026-12-29",
    "r": 1,
    "cisa": ""
+  },
+  {
+   "c": "CVE-2026-160616",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Insufficient Granularity of Access Control",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-160617",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Incomplete List of Disallowed Inputs",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-160618",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  External Control of File Name or Path",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-52728",
+   "v": "pluginsGLPI",
+   "p": "GenericObject",
+   "n": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": "2026-12-29"
   },
   {
    "c": "CVE-2004-2687",
@@ -584,15 +719,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-129713",
-   "v": "Danfoss",
-   "p": "AK-SM8xxA",
-   "n": "  Stack-based Buffer Overflow",
-   "a": "2026-12-28",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-6072",
    "v": "oliverpos",
    "p": "Oliver POS – A WooCommerce Point of Sale (POS)",
@@ -629,10 +755,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145722",
-   "v": "Systancia",
-   "p": "CyberElements Gate, CyberElements Cleanroom",
-   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
+   "c": "CVE-2026-129713",
+   "v": "Danfoss",
+   "p": "AK-SM8xxA",
+   "n": "  Stack-based Buffer Overflow",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -642,6 +768,15 @@
    "v": "Halo Service Solutions",
    "p": "HaloPSA",
    "n": "  Authentication Bypass Using an Alternate Path or Channel",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145722",
+   "v": "Systancia",
+   "p": "CyberElements Gate, CyberElements Cleanroom",
+   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -674,28 +809,46 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-149358",
-   "v": "",
-   "p": "",
-   "n": "",
+   "c": "CVE-2026-111094",
+   "v": "JetBrains",
+   "p": "TeamCity",
+   "n": "JetBrains TeamCity Deserialization of Untrusted Data",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-111058",
+   "v": "mljar",
+   "p": "Mercury",
+   "n": "  Missing Authorization",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
   },
   {
    "c": "CVE-2026-161211",
-   "v": "validator",
-   "p": "validator",
-   "n": "  External Control of File Name or Path",
+   "v": "Validator",
+   "p": "Nu.Validator",
+   "n": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
    "a": "2026-12-28",
    "r": 1,
-   "cisa": ""
+   "cisa": "2026-12-29"
   },
   {
-   "c": "CVE-2026-111094",
-   "v": "JetBrains",
-   "p": "TeamCity",
-   "n": "JetBrains TeamCity Deserialization of Untrusted Data",
+   "c": "CVE-2026-149358",
+   "v": "CAREL",
+   "p": "boss Supervisors",
+   "n": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": "2026-12-29"
+  },
+  {
+   "c": "CVE-2026-160795",
+   "v": "Alinto, mailcow",
+   "p": "SOGo, SOPE, mailcow-dockerized",
+   "n": "alinto sogo Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -782,19 +935,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-94182",
-   "v": "PaperCut",
-   "p": "PaperCut NG/MF",
-   "n": "  Weak Authentication",
+   "c": "CVE-2026-115511",
+   "v": "sc0ttkclark",
+   "p": "Pods – Custom Content Types and Fields",
+   "n": "podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-115511",
-   "v": "sc0ttkclark",
-   "p": "Pods – Custom Content Types and Fields",
-   "n": "podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
+   "c": "CVE-2026-94182",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Weak Authentication",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
@@ -1097,19 +1250,19 @@
    "cisa": "2026-12-28"
   },
   {
-   "c": "CVE-2026-151466",
+   "c": "CVE-2026-150101",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-150101",
+   "c": "CVE-2026-151466",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -1143,9 +1296,9 @@
   },
   {
    "c": "CVE-2026-120710",
-   "v": "",
-   "p": "",
-   "n": "",
+   "v": "Open Source Geospatial Foundation (OSGeo)",
+   "p": "GeoWebCache",
+   "n": "GeoWebCache FileRasterFilter ZIP Update Arbitrary File Write Vulnerability",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -1763,7 +1916,7 @@
    "cisa": "2026-12-28"
   },
   {
-   "c": "CVE-2026-43499",
+   "c": "CVE-2026-98432",
    "v": "Linux",
    "p": "Kernel",
    "n": "Linux Kernel Use After Free",
@@ -1772,7 +1925,7 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-98432",
+   "c": "CVE-2026-43499",
    "v": "Linux",
    "p": "Kernel",
    "n": "Linux Kernel Use After Free",
@@ -3950,15 +4103,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-32395",
-   "v": "vitejs",
-   "p": "Vite",
-   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-140097",
    "v": "Vite",
    "p": "Vite",
@@ -3966,6 +4110,15 @@
    "a": "2026-12-01",
    "r": 1,
    "cisa": "2026-12-11"
+  },
+  {
+   "c": "CVE-2025-32395",
+   "v": "vitejs",
+   "p": "Vite",
+   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-7049",
@@ -5045,6 +5198,12 @@
   }
  ],
  "sec_incidents": [
+  {
+   "company": "Alphabet Inc. (GOOG, GOOGL, GOOGM, GOOGN)",
+   "filed": "2026-12-29",
+   "form": "8-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+  },
   {
    "company": "INTERNATIONAL BANCSHARES CORP (IBOC)",
    "filed": "2026-12-08",
