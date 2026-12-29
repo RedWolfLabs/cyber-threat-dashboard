@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-28T21:44:08.654861+00:00",
+  "generatedAt": "2026-12-29T01:52:43.308958+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "published": "Mon, 28 Dec 2026 17:51:08 -0500",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Blackboard confirms security breach behind global LMS outage",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "published": "Thu, 24 Dec 2026 15:35:45 -0500",
       "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "published": "Thu, 24 Dec 2026 09:00:43 -0500",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
       "cves": []
     },
     {
@@ -878,6 +878,14 @@
     },
     {
       "source": "Dark Reading",
+      "title": "A Tour of Hacktivism in the United States",
+      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "published": "Mon, 28 Dec 2026 14:30:00 GMT",
+      "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
       "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
       "published": "Mon, 28 Dec 2026 14:00:00 GMT",
@@ -1146,14 +1154,6 @@
       "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
       "published": "Tue, 15 Dec 2026 22:27:20 GMT",
       "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "published": "Tue, 15 Dec 2026 22:23:42 GMT",
-      "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
       "cves": []
     },
     {
