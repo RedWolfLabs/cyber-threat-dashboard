@@ -1,6 +1,136 @@
 {
-  "generatedAt": "2026-12-29T16:12:23.425983+00:00",
+  "generatedAt": "2026-12-29T19:24:20.426128+00:00",
   "items": [
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-122505"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-122560"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-119856 Win32k Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-119856"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-119872"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-69898"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-83830"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-87709"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-69386"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-69617"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-69720"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-62703"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-62701"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256",
+      "published": "Tue, 29 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2018-8256"
+      ]
+    },
     {
       "source": "Microsoft Security Response Center",
       "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
@@ -569,136 +699,6 @@
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
         "CVE-2026-69618"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-69619 Windows exFAT File System Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69619",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-69619"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-69620"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-69841 Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69841",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-69841"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-70583 Windows Core Messaging Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70583",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-70583"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-71352 Windows Remote Access Connection Manager Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71352",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-71352"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-69510 Windows DHCP Server Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69510",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-69510"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-59127 Windows Installer Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59127",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-59127"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-61939 Winlogon Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61939",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-61939"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-62695 Windows Storage Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62695",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-62695"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-62688"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-62748 Windows Telephony Service Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62748",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-62748"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-62783 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62783",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-62783"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-65787"
       ]
     },
     {
