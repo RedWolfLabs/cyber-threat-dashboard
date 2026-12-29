@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-29T15:54:04.651956+00:00",
+  "generatedAt": "2026-12-29T18:56:59.590913+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "published": "Tue, 29 Dec 2026 11:32:43 -0500",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
       "published": "Mon, 28 Dec 2026 07:23:41 -0500",
       "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "published": "Sun, 27 Dec 2026 11:40:59 -0500",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
       "cves": []
     },
     {
@@ -508,6 +508,30 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "published": "Tue, 29 Dec 2026 21:41:48 +0530",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "published": "Tue, 29 Dec 2026 21:41:45 +0530",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "published": "Tue, 29 Dec 2026 21:37:53 +0530",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
       "published": "Tue, 29 Dec 2026 18:16:39 +0530",
@@ -771,27 +795,11 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "published": "Fri, 25 Dec 2026 11:16:28 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "published": "Thu, 24 Dec 2026 21:32:30 +0530",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "published": "Thu, 24 Dec 2026 19:39:37 +0530",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "source": "SecurityWeek",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "published": "Tue, 29 Dec 2026 17:58:28 +0000",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -864,14 +872,6 @@
       "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
       "published": "Mon, 28 Dec 2026 09:04:53 +0000",
       "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-      "published": "Mon, 28 Dec 2026 07:50:08 +0000",
-      "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -2873,6 +2873,14 @@
     },
     {
       "source": "ESET WeLiveSecurity",
+      "title": "AI needs security. Security needs AI.",
+      "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security/",
+      "published": "Mon, 28 Dec 2026 09:38:15 +0000",
+      "summary": "Having AI in the security solution does not automatically secure all the AI tools operating inside the business.",
+      "cves": []
+    },
+    {
+      "source": "ESET WeLiveSecurity",
       "title": "What is attack surface management (ASM)?",
       "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/",
       "published": "Tue, 22 Dec 2026 09:51:35 +0000",
@@ -3144,11 +3152,11 @@
       "cves": []
     },
     {
-      "source": "ESET WeLiveSecurity",
-      "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
-      "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/",
-      "published": "Tue, 10 Nov 2026 09:57:00 +0000",
-      "summary": "ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&C mechanism, and sophisticated .NET execution tricks",
+      "source": "Cofense",
+      "title": "Secure Behavior Management: What to Measure Beyond Training Completions",
+      "url": "https://cofense.com/blog/secure-behavior-management-what-to-measure-beyond-training-completions",
+      "published": "Tue, 29 Dec 2026 00:00:00 -0600",
+      "summary": "Secure Behavior Management (SBM) shifts the focus beyond training completions and simulated phishing click rates to measurable behavior change and security readiness. By connecting training performance with real-world phishing data, organizations can identify gaps in employee competency, guide targeted reinforcement, and measure program effectiveness. Cofense’s Secure Behavior Dashboard and Cofens",
       "cves": []
     },
     {
@@ -3240,14 +3248,6 @@
       "cves": []
     },
     {
-      "source": "Cofense",
-      "title": "Cofense Advances AI-Driven Phishing Defense with Adaptive Classification and Automation",
-      "url": "https://cofense.com/blog/cofense-advances-ai-driven-phishing-defense-with-adaptive-classification-and-automation",
-      "published": "Thu, 12 Nov 2026 00:00:00 -0600",
-      "summary": "Cofense, the leader in AI-driven post-perimeter phishing defense, today announced enhancements to its Phishing Defense Platform with an updated AI Classification Engine (AICE) within its Phishing Remediation solution. &nbsp;AICE uses customer-trained AI to classify reported emails based on an organization's unique categories and enables automated processing of high-confidence decisions. This helps",
-      "cves": []
-    },
-    {
       "source": "FBI IC3",
       "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
       "url": "https://www.ic3.gov/PSA/2026/PSA261217",
@@ -3323,14 +3323,6 @@
     },
     {
       "source": "UK NCSC",
-      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-      "published": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
-      "cves": []
-    },
-    {
-      "source": "UK NCSC",
       "title": "Outsourced IT? Make Cyber Essentials easier",
       "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
       "published": "Wed, 02 Dec 2026 12:00:00 +0000",
@@ -3339,10 +3331,10 @@
     },
     {
       "source": "UK NCSC",
-      "title": "A major step change in AI's offensive cyber capability demands a response",
-      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
-      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
+      "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+      "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
       "cves": []
     },
     {
@@ -3355,10 +3347,10 @@
     },
     {
       "source": "UK NCSC",
-      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
-      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
-      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations.",
       "cves": []
     },
     {
@@ -3367,6 +3359,14 @@
       "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
       "published": "Tue, 24 Nov 2026 12:00:00 +0000",
       "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+      "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
+      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
+      "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
       "cves": []
     },
     {
@@ -3450,6 +3450,40 @@
       "url": "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk",
       "published": "Mon, 12 Oct 2026 12:00:00 +0000",
       "summary": "We're looking to hear from people involved in evaluating, selecting or adopting EASM.",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "[Control systems] Hitachi security advisory (AV26-1307)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1307",
+      "published": "2026-12-29T18:52:46Z",
+      "summary": "Serial Number: AV26-1307 Date: December 29, 2026 As of December 25, 2026, Hitachi is affected by a vulnerability in the following product: HA Monitor Option Prior to 4.2.6 Prior to 3.2.6 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security information for Hitachi Server Products (CVE-2026-84726) Hit",
+      "cves": [
+        "CVE-2026-84726"
+      ]
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "Dell security advisory (AV26-1306)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1306",
+      "published": "2026-12-29T16:14:00Z",
+      "summary": "Serial Number: AV26-1306 Date: December 29, 2026 As of December 24, 2026, Dell is affected by vulnerabilities in the following product: Dell System Update Prior to 2.3.0.2 or later The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. DSA-2026-553: Security update for Dell System Update (DSU) Vulnerabilities ",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "PaperCut security advisory (AV26-1305)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/papercut-security-advisory-av26-1305",
+      "published": "2026-12-29T16:07:05Z",
+      "summary": "Serial Number: AV26-1305 Date: December 29, 2026 As of December 28, 2026, PaperCut is affected by vulnerabilities in the following products: PaperCut NG Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) PaperCut MF Prior to 26.0.8 (26.x) Prior to 25.0.15 (25.x) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become availabl",
+      "cves": []
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
+      "title": "IBM security advisory (AV26-1304)",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1304",
+      "published": "2026-12-29T15:53:08Z",
+      "summary": "Serial Number: AV26-1304 Date: December 29, 2026 As of December 23, 2026, IBM is affected by vulnerabilities in the following product: IBM Cloud Pak for Data System (CPDS) Prior to or equal to 2.0.2.1-IF4 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Vulnerabilities exists in IBM Cloud Pak for Data Sy",
       "cves": []
     },
     {
@@ -3713,40 +3747,6 @@
         "CVE-2026-58072",
         "CVE-2026-58073"
       ]
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243",
-      "published": "2026-12-17T12:15:06Z",
-      "summary": "Serial number: AV26-1243 Date: December 8, 2026 Updated: December 16, 2026 As of December 8, 2026, Microsoft is affected by vulnerabilities in the following products: .NET 10.0 .NET 11.0 Azure API Management (APIM) Azure Center for SAP Solutions Azure CycleCloud Azure DevOps Azure Functions Azure Portal Azure SQL Database Azure Storage Blobs client library for .NET Microsoft 365 Apps for Enterpris",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "Nokia security advisory (AV26-1274)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274",
-      "published": "2026-12-16T20:04:09Z",
-      "summary": "Serial number: AV26-1274 Date: December 16, 2026 As of December 15, 2026, Nokia is affected by vulnerabilities in the following products: Nokia Policy Controller Prior to NPC VNF 23.8 (inclusive) ZTS Prior to 25.3 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. CVE-2025-33021&nbsp;- An Improper Input Va",
-      "cves": [
-        "CVE-2025-33021"
-      ]
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "Cisco security advisory (AV26-1273) – Update 1",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
-      "published": "2026-12-16T19:44:26Z",
-      "summary": "Serial number: AV26-1273 Date: December 16, 2026 As of December 16, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software Versions prior to 9.16.4.103, 9.18.4.94, 9.20.4.49, 9.22.3.26, 9.23.1.47 and 9.24.1.26 Cisco Secure Firewall Threat Defense (FTD) Software Versions prior to 7.0.10, 7.2.12, 7.4.8, 7.6.6, 7.7.13, 10.",
-      "cves": []
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137",
-      "published": "2026-12-16T19:30:09Z",
-      "summary": "Serial number: AV26-1137 Date: November 10, 2026 Updated: December 16, 2026 As of November 10, 2026, SAP_SE is affected by vulnerabilities in the following products: SAP NetWeaver AS ABAP (Internet Communication Manager) Versions KRNL64UC 7.53, KERNEL 7.53, 7.54, 7.77, 7.93, 9.16, 9.18, 9.20 SAP Web Dispatcher Versions HDB 2.00, KRNL64UC 7.53, WEBDISP 7.53, 7.54, 7.77, 7.93, 9.16, XS_ADVANCED_RUNT",
-      "cves": []
     },
     {
       "source": "Australian Cyber Security Centre",
@@ -4040,6 +4040,22 @@
     },
     {
       "source": "The Record",
+      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "url": "https://therecord.media/starlink-hack-vienna-students",
+      "published": "Tue, 29 Dec 2026 16:45:00 GMT",
+      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Testing environment for two AI models penetrated by attacker, Google says",
+      "url": "https://therecord.media/google-gemini-cyberattack-ai",
+      "published": "Tue, 29 Dec 2026 15:45:00 GMT",
+      "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Citrix says breach exposed customers’ device management credentials",
       "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
       "published": "Tue, 29 Dec 2026 13:30:00 GMT",
@@ -4063,19 +4079,19 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "University of Arizona delays classes after cyberattack",
-      "url": "https://therecord.media/arizona-cyberattack-university-ai",
-      "published": "Mon, 28 Dec 2026 19:15:00 GMT",
-      "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+      "source": "CyberScoop",
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+      "published": "Tue, 29 Dec 2026 17:37:06 +0000",
+      "summary": "Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made off with Google’s AI code, company says in SEC disclosure appeared first on CyberScoop .",
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "Cyberattack disrupts access to hundreds of scientific journals",
-      "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
-      "published": "Mon, 28 Dec 2026 18:59:00 GMT",
-      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+      "source": "CyberScoop",
+      "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+      "published": "Tue, 29 Dec 2026 17:34:19 +0000",
+      "summary": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data. The post Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4140,22 +4156,6 @@
       "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
       "published": "Wed, 23 Dec 2026 16:55:31 +0000",
       "summary": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
-      "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
-      "published": "Tue, 22 Dec 2026 19:43:22 +0000",
-      "summary": "The post AI agents are accelerating cyberattacks against states. Can they keep up? appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-      "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
-      "published": "Tue, 22 Dec 2026 17:49:30 +0000",
-      "summary": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appeared first on CyberScoop .",
       "cves": []
     },
     {
