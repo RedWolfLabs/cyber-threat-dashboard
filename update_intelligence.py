@@ -45,27 +45,25 @@ FEEDS={
  'Dragos':'https://www.dragos.com/blog.rss',
  'Industrial Cyber':'https://industrialcyber.co/feed/',
  'SecurityWeek ICS/OT':'https://www.securityweek.com/category/ics-ot/feed/',
- # PROBE round 3
- 'P BankInfoSecurity':'https://www.bankinfosecurity.com/rss-feeds',
- 'P BankInfoSecurity 2':'https://www.bankinfosecurity.com/rss/feed',
- 'P Banking Dive':'https://www.bankingdive.com/feeds/news/',
- 'P Banking Dive cyber':'https://www.bankingdive.com/feeds/topic/cybersecurity/',
- 'P American Banker cyber':'https://www.americanbanker.com/feed?rss=true',
- 'P FinCEN':'https://www.fincen.gov/news-room/rss.xml',
- 'P MS-ISAC advisories':'https://www.cisecurity.org/feed/advisories',
- 'P K12 SIX':'https://www.k12six.org/news?format=rss',
- 'P StateScoop cyber':'https://statescoop.com/category/cybersecurity/feed/',
- 'P EdScoop cyber':'https://edscoop.com/category/cybersecurity/feed/',
- 'P GovTech security':'https://www.govtech.com/security/rss',
- 'P EDUCAUSE':'https://er.educause.edu/rss',
- 'P MSSP Alert':'https://www.msspalert.com/feed',
- 'P ChannelE2E':'https://www.channele2e.com/feed',
- 'P Huntress':'https://www.huntress.com/blog/rss.xml',
- 'P ABA Journal cyber':'https://www.abajournal.com/topic/cybersecurity/feed',
- 'P Law.com cyber':'https://www.law.com/legaltechnews/rss/',
- 'P Accounting Today tech':'https://www.accountingtoday.com/feed?rss=true',
+ # Added Dec 2026: more sector feeds. Banking, channel and accounting trade press also covers non-security news,
+ # so CYBER_ONLY keeps just their security stories.
+ 'BankInfoSecurity':'https://www.bankinfosecurity.com/rss-feeds',
+ 'American Banker':'https://www.americanbanker.com/feed?rss=true',
+ 'Banking Dive':'https://www.bankingdive.com/feeds/news/',
+ 'MS-ISAC Advisories':'https://www.cisecurity.org/feed/advisories',
+ 'K12 SIX':'https://www.k12six.org/news?format=rss',
+ 'StateScoop':'https://statescoop.com/feed/',
+ 'MSSP Alert':'https://www.msspalert.com/feed',
+ 'ChannelE2E':'https://www.channele2e.com/feed',
+ 'Huntress':'https://www.huntress.com/blog/rss.xml',
+ 'Accounting Today':'https://www.accountingtoday.com/feed?rss=true',
 }
-SECTOR={'Health-ISAC':'healthcare','HIPAA Journal':'healthcare','Dragos':'manufacturing','Industrial Cyber':'manufacturing','SecurityWeek ICS/OT':'manufacturing','CISA ICS Advisories':'manufacturing'}
+SECTOR={'Health-ISAC':'healthcare','HIPAA Journal':'healthcare','Dragos':'manufacturing','Industrial Cyber':'manufacturing','SecurityWeek ICS/OT':'manufacturing','CISA ICS Advisories':'manufacturing',
+ 'BankInfoSecurity':'finance','American Banker':'finance','Banking Dive':'finance',
+ 'MS-ISAC Advisories':'government','K12 SIX':'government','StateScoop':'government',
+ 'MSSP Alert':'professional','ChannelE2E':'professional','Huntress':'professional','Accounting Today':'professional'}
+CYBER_ONLY={'American Banker','Banking Dive','StateScoop','ChannelE2E','Accounting Today'}
+CYBER_RE=re.compile(r'cyber|ransomware|breach|hack|phish|malware|vulnerab|exploit|data security|security incident|fraud|scam|deepfake|zero-day|threat actor|attack',re.I)
 # CISA publishes ICS advisories in the same feed: label them so readers can filter them
 def relabel(item):
  if item['source']=='CISA Advisories' and re.search(r'/ics-medical-advisories/',item['url']):item['source']='CISA ICS Advisories';item['sector']='healthcare';return item
@@ -97,8 +95,9 @@ def parse(source,url):
   if not title or not link.startswith('https://'):continue
   summary=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',summary)).strip()[:400]
   cves=sorted(set(re.findall(r'CVE-\d{4}-\d{4,}',title+' '+summary,re.I)))
+  if source in CYBER_ONLY and not CYBER_RE.search(title+' '+summary):continue
   output.append({'source':source,'title':title[:250],'url':link,'published':published,'summary':summary,'cves':cves})
- if not output:raise ValueError('No usable HTTPS-linked entries')
+ if not output and source not in CYBER_ONLY:raise ValueError('No usable HTTPS-linked entries')
  return output
 def update_news():
  output=[]; errors={}; counts={}
