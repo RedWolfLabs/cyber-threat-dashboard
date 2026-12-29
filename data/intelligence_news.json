@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-29T09:56:22.859394+00:00",
+  "generatedAt": "2026-12-29T12:59:35.731812+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "published": "Tue, 29 Dec 2026 07:28:42 -0500",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "published": "Tue, 29 Dec 2026 05:56:50 -0500",
+      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
@@ -106,19 +122,11 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published": "Sat, 26 Dec 2026 10:32:34 -0500",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "published": "Sat, 26 Dec 2026 09:31:40 -0500",
-      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "source": "SANS Internet Storm Center",
+      "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33658",
+      "published": "Tue, 29 Dec 2026 11:22:43 GMT",
+      "summary": "&#x5b;This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
       "cves": []
     },
     {
@@ -191,14 +199,6 @@
       "url": "https://isc.sans.edu/diary/rss/33640",
       "published": "Fri, 18 Dec 2026 03:05:10 GMT",
       "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33636",
-      "published": "Fri, 18 Dec 2026 01:04:20 GMT",
-      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s) are flooded with variations of the same message from senior leadership: \"Saw this",
       "cves": []
     },
     {
@@ -508,6 +508,40 @@
     },
     {
       "source": "The Hacker News",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "published": "Tue, 29 Dec 2026 18:16:39 +0530",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "cves": [
+        "CVE-2026-157642"
+      ]
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "published": "Tue, 29 Dec 2026 18:01:15 +0530",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "published": "Tue, 29 Dec 2026 17:45:11 +0530",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "published": "Tue, 29 Dec 2026 17:33:05 +0530",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "published": "Tue, 29 Dec 2026 13:20:25 +0530",
@@ -761,37 +795,19 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "published": "Thu, 24 Dec 2026 19:36:20 +0530",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+      "source": "SecurityWeek",
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "published": "Tue, 29 Dec 2026 10:50:00 +0000",
+      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "published": "Thu, 24 Dec 2026 14:54:19 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "published": "Thu, 24 Dec 2026 14:54:16 +0530",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
-      "cves": [
-        "CVE-2026-107101"
-      ]
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "published": "Thu, 24 Dec 2026 12:02:03 +0530",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "source": "SecurityWeek",
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "published": "Tue, 29 Dec 2026 10:25:43 +0000",
+      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -856,22 +872,6 @@
       "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
       "published": "Mon, 28 Dec 2026 05:41:08 +0000",
       "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "published": "Fri, 25 Dec 2026 12:33:46 +0000",
-      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-      "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-      "published": "Thu, 24 Dec 2026 12:34:14 +0000",
-      "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -4078,6 +4078,14 @@
     },
     {
       "source": "CyberScoop",
+      "title": "In 2027, the hardest part of remediation will be the fix itself",
+      "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
+      "published": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "summary": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027. The post In 2027, the hardest part of remediation will be the fix itself appeared first on CyberScoop .",
+      "cves": []
+    },
+    {
+      "source": "CyberScoop",
       "title": "Google is putting crypto-cracking guardrails on Gemini",
       "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
       "published": "Mon, 28 Dec 2026 16:59:13 +0000",
@@ -4146,14 +4154,6 @@
       "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
       "published": "Tue, 22 Dec 2026 17:06:17 +0000",
       "summary": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-      "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-      "published": "Tue, 22 Dec 2026 15:46:05 +0000",
-      "summary": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop .",
       "cves": []
     },
     {
