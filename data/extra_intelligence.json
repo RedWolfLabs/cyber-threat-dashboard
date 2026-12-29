@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T02:56:30.136930+00:00",
+ "generatedAt": "2026-12-29T07:56:11.446154+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 112,
-  "vulncheck_kev": 467,
+  "vulncheck_kev": 470,
   "breaches": 19,
   "sec_incidents": 2
  },
@@ -29,8 +29,8 @@
   "days": 30,
   "groups": {
    "n0n": {
-    "posts": 315,
-    "last": "2026-12-28"
+    "posts": 323,
+    "last": "2026-12-29"
    },
    "bavacai": {
     "posts": 295,
@@ -97,11 +97,11 @@
     "last": "2026-12-26"
    },
    "emperador": {
-    "posts": 22,
-    "last": "2026-12-27"
+    "posts": 23,
+    "last": "2026-12-29"
    },
    "wasp": {
-    "posts": 21,
+    "posts": 23,
     "last": "2026-12-29"
    },
    "akira": {
@@ -480,6 +480,24 @@
  },
  "vulncheck_kev": [
   {
+   "c": "CVE-2026-115555",
+   "v": "Langflow",
+   "p": "Langflow",
+   "n": "Langflow Langflow Improper Control of Generation of Code",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-6460",
+   "v": "postgresql",
+   "p": "postgresql",
+   "n": "postgresql postgresql Access of Resource Using Incompatible Type",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2004-2687",
    "v": "Apple",
    "p": "xcode",
@@ -543,15 +561,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-129713",
-   "v": "Danfoss",
-   "p": "AK-SM8xxA",
-   "n": "  Stack-based Buffer Overflow",
-   "a": "2026-12-28",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-6072",
    "v": "oliverpos",
    "p": "Oliver POS – A WooCommerce Point of Sale (POS)",
@@ -588,10 +597,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145722",
-   "v": "Systancia",
-   "p": "CyberElements Gate, CyberElements Cleanroom",
-   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
+   "c": "CVE-2026-129713",
+   "v": "Danfoss",
+   "p": "AK-SM8xxA",
+   "n": "  Stack-based Buffer Overflow",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -601,6 +610,15 @@
    "v": "Halo Service Solutions",
    "p": "HaloPSA",
    "n": "  Authentication Bypass Using an Alternate Path or Channel",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145722",
+   "v": "Systancia",
+   "p": "CyberElements Gate, CyberElements Cleanroom",
+   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -646,6 +664,15 @@
    "v": "validator",
    "p": "validator",
    "n": "  External Control of File Name or Path",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-111094",
+   "v": "JetBrains",
+   "p": "TeamCity",
+   "n": "JetBrains TeamCity Deserialization of Untrusted Data",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -732,19 +759,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-94182",
-   "v": "PaperCut",
-   "p": "PaperCut NG/MF",
-   "n": "  Weak Authentication",
+   "c": "CVE-2026-115511",
+   "v": "sc0ttkclark",
+   "p": "Pods – Custom Content Types and Fields",
+   "n": "podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-115511",
-   "v": "sc0ttkclark",
-   "p": "Pods – Custom Content Types and Fields",
-   "n": "podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
+   "c": "CVE-2026-94182",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Weak Authentication",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
@@ -1047,19 +1074,19 @@
    "cisa": "2026-12-28"
   },
   {
-   "c": "CVE-2026-151466",
+   "c": "CVE-2026-150101",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-150101",
+   "c": "CVE-2026-151466",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -2172,19 +2199,19 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2020-17526",
-   "v": "Apache",
-   "p": "Airflow",
-   "n": "Apache Airflow Incorrect Session Validation Vulnerability",
+   "c": "CVE-2026-10180",
+   "v": "trendnet",
+   "p": "tew-432brp",
+   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-10180",
-   "v": "trendnet",
-   "p": "tew-432brp",
-   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "c": "CVE-2020-17526",
+   "v": "Apache",
+   "p": "Airflow",
+   "n": "Apache Airflow Incorrect Session Validation Vulnerability",
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
@@ -2892,19 +2919,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145672",
+   "c": "CVE-2026-147684",
    "v": "LiteLLM",
    "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM External Control of File Name or Path",
+   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147684",
+   "c": "CVE-2026-145672",
    "v": "LiteLLM",
    "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
+   "n": "LiteLLM LiteLLM External Control of File Name or Path",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -2991,19 +3018,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-107505",
-   "v": "Apache",
-   "p": "camel",
-   "n": "Apache camel Improper Authentication",
+   "c": "CVE-2026-123135",
+   "v": "langgenius",
+   "p": "dify",
+   "n": "langgenius dify Use of Hard-coded Password",
    "a": "2026-12-08",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-123135",
-   "v": "langgenius",
-   "p": "dify",
-   "n": "langgenius dify Use of Hard-coded Password",
+   "c": "CVE-2026-107505",
+   "v": "Apache",
+   "p": "camel",
+   "n": "Apache camel Improper Authentication",
    "a": "2026-12-08",
    "r": 1,
    "cisa": ""
@@ -4341,19 +4368,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-136535",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2026-134643",
+   "v": "Webmin",
+   "p": "Webmin",
+   "n": "Webmin Webmin Incorrect Implementation of Authentication Algorithm",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-134643",
-   "v": "Webmin",
-   "p": "Webmin",
-   "n": "Webmin Webmin Incorrect Implementation of Authentication Algorithm",
+   "c": "CVE-2026-136535",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-11-26",
    "r": 1,
    "cisa": ""
