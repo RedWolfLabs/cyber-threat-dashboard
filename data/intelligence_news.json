@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T05:03:20.124776+00:00",
+  "generatedAt": "2026-12-29T07:23:35.113972+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -1646,6 +1646,46 @@
     },
     {
       "source": "Help Net Security",
+      "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+      "published": "Tue, 29 Dec 2026 07:00:55 +0000",
+      "summary": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders. Kohonen describes what makes a decoy easy for an agent to spot, what a company should do in the first ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "AI is changing cybersecurity from the codebase to the factory floor",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+      "published": "Tue, 29 Dec 2026 06:30:18 +0000",
+      "summary": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these systems. Here are some studies exploring these issues, along with developments in AI governance, indus",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+      "published": "Tue, 29 Dec 2026 06:00:41 +0000",
+      "summary": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first security check, enabling notifications, and checking an email address for data exposure. My security he",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Automation overtakes humans in responding to high-impact security incidents",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+      "published": "Tue, 29 Dec 2026 05:30:17 +0000",
+      "summary": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from holding primary decision authority at nearly three quarters of organizations to 47%, respondents said. Another 10% let sys",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+      "published": "Tue, 29 Dec 2026 05:00:33 +0000",
+      "summary": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field&#8217;s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware. The records at stake cover victims, witnesses and suspects. An outside attacker has to break ",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
       "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
       "published": "Mon, 28 Dec 2026 06:30:17 +0000",
@@ -1682,46 +1722,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
       "published": "Thu, 24 Dec 2026 06:00:09 +0000",
       "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company&#8217;s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven action",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Healthcare has the worst record on identity recovery testing",
-      "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
-      "published": "Thu, 24 Dec 2026 05:30:29 +0000",
-      "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys and AI agents fall under the category of non-human identities. These accounts and credentials allow ap",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Mobile phishing on employee devices is up 380%",
-      "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
-      "published": "Thu, 24 Dec 2026 05:00:27 +0000",
-      "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company&#8217;s 2026 Global Mobile Threat Report puts the rise in phishing events detected on employee devices at 380% since January 2025, and the number of devices on which employees cl",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-      "published": "Wed, 23 Dec 2026 09:58:27 +0000",
-      "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy collected more than $6.9 million in ransoms and did not always destroy the stolen ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-      "published": "Wed, 23 Dec 2026 09:18:19 +0000",
-      "summary": "Ivanti has shut down all commercial cloud environments of its IT service management (ITSM) platform after an AI-driven attack gave intruders access to a database of customer credentials. Companies use the platform to run help desks and handle support tickets, and they connect it to their email, login systems and business applications. The database stored credentials for those connections. Hundreds",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Google DeepMind adds security checks between AI agents and their actions",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
-      "published": "Wed, 23 Dec 2026 09:06:57 +0000",
-      "summary": "Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app. “",
       "cves": []
     },
     {
