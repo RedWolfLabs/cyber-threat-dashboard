@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-29T12:59:35.731812+00:00",
+  "generatedAt": "2026-12-29T15:54:04.651956+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "published": "Tue, 29 Dec 2026 10:00:16 -0500",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "published": "Tue, 29 Dec 2026 09:43:10 -0500",
+      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -106,19 +122,11 @@
       "cves": []
     },
     {
-      "source": "BleepingComputer",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "published": "Sun, 27 Dec 2026 10:37:46 -0500",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-      "published": "Sat, 26 Dec 2026 11:49:38 -0500",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33660",
+      "published": "Tue, 29 Dec 2026 15:39:31 GMT",
+      "summary": "",
       "cves": []
     },
     {
@@ -190,14 +198,6 @@
       "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
       "url": "https://isc.sans.edu/diary/rss/33642",
       "published": "Mon, 21 Dec 2026 02:05:17 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-      "url": "https://isc.sans.edu/diary/rss/33640",
-      "published": "Fri, 18 Dec 2026 03:05:10 GMT",
       "summary": "",
       "cves": []
     },
@@ -534,7 +534,7 @@
     },
     {
       "source": "The Hacker News",
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
       "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "published": "Tue, 29 Dec 2026 17:33:05 +0530",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
@@ -796,6 +796,22 @@
     },
     {
       "source": "SecurityWeek",
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "published": "Tue, 29 Dec 2026 13:02:30 +0000",
+      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "published": "Tue, 29 Dec 2026 13:00:19 +0000",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
       "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
       "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
       "published": "Tue, 29 Dec 2026 10:50:00 +0000",
@@ -859,19 +875,19 @@
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-      "published": "Mon, 28 Dec 2026 07:27:09 +0000",
-      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "published": "Tue, 29 Dec 2026 14:30:00 GMT",
+      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
       "cves": []
     },
     {
-      "source": "SecurityWeek",
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-      "published": "Mon, 28 Dec 2026 05:41:08 +0000",
-      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+      "source": "Dark Reading",
+      "title": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention",
+      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "published": "Tue, 29 Dec 2026 14:00:00 GMT",
+      "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
       "cves": []
     },
     {
@@ -1136,22 +1152,6 @@
       "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
       "published": "Wed, 16 Dec 2026 14:46:24 GMT",
       "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-      "published": "Wed, 16 Dec 2026 01:00:00 GMT",
-      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "published": "Tue, 15 Dec 2026 22:27:20 GMT",
-      "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
       "cves": []
     },
     {
@@ -1726,6 +1726,14 @@
     },
     {
       "source": "FortiGuard Labs",
+      "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "url": "https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data",
+      "published": "Tue, 29 Dec 2026 14:00:00 +0000",
+      "summary": "FortiGuard Labs examines a multistage Windows malware campaign that uses Microsoft impersonation and malicious browser extensions to steal financial data",
+      "cves": []
+    },
+    {
+      "source": "FortiGuard Labs",
       "title": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
       "url": "https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign",
       "published": "Thu, 17 Dec 2026 14:00:00 +0000",
@@ -1794,14 +1802,6 @@
       "url": "https://feeds.fortinet.com/~/968920310/0/fortinet/blog/threat-research~Casbaneiro-A-Banking-Trojan-with-Distributed-DataReceiving-Servers",
       "published": "Thu, 10 Sep 2026 13:00:00 +0000",
       "summary": "FortiGuard Labs examines how a new Casbaneiro campaign targeting Latin America uses geofencing and distributed servers to evade analysis and detection",
-      "cves": []
-    },
-    {
-      "source": "FortiGuard Labs",
-      "title": "Someone Else Is Using Your AI",
-      "url": "https://feeds.fortinet.com/~/968521970/0/fortinet/blog/threat-research~Someone-Else-Is-Using-Your-AI",
-      "published": "Thu, 3 Sep 2026 13:00:00 +0000",
-      "summary": "FortiCNAPP analyzes an AWS LLMjacking incident involving a leaked administrator key and unauthorized access to Amazon Bedrock.",
       "cves": []
     },
     {
@@ -3454,6 +3454,16 @@
     },
     {
       "source": "Canadian Centre for Cyber Security",
+      "title": "SonicWall security advisory (AV26-1289) – Update 1",
+      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
+      "published": "2026-12-29T15:05:46Z",
+      "summary": "Serial Number: AV26-1289 Date: December 18, 2026 Updated: December 29, 2026 As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product: SMA1000 Models (6210, 7210, 8200v) Prior to 12.4.3-04052 (platform-hotfix) Update 1 On December 28, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-152654 to their Known Exploited Vulnerabilities (KEV) C",
+      "cves": [
+        "CVE-2026-152654"
+      ]
+    },
+    {
+      "source": "Canadian Centre for Cyber Security",
       "title": "Grafana security advisory (AV26-1303)",
       "url": "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303",
       "published": "2026-12-24T15:39:41Z",
@@ -3592,14 +3602,6 @@
         "CVE-2026-152070",
         "CVE-2026-152079"
       ]
-    },
-    {
-      "source": "Canadian Centre for Cyber Security",
-      "title": "SonicWall security advisory (AV26-1289)",
-      "url": "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289",
-      "published": "2026-12-18T19:01:14Z",
-      "summary": "Serial Number: AV26-1289 Date: December 18, 2026 As of December 17, 2026, SonicWall is affected by vulnerabilities in the following product: SMA1000 Models (6210, 7210, 8200v) Prior to 12.4.3-04052 (platform-hotfix) The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. SonicWall SMA 1000 Series Management API",
-      "cves": []
     },
     {
       "source": "Canadian Centre for Cyber Security",
@@ -4038,6 +4040,30 @@
     },
     {
       "source": "The Record",
+      "title": "Citrix says breach exposed customers’ device management credentials",
+      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "published": "Tue, 29 Dec 2026 13:30:00 GMT",
+      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones and laptops.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "published": "Tue, 29 Dec 2026 13:27:00 GMT",
+      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+      "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+      "published": "Tue, 29 Dec 2026 13:00:00 GMT",
+      "summary": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "University of Arizona delays classes after cyberattack",
       "url": "https://therecord.media/arizona-cyberattack-university-ai",
       "published": "Mon, 28 Dec 2026 19:15:00 GMT",
@@ -4053,27 +4079,11 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-      "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-      "published": "Mon, 28 Dec 2026 17:15:00 GMT",
-      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-      "published": "Mon, 28 Dec 2026 16:45:00 GMT",
-      "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-      "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
-      "published": "Mon, 28 Dec 2026 14:45:00 GMT",
-      "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+      "source": "CyberScoop",
+      "title": "Hackers breached Citrix’s cloud service for managing work devices",
+      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/",
+      "published": "Tue, 29 Dec 2026 15:34:59 +0000",
+      "summary": "The company says customers should assume their stored credentials, keys, and certificates are compromised, and replace them. The post Hackers breached Citrix&#8217;s cloud service for managing work devices appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4146,14 +4156,6 @@
       "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
       "published": "Tue, 22 Dec 2026 17:49:30 +0000",
       "summary": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
-      "source": "CyberScoop",
-      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
-      "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
-      "published": "Tue, 22 Dec 2026 17:06:17 +0000",
-      "summary": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop .",
       "cves": []
     },
     {
