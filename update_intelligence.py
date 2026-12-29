@@ -32,6 +32,13 @@ FEEDS={
  'The Record':'https://therecord.media/feed/',
  'CyberScoop':'https://cyberscoop.com/feed/',
  'Cybersecurity Dive':'https://www.cybersecuritydive.com/feeds/news/',
+ # Added Dec 2026: vendor security advisories for the edge and remote-access products attackers exploit most.
+ # They name the product (FortiOS, PAN-OS, NetScaler, Connect Secure, ASA), so the Operations app matches them to
+ # a client's technology list before the flaws reach the CISA catalog.
+ 'Cisco Security Advisories':'https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml',
+ 'Palo Alto Networks Security Advisories':'https://security.paloaltonetworks.com/rss.xml',
+ 'Citrix Security Bulletins':'https://support.citrix.com/feed/products/all/securitybulletins.rss',
+ 'Ivanti Security Advisories':'https://www.ivanti.com/blog/topics/security-advisory/rss',
 }
 # CISA publishes ICS advisories in the same feed: label them so readers can filter them
 def relabel(item):
