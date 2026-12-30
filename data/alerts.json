@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:39:04.888379+00:00",
+  "generatedAt": "2026-12-30T10:12:04.349314+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,9 +9,9 @@
   "sourceCounts": {
     "kev": 1874,
     "nvd": 3153,
-    "epss": 4334
+    "epss": 4189
   },
-  "newAlerts": 1,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2026-160458",
