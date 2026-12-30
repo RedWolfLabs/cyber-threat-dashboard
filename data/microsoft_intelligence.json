@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:22:47.869081+00:00",
+  "generatedAt": "2026-12-30T22:04:41.501860+00:00",
   "items": [
     {
       "source": "Microsoft Security Response Center",
@@ -784,6 +784,14 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
       "published": "Thu, 03 Dec 2026 02:34:26 +0000",
       "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
+      "cves": []
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "published": "Wed, 30 Dec 2026 21:00:00 +0000",
+      "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks appeared first on Microsoft Security Blog .",
       "cves": []
     },
     {
