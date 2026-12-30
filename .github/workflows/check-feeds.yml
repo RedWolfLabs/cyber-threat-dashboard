@@ -6,6 +6,7 @@ on:
     paths:
       - 'update_intelligence.py'
       - 'update_sources.py'
+      - 'update_indicators.py'
       - '.github/workflows/check-feeds.yml'
   workflow_dispatch:
 permissions:
@@ -30,3 +31,9 @@ jobs:
         run: |
           python update_sources.py || true
           python -c "import json,pathlib;p=pathlib.Path('data/extra_intelligence.json');d=json.loads(p.read_text()) if p.exists() else {};print('Counts:',d.get('counts'));print('Errors:',d.get('errors'))"
+      - name: Indicators (abuse.ch)
+        env:
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+        run: |
+          python update_indicators.py || true
+          python -c "import json,pathlib;p=pathlib.Path('data/indicators.json');d=json.loads(p.read_text()) if p.exists() else {};print('Counts:',d.get('counts'));print('Errors:',d.get('errors'));print('Skipped:',d.get('skipped'));[print(k,d[k][:3]) for k in ('threatfox','urlhaus','feodo') if d.get(k)]"
