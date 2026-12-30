@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:33:33.677746+00:00",
+  "generatedAt": "2026-12-30T04:21:42.643050+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,9 +9,9 @@
   "sourceCounts": {
     "kev": 1874,
     "nvd": 3229,
-    "epss": 4521
+    "epss": 4334
   },
-  "newAlerts": 77,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2023-54432",
