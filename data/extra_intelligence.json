@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T19:32:47.932455+00:00",
+ "generatedAt": "2026-12-30T01:45:23.426991+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 111,
-  "vulncheck_kev": 490,
+  "vulncheck_kev": 478,
   "breaches": 19,
   "sec_incidents": 3
  },
@@ -41,27 +41,31 @@
     "last": "2026-12-28"
    },
    "2027 dataleaks": {
-    "posts": 146,
-    "last": "2026-12-21"
+    "posts": 148,
+    "last": "2026-12-30"
    },
    "qilin": {
-    "posts": 111,
+    "posts": 110,
     "last": "2026-12-29"
    },
    "brain cipher": {
     "posts": 51,
     "last": "2026-12-28"
    },
-   "inc ransom": {
-    "posts": 41,
-    "last": "2026-12-28"
-   },
    "rhysida": {
-    "posts": 41,
+    "posts": 42,
     "last": "2026-12-29"
    },
    "booba team": {
     "posts": 39,
+    "last": "2026-12-29"
+   },
+   "inc ransom": {
+    "posts": 38,
+    "last": "2026-12-28"
+   },
+   "m3rx": {
+    "posts": 37,
     "last": "2026-12-29"
    },
    "alduin": {
@@ -71,10 +75,6 @@
    "play": {
     "posts": 36,
     "last": "2026-12-28"
-   },
-   "m3rx": {
-    "posts": 36,
-    "last": "2026-12-27"
    },
    "vortex": {
     "posts": 31,
@@ -93,14 +93,14 @@
     "last": "2026-12-25"
    },
    "lockbit5": {
-    "posts": 23,
-    "last": "2026-12-26"
-   },
-   "emperador": {
-    "posts": 23,
-    "last": "2026-12-29"
+    "posts": 24,
+    "last": "2026-12-30"
    },
    "wasp": {
+    "posts": 24,
+    "last": "2026-12-30"
+   },
+   "emperador": {
     "posts": 23,
     "last": "2026-12-29"
    },
@@ -132,10 +132,6 @@
     "posts": 17,
     "last": "2026-12-23"
    },
-   "whitearmor": {
-    "posts": 15,
-    "last": "2026-12-28"
-   },
    "inception": {
     "posts": 15,
     "last": "2026-12-13"
@@ -151,6 +147,10 @@
    "aoqin leaks": {
     "posts": 14,
     "last": "2026-12-22"
+   },
+   "whitearmor": {
+    "posts": 14,
+    "last": "2026-12-28"
    },
    "vexy": {
     "posts": 14,
@@ -183,6 +183,10 @@
    "eclipse": {
     "posts": 12,
     "last": "2026-12-24"
+   },
+   "dark project": {
+    "posts": 12,
+    "last": "2026-12-29"
    },
    "ransomhouse": {
     "posts": 12,
@@ -220,17 +224,13 @@
     "posts": 11,
     "last": "2026-12-07"
    },
-   "dark project": {
-    "posts": 10,
-    "last": "2026-12-21"
+   "obsoft": {
+    "posts": 11,
+    "last": "2026-12-29"
    },
    "scarlettgroup": {
     "posts": 10,
     "last": "2026-12-15"
-   },
-   "obsoft": {
-    "posts": 10,
-    "last": "2026-12-26"
    },
    "h4x0r laab": {
     "posts": 10,
@@ -324,6 +324,10 @@
     "posts": 5,
     "last": "2026-12-27"
    },
+   "climax": {
+    "posts": 5,
+    "last": "2026-12-30"
+   },
    "black nevas": {
     "posts": 4,
     "last": "2026-12-26"
@@ -331,10 +335,6 @@
    "shiba": {
     "posts": 4,
     "last": "2026-12-29"
-   },
-   "climax": {
-    "posts": 4,
-    "last": "2026-12-26"
    },
    "kn0tt": {
     "posts": 4,
@@ -364,6 +364,10 @@
     "posts": 3,
     "last": "2026-12-17"
    },
+   "insomnia": {
+    "posts": 3,
+    "last": "2026-12-29"
+   },
    "majinahanashi": {
     "posts": 3,
     "last": "2026-12-12"
@@ -387,10 +391,6 @@
    "handsome boy hacking club": {
     "posts": 2,
     "last": "2026-12-04"
-   },
-   "insomnia": {
-    "posts": 2,
-    "last": "2026-12-21"
    },
    "leaknet": {
     "posts": 2,
@@ -647,6 +647,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-134637",
+   "v": "Webmin",
+   "p": "Webmin",
+   "n": "Webmin Webmin Cleartext Transmission of Sensitive Information",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-52728",
    "v": "pluginsGLPI",
    "p": "GenericObject",
@@ -701,19 +710,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145723",
-   "v": "Systancia",
-   "p": "CyberElements Gate, CyberElements Cleanroom",
-   "n": "systancia cyberelements_cleanroom Execution with Unnecessary Privileges",
+   "c": "CVE-2026-158844",
+   "v": "GROWI, Inc.",
+   "p": "GROWI",
+   "n": "weseek growi Missing Authorization",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-158844",
-   "v": "GROWI, Inc.",
-   "p": "GROWI",
-   "n": "weseek growi Missing Authorization",
+   "c": "CVE-2026-129713",
+   "v": "Danfoss",
+   "p": "AK-SM8xxA",
+   "n": "  Stack-based Buffer Overflow",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -755,28 +764,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-129713",
-   "v": "Danfoss",
-   "p": "AK-SM8xxA",
-   "n": "  Stack-based Buffer Overflow",
-   "a": "2026-12-28",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-160777",
    "v": "Halo Service Solutions",
    "p": "HaloPSA",
    "n": "  Authentication Bypass Using an Alternate Path or Channel",
-   "a": "2026-12-28",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-145722",
-   "v": "Systancia",
-   "p": "CyberElements Gate, CyberElements Cleanroom",
-   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -809,15 +800,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-111094",
-   "v": "JetBrains",
-   "p": "TeamCity",
-   "n": "JetBrains TeamCity Deserialization of Untrusted Data",
-   "a": "2026-12-28",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-111058",
    "v": "mljar",
    "p": "Mercury",
@@ -825,15 +807,6 @@
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
-  },
-  {
-   "c": "CVE-2026-161211",
-   "v": "Validator",
-   "p": "Nu.Validator",
-   "n": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-   "a": "2026-12-28",
-   "r": 1,
-   "cisa": "2026-12-29"
   },
   {
    "c": "CVE-2026-149358",
@@ -849,6 +822,24 @@
    "v": "Alinto, mailcow",
    "p": "SOGo, SOPE, mailcow-dockerized",
    "n": "alinto sogo Improper Limitation of a Pathname to a Restricted Directory",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-161211",
+   "v": "Validator",
+   "p": "Nu.Validator",
+   "n": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": "2026-12-29"
+  },
+  {
+   "c": "CVE-2026-111094",
+   "v": "JetBrains",
+   "p": "TeamCity",
+   "n": "JetBrains TeamCity Deserialization of Untrusted Data",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -935,19 +926,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-115511",
-   "v": "sc0ttkclark",
-   "p": "Pods – Custom Content Types and Fields",
-   "n": "podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
+   "c": "CVE-2026-94182",
+   "v": "PaperCut",
+   "p": "PaperCut NG/MF",
+   "n": "  Weak Authentication",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-94182",
-   "v": "PaperCut",
-   "p": "PaperCut NG/MF",
-   "n": "  Weak Authentication",
+   "c": "CVE-2026-115511",
+   "v": "sc0ttkclark",
+   "p": "Pods – Custom Content Types and Fields",
+   "n": "podsfoundation pods Improper Neutralization of Special Elements used in an SQL Command",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
@@ -962,19 +953,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-81735",
-   "v": "bytedance",
-   "p": "UI-TARS-desktop",
-   "n": "  Missing Authentication for Critical Functionality",
+   "c": "CVE-2026-154961",
+   "v": "XWiki",
+   "p": "XWiki Platform",
+   "n": "XWiki xwiki Improper Neutralization of Directives in Dynamically Evaluated Code",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-154961",
-   "v": "XWiki",
-   "p": "XWiki Platform",
-   "n": "XWiki xwiki Improper Neutralization of Directives in Dynamically Evaluated Code",
+   "c": "CVE-2026-81735",
+   "v": "bytedance",
+   "p": "UI-TARS-desktop",
+   "n": "  Missing Authentication for Critical Functionality",
    "a": "2026-12-26",
    "r": 1,
    "cisa": ""
@@ -1250,19 +1241,19 @@
    "cisa": "2026-12-28"
   },
   {
-   "c": "CVE-2026-150101",
+   "c": "CVE-2026-151466",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-151466",
+   "c": "CVE-2026-150101",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -2366,15 +2357,6 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2026-142383",
-   "v": "Fortinet",
-   "p": "FortiWeb",
-   "n": "Fortinet FortiWeb Path Traversal Vulnerability",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": "2026-12-16"
-  },
-  {
    "c": "CVE-2026-10180",
    "v": "trendnet",
    "p": "tew-432brp",
@@ -2391,6 +2373,15 @@
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
+  },
+  {
+   "c": "CVE-2026-142383",
+   "v": "Fortinet",
+   "p": "FortiWeb",
+   "n": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": "2026-12-16"
   },
   {
    "c": "CVE-2026-143965",
@@ -3086,15 +3077,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-27584",
-   "v": "linuxfoundation",
-   "p": "dragonfly",
-   "n": "linuxfoundation dragonfly Use of Hard-coded Cryptographic Key",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-147684",
    "v": "LiteLLM",
    "p": "LiteLLM",
@@ -3108,6 +3090,15 @@
    "v": "LiteLLM",
    "p": "LiteLLM",
    "n": "LiteLLM LiteLLM External Control of File Name or Path",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2023-27584",
+   "v": "linuxfoundation",
+   "p": "dragonfly",
+   "n": "linuxfoundation dragonfly Use of Hard-coded Cryptographic Key",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -3428,6 +3419,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-145723",
+   "v": "Systancia",
+   "p": "CyberElements Gate, CyberElements Cleanroom",
+   "n": "systancia cyberelements_cleanroom Execution with Unnecessary Privileges",
+   "a": "2026-12-07",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-118203",
    "v": "netweblogic",
    "p": "Events Manager",
@@ -3468,6 +3468,15 @@
    "v": "Edimax",
    "p": "br-6208ac_firmware",
    "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "a": "2026-12-07",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145722",
+   "v": "Systancia",
+   "p": "CyberElements Gate, CyberElements Cleanroom",
+   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
    "a": "2026-12-07",
    "r": 1,
    "cisa": ""
@@ -4067,33 +4076,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-125615",
-   "v": "Six Apart",
-   "p": "Movable Type",
-   "n": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": "2026-12-23"
-  },
-  {
-   "c": "CVE-2023-47422",
-   "v": "Tenda",
-   "p": "tx9_firmware",
-   "n": "Tenda tx9_firmware Improper Access Control",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-136547",
-   "v": "Tenda",
-   "p": "rx3_firmware",
-   "n": "Tenda rx3_firmware Improper Authentication",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-133637",
    "v": "Apache",
    "p": "Struts",
@@ -4119,6 +4101,33 @@
    "a": "2026-12-01",
    "r": 1,
    "cisa": ""
+  },
+  {
+   "c": "CVE-2023-47422",
+   "v": "Tenda",
+   "p": "tx9_firmware",
+   "n": "Tenda tx9_firmware Improper Access Control",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-136547",
+   "v": "Tenda",
+   "p": "rx3_firmware",
+   "n": "Tenda rx3_firmware Improper Authentication",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-125615",
+   "v": "Six Apart",
+   "p": "Movable Type",
+   "n": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": "2026-12-23"
   },
   {
    "c": "CVE-2026-7049",
@@ -4767,123 +4776,6 @@
    "a": "2026-11-25",
    "r": 1,
    "cisa": "2026-11-27"
-  },
-  {
-   "c": "CVE-2025-54381",
-   "v": "bentoml",
-   "p": "bentoml",
-   "n": "bentoml bentoml Server-Side Request Forgery",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2021-4328",
-   "v": "lionfish_cms_project",
-   "p": "lionfish_cms",
-   "n": "lionfish_cms_project lionfish_cms Improper Neutralization of Special Elements used in an SQL Command",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-107328",
-   "v": "Langflow",
-   "p": "Langflow",
-   "n": "Langflow Langflow Improper Control of Generation of Code",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-103041",
-   "v": "ModelTC",
-   "p": "LightLLM",
-   "n": "  Deserialization of Untrusted Data",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-129514",
-   "v": "hexpm",
-   "p": "hexpm",
-   "n": "hex hexpm Deserialization of Untrusted Data",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-133555",
-   "v": "elixir-ecto",
-   "p": "db_connection",
-   "n": "elixir-ecto db_connection Use of Externally-Controlled Input to Select Classes or Code",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-75604",
-   "v": "Vercel",
-   "p": "Next.js",
-   "n": "Vercel Next.js Improper Limitation of a Pathname to a Restricted Directory",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-102657",
-   "v": "esm",
-   "p": "esm.sh",
-   "n": "esm esm.sh Improper Limitation of a Pathname to a Restricted Directory",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2025-1609",
-   "v": "lb-link",
-   "p": "ac1900_firmware",
-   "n": "lb-link ac1900_firmware Improper Neutralization of Special Elements used in a Command",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2021-45232",
-   "v": "Apache",
-   "p": "apisix_dashboard",
-   "n": "Apache apisix_dashboard Missing Authentication for Critical Functionality",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2024-38353",
-   "v": "hackmd",
-   "p": "codimd",
-   "n": "hackmd codimd Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-123910",
-   "v": "VMware",
-   "p": "cloud_foundation",
-   "n": "VMware cloud_foundation Out-of-bounds Write",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-62253",
-   "v": "sipcapture",
-   "p": "Homer",
-   "n": "  Missing Authentication for Critical Functionality",
-   "a": "2026-11-24",
-   "r": 1,
-   "cisa": ""
   }
  ],
  "breaches": [
