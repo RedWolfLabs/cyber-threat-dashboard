@@ -117,7 +117,9 @@ def threatfox(old):
     rows = []
     for entries in [data.get('data') or []]:
         for e in entries:
-            t, val = e.get('ioc_type', ''), e.get('ioc_value', '')
+            if e.get('is_compromised'):                     # a legitimate site that was hacked: too broad to match
+                continue
+            t, val = e.get('ioc_type', ''), e.get('ioc') or e.get('ioc_value') or ''
             if t == 'ip:port':
                 val = val.rsplit(':', 1)[0]
             elif t == 'url':
@@ -126,7 +128,7 @@ def threatfox(old):
                 continue
             ioc_id = e.get('id') or e.get('ioc_id') or ''
             ref = 'https://threatfox.abuse.ch/ioc/%s/' % ioc_id if str(ioc_id).isdigit() else ''
-            r = item(val, 'ThreatFox', e.get('malware_printable'), day(e.get('first_seen_utc')), ref, e.get('confidence_level'))
+            r = item(val, 'ThreatFox', e.get('malware_printable'), day(e.get('first_seen') or e.get('first_seen_utc')), ref, e.get('confidence_level'))
             if r:
                 rows.append(r)
     cutoff = (NOW - dt.timedelta(days=KEEP_DAYS)).strftime('%Y-%m-%d')
