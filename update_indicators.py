@@ -114,12 +114,12 @@ def threatfox(old):
     data = get('https://threatfox-api.abuse.ch/api/v1/', body={'query': 'get_iocs', 'days': 7})
     if data.get('query_status') not in ('ok', 'no_result'):
         raise ValueError('ThreatFox answered ' + str(data.get('query_status')))
-    print('ThreatFox status', data.get('query_status'), type(data.get('data')).__name__, len(data.get('data') or []), sorted((data.get('data') or [{}])[0].keys()) if isinstance(data.get('data'), list) and data.get('data') else str(data.get('data'))[:200])  # PROBE
-    print('ThreatFox types', __import__('collections').Counter(e.get('ioc_type') for e in (data.get('data') or []) if isinstance(e, dict)))  # PROBE
     rows = []
     for entries in [data.get('data') or []]:
         for e in entries:
-            t, val = e.get('ioc_type', ''), e.get('ioc_value', '')
+            if e.get('is_compromised'):                     # a legitimate site that was hacked: too broad to match
+                continue
+            t, val = e.get('ioc_type', ''), e.get('ioc') or e.get('ioc_value') or ''
             if t == 'ip:port':
                 val = val.rsplit(':', 1)[0]
             elif t == 'url':
@@ -128,7 +128,7 @@ def threatfox(old):
                 continue
             ioc_id = e.get('id') or e.get('ioc_id') or ''
             ref = 'https://threatfox.abuse.ch/ioc/%s/' % ioc_id if str(ioc_id).isdigit() else ''
-            r = item(val, 'ThreatFox', e.get('malware_printable'), day(e.get('first_seen_utc')), ref, e.get('confidence_level'))
+            r = item(val, 'ThreatFox', e.get('malware_printable'), day(e.get('first_seen') or e.get('first_seen_utc')), ref, e.get('confidence_level'))
             if r:
                 rows.append(r)
     cutoff = (NOW - dt.timedelta(days=KEEP_DAYS)).strftime('%Y-%m-%d')
