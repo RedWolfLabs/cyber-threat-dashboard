@@ -32,10 +32,43 @@ FEEDS={
  'The Record':'https://therecord.media/feed/',
  'CyberScoop':'https://cyberscoop.com/feed/',
  'Cybersecurity Dive':'https://www.cybersecuritydive.com/feeds/news/',
+ # Added Dec 2026: vendor security advisories for the edge and remote-access products attackers exploit most.
+ # They name the product (FortiOS, PAN-OS, NetScaler, Connect Secure, ASA), so the Operations app matches them to
+ # a client's technology list before the flaws reach the CISA catalog. Citrix and VMware (Broadcom) publish no
+ # usable feed (both portals render in the browser), so their flaws arrive through KEV and the news sources.
+ 'Cisco Security Advisories':'https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml',
+ 'Palo Alto Networks Security Advisories':'https://security.paloaltonetworks.com/rss.xml',
+ 'Ivanti Security Advisories':'https://www.ivanti.com/blog/topics/security-advisory/rss',
+ # Added Dec 2026: sector feeds. Items carry a sector, so the app can bring them forward for clients in that sector.
+ 'Health-ISAC':'https://health-isac.org/feed/',
+ 'HIPAA Journal':'https://www.hipaajournal.com/feed/',
+ 'Dragos':'https://www.dragos.com/blog.rss',
+ 'Industrial Cyber':'https://industrialcyber.co/feed/',
+ 'SecurityWeek ICS/OT':'https://www.securityweek.com/category/ics-ot/feed/',
+ # Added Dec 2026: more sector feeds. Banking, channel and accounting trade press also covers non-security news,
+ # so CYBER_ONLY keeps just their security stories.
+ 'BankInfoSecurity':'https://www.bankinfosecurity.com/rss-feeds',
+ 'American Banker':'https://www.americanbanker.com/feed?rss=true',
+ 'Banking Dive':'https://www.bankingdive.com/feeds/news/',
+ 'MS-ISAC Advisories':'https://www.cisecurity.org/feed/advisories',
+ 'K12 SIX':'https://www.k12six.org/news?format=rss',
+ 'StateScoop':'https://statescoop.com/feed/',
+ 'MSSP Alert':'https://www.msspalert.com/feed',
+ 'ChannelE2E':'https://www.channele2e.com/feed',
+ 'Huntress':'https://www.huntress.com/blog/rss.xml',
+ 'Accounting Today':'https://www.accountingtoday.com/feed?rss=true',
 }
+SECTOR={'Health-ISAC':'healthcare','HIPAA Journal':'healthcare','Dragos':'manufacturing','Industrial Cyber':'manufacturing','SecurityWeek ICS/OT':'manufacturing','CISA ICS Advisories':'manufacturing',
+ 'BankInfoSecurity':'finance','American Banker':'finance','Banking Dive':'finance',
+ 'MS-ISAC Advisories':'government','K12 SIX':'government','StateScoop':'government',
+ 'MSSP Alert':'professional','ChannelE2E':'professional','Huntress':'professional','Accounting Today':'professional'}
+CYBER_ONLY={'American Banker','Banking Dive','StateScoop','ChannelE2E','Accounting Today'}
+CYBER_RE=re.compile(r'cyber|ransomware|breach|hack|phish|malware|vulnerab|exploit|data security|security incident|fraud|scam|deepfake|zero-day|threat actor|attack',re.I)
 # CISA publishes ICS advisories in the same feed: label them so readers can filter them
 def relabel(item):
+ if item['source']=='CISA Advisories' and re.search(r'/ics-medical-advisories/',item['url']):item['source']='CISA ICS Advisories';item['sector']='healthcare';return item
  if item['source']=='CISA Advisories' and re.search(r'/ics(-medical)?-advisories/',item['url']):item['source']='CISA ICS Advisories'
+ if item['source'] in SECTOR:item['sector']=SECTOR[item['source']]
  return item
 HEADERS={'User-Agent':'Mozilla/5.0 (compatible; RedWolfLabs/4.1; public-feed-reader)','Accept':'application/rss+xml,application/atom+xml,application/xml,text/xml,*/*'}
 def fetch(url):
@@ -62,8 +95,9 @@ def parse(source,url):
   if not title or not link.startswith('https://'):continue
   summary=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',summary)).strip()[:400]
   cves=sorted(set(re.findall(r'CVE-\d{4}-\d{4,}',title+' '+summary,re.I)))
+  if source in CYBER_ONLY and not CYBER_RE.search(title+' '+summary):continue
   output.append({'source':source,'title':title[:250],'url':link,'published':published,'summary':summary,'cves':cves})
- if not output:raise ValueError('No usable HTTPS-linked entries')
+ if not output and source not in CYBER_ONLY:raise ValueError('No usable HTTPS-linked entries')
  return output
 def update_news():
  output=[]; errors={}; counts={}
