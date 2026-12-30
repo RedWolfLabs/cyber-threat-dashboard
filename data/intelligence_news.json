@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-30T07:10:42.323821+00:00",
+  "generatedAt": "2026-12-30T09:53:37.016470+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "published": "Wed, 30 Dec 2026 04:16:32 -0500",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "published": "Wed, 30 Dec 2026 03:14:11 -0500",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -105,22 +121,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "published": "Mon, 28 Dec 2026 10:45:22 -0500",
       "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "published": "Mon, 28 Dec 2026 10:23:54 -0500",
-      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-      "published": "Mon, 28 Dec 2026 09:39:18 -0500",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
       "cves": []
     },
     {
@@ -512,6 +512,14 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "published": "Wed, 30 Dec 2026 13:27:59 +0530",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "published": "Wed, 30 Dec 2026 10:48:45 +0530",
@@ -791,11 +799,35 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "published": "Fri, 25 Dec 2026 14:45:38 +0530",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
+      "source": "SecurityWeek",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "published": "Wed, 30 Dec 2026 09:06:43 +0000",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "published": "Wed, 30 Dec 2026 09:03:21 +0000",
+      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "published": "Wed, 30 Dec 2026 08:22:42 +0000",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "published": "Wed, 30 Dec 2026 07:23:20 +0000",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -844,38 +876,6 @@
       "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
       "published": "Tue, 29 Dec 2026 08:42:00 +0000",
       "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "published": "Tue, 29 Dec 2026 08:22:46 +0000",
-      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "published": "Mon, 28 Dec 2026 12:15:22 +0000",
-      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "published": "Mon, 28 Dec 2026 09:57:23 +0000",
-      "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "published": "Mon, 28 Dec 2026 09:04:53 +0000",
-      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -3327,14 +3327,6 @@
     },
     {
       "source": "UK NCSC",
-      "title": "Outsourced IT? Make Cyber Essentials easier",
-      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
-      "published": "Wed, 02 Dec 2026 12:00:00 +0000",
-      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
-      "cves": []
-    },
-    {
-      "source": "UK NCSC",
       "title": "NCSC advises urgent action on migration to post-quantum cryptography",
       "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
       "published": "Wed, 02 Dec 2026 12:00:00 +0000",
@@ -3343,10 +3335,10 @@
     },
     {
       "source": "UK NCSC",
-      "title": "NCSC statement on recent post-quantum cryptography research",
-      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
-      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
-      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
+      "title": "Outsourced IT? Make Cyber Essentials easier",
+      "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+      "published": "Wed, 02 Dec 2026 12:00:00 +0000",
+      "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials.",
       "cves": []
     },
     {
@@ -3359,10 +3351,10 @@
     },
     {
       "source": "UK NCSC",
-      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
-      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
+      "title": "NCSC statement on recent post-quantum cryptography research",
+      "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged.",
       "cves": []
     },
     {
@@ -3371,6 +3363,14 @@
       "url": "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
       "published": "Tue, 24 Nov 2026 12:00:00 +0000",
       "summary": "The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "published": "Tue, 24 Nov 2026 12:00:00 +0000",
+      "summary": "How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.",
       "cves": []
     },
     {
@@ -3434,18 +3434,18 @@
     },
     {
       "source": "UK NCSC",
-      "title": "Using TLS to protect data",
-      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
-      "published": "Thu, 15 Oct 2026 12:00:00 +0000",
-      "summary": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions.",
-      "cves": []
-    },
-    {
-      "source": "UK NCSC",
       "title": "Post-quantum updates to our TLS guidance",
       "url": "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance",
       "published": "Thu, 15 Oct 2026 12:00:00 +0000",
       "summary": "The NCSC publishes its recommendations for configuring post-quantum cryptography in TLS. Now is time to migrate.",
+      "cves": []
+    },
+    {
+      "source": "UK NCSC",
+      "title": "Using TLS to protect data",
+      "url": "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data",
+      "published": "Thu, 15 Oct 2026 12:00:00 +0000",
+      "summary": "Recommended profiles to securely configure TLS for the most common versions and scenarios, with additional guidance for managing older versions.",
       "cves": []
     },
     {
@@ -3832,14 +3832,6 @@
       "url": "https://www.cyber.gov.au/alert/critical-vulnerabilities-in-citrix-netscaler-adc-and-citrix-netscaler-gateway-products",
       "published": "Thu, 01 Oct 2026 10:39:24 +1000",
       "summary": "Alert for organisations to implement a high-priority patch addressing new vulnerabilities, under active exploitation in Citrix NetScaler ADC and Citrix NetScaler Gateway products.",
-      "cves": []
-    },
-    {
-      "source": "Australian Cyber Security Centre",
-      "title": "Risks of AI misalignment to Australian organisations",
-      "url": "https://www.cyber.gov.au/alert/risks-of-ai-misalignment-to-australian-organisations",
-      "published": "Fri, 25 Sep 2026 09:43:51 +1000",
-      "summary": "Alert on the risks of AI misalignment to Australian organisations, with mitigation advice and guidance on secure AI practices for organisations.",
       "cves": []
     },
     {
@@ -4267,7 +4259,7 @@
     "FBI IC3": 5,
     "UK NCSC": 20,
     "Canadian Centre for Cyber Security": 35,
-    "Australian Cyber Security Centre": 11,
+    "Australian Cyber Security Centre": 10,
     "CERT Coordination Center": 15,
     "Krebs on Security": 10,
     "The Record": 5,
