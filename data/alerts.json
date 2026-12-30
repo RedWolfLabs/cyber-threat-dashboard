@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:21:42.643050+00:00",
+  "generatedAt": "2026-12-30T07:39:04.888379+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -8,11 +8,20 @@
   },
   "sourceCounts": {
     "kev": 1874,
-    "nvd": 3229,
+    "nvd": 3153,
     "epss": 4334
   },
-  "newAlerts": 0,
+  "newAlerts": 1,
   "history": [
+    {
+      "key": "CVSS_CRITICAL:CVE-2026-160458",
+      "cve": "CVE-2026-160458",
+      "rule": "CVSS_CRITICAL",
+      "severity": "Critical",
+      "detail": "CVSS 9.8 (threshold 9)",
+      "source": "NVD",
+      "detectedAt": "2026-12-30T07:39:04.888379+00:00"
+    },
     {
       "key": "CVSS_CRITICAL:CVE-2023-54432",
       "cve": "CVE-2023-54432",
