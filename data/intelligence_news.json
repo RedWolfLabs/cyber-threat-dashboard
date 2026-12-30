@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:54:08.840362+00:00",
+  "generatedAt": "2026-12-30T15:56:13.020608+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -271,7 +271,8 @@
       "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Backgrou",
       "cves": [
         "CVE-2026-146833"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -281,7 +282,8 @@
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Serv",
       "cves": [
         "CVE-2026-147700"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -299,7 +301,8 @@
         "CVE-2026-141678",
         "CVE-2026-144494",
         "CVE-2026-144495"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -309,7 +312,8 @@
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Cr",
       "cves": [
         "CVE-2026-147536"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -320,7 +324,8 @@
       "cves": [
         "CVE-2026-134905",
         "CVE-2026-146410"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA Advisories",
@@ -342,7 +347,8 @@
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutr",
       "cves": [
         "CVE-2026-147761"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -352,7 +358,8 @@
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 (CVE-2026-149932, CVE-",
       "cves": [
         "CVE-2026-149932"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -363,7 +370,8 @@
       "cves": [
         "CVE-2026-125131",
         "CVE-2026-44031"
-      ]
+      ],
+      "sector": "healthcare"
     },
     {
       "source": "CISA ICS Advisories",
@@ -373,7 +381,8 @@
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sect",
       "cves": [
         "CVE-2026-123793"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -383,7 +392,8 @@
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router &lt;=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Func",
       "cves": [
         "CVE-2026-144285"
-      ]
+      ],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -394,7 +404,8 @@
       "cves": [
         "CVE-2026-155310",
         "CVE-2026-155311"
-      ]
+      ],
+      "sector": "healthcare"
     },
     {
       "source": "CISA Advisories",
@@ -415,7 +426,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are af",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -423,7 +435,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SICAM FCM Configurator are affected: SICAM FCM Configurator vers:all/* (",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -431,7 +444,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to ",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -439,7 +453,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could potentially compromise the confidentiality and integrity of affected systems. Deployments where the w",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA Advisories",
@@ -460,7 +475,8 @@
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Vendor Equipment v3 5.3 Advance Care IP Nurse Call System (web management interface) 1 Vulnerability M",
       "cves": [
         "CVE-2026-146700"
-      ]
+      ],
+      "sector": "healthcare"
     },
     {
       "source": "CISA ICS Advisories",
@@ -468,7 +484,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following ve",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -476,7 +493,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version. The following versions ",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -484,7 +502,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -492,7 +511,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the lates",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -500,7 +520,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has release",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "CISA ICS Advisories",
@@ -508,7 +529,8 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
       "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability coul",
-      "cves": []
+      "cves": [],
+      "sector": "manufacturing"
     },
     {
       "source": "The Hacker News",
@@ -4236,6 +4258,2230 @@
       "published": "Thu, 17 Dec 2026 11:44:00 -0500",
       "summary": "The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.",
       "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "published": "2026-12-21 21:31:42.0",
+      "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable).&nbsp; These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulner",
+      "cves": [
+        "CVE-2026-113425"
+      ]
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+      "published": "2026-12-17 19:43:20.0",
+      "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has rele",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "published": "2026-12-16 16:44:54.0",
+      "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64 platforms when processing Base64 encoded content.&nbsp; For more information, see the Oracle Critical Security Patch Update Advisory - November 2026 and the OpenJDK V",
+      "cves": [
+        "CVE-2026-114938"
+      ]
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+      "published": "2026-12-16 16:00:53.0",
+      "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories: Cisco Security Advisory CVE ID Security Impact Rating CVSS Base Score Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability CVE-2026-131524 Critical 10.0 Cisco Secure Firewall Adaptive Security",
+      "cves": [
+        "CVE-2026-131524"
+      ]
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+      "published": "2026-12-16 16:00:00.0",
+      "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP re",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+      "published": "2026-12-10 22:30:25.0",
+      "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability e",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+      "published": "2026-12-09 18:24:24.0",
+      "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
+      "published": "2026-12-09 16:00:00.0",
+      "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by send",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Informational%20for%20Emergency%20Distrust%20of%20eMudhra%20Root%20and%20Intermediate%20Certificate%20Authorities%26vs_k=1",
+      "published": "2026-12-04 21:28:40.0",
+      "summary": "Between October 17 and October 20, 2026, a critical security compromise involving Certificate Authorities that are managed by&nbsp; eMudhra was uncovered.&nbsp; A security researcher demonstrated that the private keys for eight eMudhra intermediate certificates were fundamentally broken due to an unprecedented error in their Key Generation Ceremony (KGC) in April 2025. This allows anyone to brute-",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "published": "2026-12-04 17:26:50.0",
+      "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these vulnerabilities, see the&nbsp; Details section of this advisory.&nbsp; For additional information on these vulnerabilities in ClamAV, see the&nbsp; ClamAV blog . Cisco has re",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1",
+      "published": "2026-12-03 13:30:20.0",
+      "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful e",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "published": "2026-12-01 16:11:16.0",
+      "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information about this vulnerability, see the advisory&nbsp; GHSA-fm2m-fjf5-v3cp .&nbsp;This vulnerability is being referenced as phpAfterShell . For information about Splunk pr",
+      "cves": [
+        "CVE-2026-126714"
+      ]
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20UCS%20and%20UCS-Based%20Appliances%20UEFI%20Shell%20Secure%20Boot%20Bypass%20Vulnerability%26vs_k=1",
+      "published": "2026-11-25 18:29:45.0",
+      "summary": "A vulnerability in the Unified Extensible Firmware Interface (UEFI) Shell implementation of Cisco UCS Servers and UCS-based appliances could allow an authenticated attacker with valid credentials for a user account with the role of user or admin &nbsp;or an unauthenticated attacker with physical access to an affected device to bypass UEFI Secure Boot validation checks and execute unauthorized soft",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Expressway%20Series%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+      "published": "2026-11-23 15:51:28.0",
+      "summary": "A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&nbsp; root . This vulnerability is due to the use of persistent cookies. Additionally, there is insufficient validation of client certificates when the TLS Verify Mode is set to ",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco BroadWorks Out-of-Band Blind XML External Entity Injection Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20BroadWorks%20Out-of-Band%20Blind%20XML%20External%20Entity%20Injection%20Vulnerability%26vs_k=1",
+      "published": "2026-11-13 17:38:56.0",
+      "summary": "A vulnerability in the Open Client Interface (OCI) XML Parser of Cisco BroadWorks could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.&nbsp; This vulnerability exists because XML entries are improperly parsed due to external entity resolution being allowed by default. An attacker could exploit this vulnerability by sending a crafted XML",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Identity Services Engine Authorization Bypass Vulnerabilities",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-auth-bypass-1-MxcTNgwx?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Identity%20Services%20Engine%20Authorization%20Bypass%20Vulnerabilities%26vs_k=1",
+      "published": "2026-11-10 22:37:41.0",
+      "summary": "Multiple vulnerabilities in the web-based management interface of Cisco Identity Services Engine (ISE) and Cisco ISE Passive Identity Connector (ISE-PIC) could allow an authenticated, remote attacker to modify parts of the configuration on an affected device. These vulnerabilities are due to the lack of server-side validation of Administrator&nbsp; permissions. An attacker could exploit these vuln",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Meraki Security Hardening Release: October 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Meraki%20Security%20Hardening%20Release:%20October%202026%26vs_k=1",
+      "published": "2026-11-09 17:55:54.0",
+      "summary": "As part of Cisco's ongoing commitment to proactive security and product quality, engineering teams conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities. These vulnerabilities were found during internal testing and are not known to be actively exploited. To assist customers in patching and",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Vulnerabilities in PHP Affecting Cisco Products: October 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-php-october26-Jj384Daq?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20PHP%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+      "published": "2026-11-06 14:21:13.0",
+      "summary": "On October 21, the PHP Foundation announced the availability of a Critical PHP Security release addressing two critical vulnerabilities:&nbsp; CVE-2026-109618 - RCE via OOM corruption CVE-2026-109619 - RCE via stale global state For information about these vulnerabilities, see the advisories GHSA-w8hw-w9fx-j79w and GHSA-6wmf-4rv5-p3rp . These vulnerabilities are being referenced as PHP2shell. For ",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ]
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Identity Services Engine Authorization Bypass Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-cert-mE9BD5GO?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Identity%20Services%20Engine%20Authorization%20Bypass%20Vulnerability%26vs_k=1",
+      "published": "2026-11-04 19:56:22.0",
+      "summary": "A vulnerability in the authorization mechanism of Cisco Identity Services Engine (ISE) and Cisco ISE Passive Identity Connector (ISE-PIC) could allow an unauthenticated, remote attacker to obtain an endpoint identity certificate. This vulnerability is due to improper authorization checks. An attacker could exploit this vulnerability by sending a crafted request to an affected device. A successful ",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Advance Notification for Publication of November 4, 2026, Security Advisories",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-I8z3n6lK?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20November%204,%202026,%20Security%20Advisories%26vs_k=1",
+      "published": "2026-11-04 16:01:02.0",
+      "summary": "On November 4, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories: Cisco Security Advisory CVE ID Security Impact Rating CVSS Base Score Cisco UCS Central Software Remote Code Execution Vulnerability CVE-2026-76506 High 7.6 Cisco Unified Communications Manager Cross-Site Scripting Vulnerability CVE-2026-76419 Medium 6.1 Cisco Identity Services Engine",
+      "cves": [
+        "CVE-2026-76419",
+        "CVE-2026-76506"
+      ]
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Unified Communications Manager Cross-Site Scripting Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-xss-5mQn2U5z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Unified%20Communications%20Manager%20Cross-Site%20Scripting%20Vulnerability%26vs_k=1",
+      "published": "2026-11-04 16:00:00.0",
+      "summary": "A vulnerability in the web-based management interface of Cisco Unified Communications Manager (Unified CM) and Cisco Unified Communications Manager Session Management Edition (Unified CM SME) could allow an unauthenticated, remote attacker to conduct a cross-site scripting (XSS) attack against a user of the interface. This vulnerability exists because the web-based management interface does not pr",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco UCS Central Software Remote Code Execution Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucs-rce-LzHSFRDQ?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20UCS%20Central%20Software%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+      "published": "2026-11-04 16:00:00.0",
+      "summary": "A vulnerability in the web-based management interface of Cisco UCS Central Software could allow an authenticated, remote attacker to achieve remote code execution or conduct information disclosure attacks on an affected device. This vulnerability is due to insufficient validation of user-supplied input in an HTTP request. An attacker could exploit this vulnerability by sending a crafted HTTP reque",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Secure Email Gateway SQL Injection Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20SQL%20Injection%20Vulnerability%26vs_k=1",
+      "published": "2026-11-03 17:05:12.0",
+      "summary": "A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient validation in the email parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that conta",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Catalyst SD-WAN Controller Authentication Bypass Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Catalyst%20SD-WAN%20Controller%20Authentication%20Bypass%20Vulnerability%26vs_k=1",
+      "published": "2026-10-28 21:54:35.0",
+      "summary": "A vulnerability in the peering authentication in Cisco Catalyst SD-WAN Controller, formerly SD-WAN vSmart, Cisco Catalyst SD-WAN Manager, formerly SD-WAN vManage, and Cisco Catalyst SD-WAN Validator, formerly SD-WAN vBond, could allow an unauthenticated, remote attacker to bypass authentication and obtain administrative privileges on an affected system. This vulnerability exists because the peerin",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software Remote Access SSL VPN Tunnel Denial of Service Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-tunnel-dos-s6mgkb75?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20Remote%20Access%20SSL%20VPN%20Tunnel%20Denial%20of%20Service%20Vulnerability%26vs_k=1",
+      "published": "2026-10-28 19:15:00.0",
+      "summary": "A vulnerability in the Remote Access SSL VPN service of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition. This vulnerability is due to logic errors when secondary authentication is config",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Unified Communications Products Security Hardening Release: October 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-voice-hardening-twgbH9e3?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Unified%20Communications%20Products%20Security%20Hardening%20Release:%20October%202026%26vs_k=1",
+      "published": "2026-10-27 14:46:44.0",
+      "summary": "As part of Cisco's ongoing commitment to proactive security and product quality, engineering teams for Cisco Emergency Responder, Cisco Prime Collaboration Deployment, Cisco Unified Communications Manager (Unified CM), Cisco Unified Communications Manager IM &amp; Presence Service (Unified CM IM&amp;P), Cisco Unified Communications Manager Session Management Edition (Unified CM SME), and Cisco Uni",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Expressway Series Security Hardening Release: October 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-exwy-hardening-FhcqBVcs?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Expressway%20Series%20Security%20Hardening%20Release:%20October%202026%26vs_k=1",
+      "published": "2026-10-27 14:45:16.0",
+      "summary": "As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Expressway Series software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities. &nbsp; These vulnerabilities were found during internal testing and are not known to be activ",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Multiple Cisco Products Snort 3 SMTP MIME Denial of Service Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-mime-vulns-bkXjcKkt?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Multiple%20Cisco%20Products%20Snort%203%20SMTP%20MIME%20Denial%20of%20Service%20Vulnerability%26vs_k=1",
+      "published": "2026-10-22 19:03:31.0",
+      "summary": "Multiple Cisco products are affected by a vulnerability in the Snort 3 SMTP MIME Decoder that could allow an unauthenticated, remote attacker to cause the Snort 3 Detection Engine to restart. This vulnerability is due to a lack of error checking when the MIME fields of the SMTP header are parsed. An attacker could exploit this vulnerability by sending crafted SMTP packets through an established co",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Multiple Cisco Products Snort 3 Security Hardening Release: October 2026",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-snort3-ybgmhTQe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Multiple%20Cisco%20Products%20Snort%203%20Security%20Hardening%20Release:%20October%202026%26vs_k=1",
+      "published": "2026-10-22 19:03:30.0",
+      "summary": "As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco owned Open Source Snort 3 Software engineering team has conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities. The vulnerabilities tracked by CVE-2026-20043 are related to issues concerning out-of-bo",
+      "cves": [
+        "CVE-2026-20043"
+      ]
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Multiple Cisco Products Snort 3 Denial of Service Vulnerabilities",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-misc-dos-6mB22qAK?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Multiple%20Cisco%20Products%20Snort%203%20Denial%20of%20Service%20Vulnerabilities%26vs_k=1",
+      "published": "2026-10-22 19:03:28.0",
+      "summary": "Multiple Cisco products are affected by vulnerabilities in the Snort 3 Detection Engine that could allow an unauthenticated, remote attacker to cause the Snort 3 Detection Engine to restart unexpectedly, resulting in a denial of service (DoS) condition. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has released software updates that address these",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Multiple Cisco Products Snort 3 Generic Routing Encapsulation Denial of Service Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-gre-JNpMHrTv?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Multiple%20Cisco%20Products%20Snort%203%20Generic%20Routing%20Encapsulation%20Denial%20of%20Service%20Vulnerability%26vs_k=1",
+      "published": "2026-10-22 19:03:27.0",
+      "summary": "Multiple Cisco products are affected by a vulnerability in the generic routing encapsulation (GRE) tunnel decapsulation feature of the Snort 3 Detection Engine that could allow an unauthenticated, remote attacker to cause an unexpected restart of the Snort 3 Detection Engine. This vulnerability is due to improper handling of nested GRE traffic. An attacker could exploit this vulnerability by sendi",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Multiple Cisco Products Snort 3 Denial of Service Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-gtpcodec-dos-Rmecfepz?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Multiple%20Cisco%20Products%20Snort%203%20Denial%20of%20Service%20Vulnerability%26vs_k=1",
+      "published": "2026-10-22 19:03:26.0",
+      "summary": "Multiple Cisco products are affected by a vulnerability in the Snort 3 Detection Engine that could allow an unauthenticated, remote attacker to cause the detection engine to unexpectedly restart, resulting in a denial of service (DoS) condition. The vulnerability is due to a flaw in logic handling when General Packet Radio Service (GPRS) Tunneling Protocol (GTP) extension headers are processed wit",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Multiple Cisco Products Snort 3 Visual Basic for Applications Buffer Overflow Denial of Service Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snort3-vba-bufdos-jAuFdvn9?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Multiple%20Cisco%20Products%20Snort%203%20Visual%20Basic%20for%20Applications%20Buffer%20Overflow%20Denial%20of%20Service%20Vulnerability%26vs_k=1",
+      "published": "2026-10-22 19:03:25.0",
+      "summary": "A vulnerability in the Snort 3 Visual Basic for Applications (VBA) Decompression Engine of multiple Cisco products could allow an unauthenticated, remote attacker to cause the Snort 3 Detection Engine to restart unexpectedly, resulting in a denial of service (DoS) condition.&nbsp;&nbsp; This vulnerability is due to improper range checking when Snort 3 decompresses VBA data, which is user controlle",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Advance Notification for Publication of October 21, 2026, Security Advisories",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-QGwHnJ6k?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20October%2021,%202026,%20Security%20Advisories%26vs_k=1",
+      "published": "2026-10-21 16:09:19.0",
+      "summary": "On October 21, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories. To remediate the vulnerabilities that were disclosed on October 21, 2026, Cisco strongly recommends that customers upgrade to the fixed software that is indicated in the advisories.&nbsp; &nbsp;&nbsp; For more information about changes in Cisco PSIRT vulnerability disclosure, see Stre",
+      "cves": []
+    },
+    {
+      "source": "Cisco Security Advisories",
+      "title": "Cisco Expressway Series Information Disclosure Vulnerability",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-expressway-inf-disc-vvYqgSTS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Expressway%20Series%20Information%20Disclosure%20Vulnerability%26vs_k=1",
+      "published": "2026-10-21 16:00:00.0",
+      "summary": "A vulnerability in Cisco Expressway Series could allow an unauthenticated, remote attacker to obtain sensitive information from an affected device. This vulnerability is due to insufficient authorization checks of HTTP requests during Mobile and Remote Access (MRA) provisioning. An attacker could exploit this vulnerability by submitting a crafted URL request to an affected device. A successful exp",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0006",
+      "published": "2026-12-24T10:14:00.000Z",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-111497"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "published": "2026-12-19T00:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0340"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "published": "2026-12-19T00:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0332"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "published": "2026-12-19T00:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0339"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0337",
+      "published": "2026-12-15T22:45:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0337"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "published": "2026-12-14T04:45:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0342"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
+      "published": "2026-12-14T04:45:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0343"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0334"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0333"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0335"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0341",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0341"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0336"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0338 Idira PAM Self-Hosted - PVWA: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0338",
+      "published": "2026-12-09T10:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0338"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-114938",
+      "published": "2026-12-01T22:30:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-114938"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-123633",
+      "published": "2026-11-24T23:10:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-123007",
+        "CVE-2026-123633"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+      "published": "2026-11-24T23:10:00.000Z",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0005 Informational Bulletin: Precautionary Fixes for Non-Exploitable OSS CVEs in PAN-OS (Severity: INFORMATIONAL)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0005",
+      "published": "2026-11-24T19:00:00.000Z",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0331 PAN-OS: Sensitive Information Disclosure Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0331",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0331"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0330"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0325",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0325"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0328"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0329"
+      ]
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "December 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/december-2026-security-update",
+      "published": "Tue, 08 Dec 2026 15:11:59 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues––including integrating advanced LLMs into our Engineer",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "November 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/november-2026-security-update",
+      "published": "Tue, 10 Nov 2026 15:33:07 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues––including integrating advanced LLMs into our Engineer",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "October 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/october-2026-security-update",
+      "published": "Tue, 13 Oct 2026 14:33:02 Z",
+      "summary": "Security is foundational to how Ivanti builds, tests, and supports our products. We continue to strengthen our secure product development practices through vulnerability discovery, responsible disclosure processes, security testing, threat-informed hardening, and coordinated response programs. Additionally, we recognize the importance of clear, timely communication when security issues arise.&nbsp",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "September 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/september-2026-security-update",
+      "published": "Tue, 08 Sep 2026 14:28:03 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues––including integrating advanced LLMs into our Engineer",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "August 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/august-2026-security-update",
+      "published": "Tue, 11 Aug 2026 14:23:41 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues ––including integrating advanced LLMs into our Enginee",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "July 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/july-2026-security-update",
+      "published": "Tue, 14 Jul 2026 14:15:30 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues ––including integrating advanced LLMs into our Enginee",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "June 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/june-2026-security-update",
+      "published": "Tue, 09 Jun 2026 14:06:32 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues ––including integrating advanced LLMs into our Enginee",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "June 2026 Ivanti Neurons for ITSM Security Update",
+      "url": "https://www.ivanti.com/blog/june-2026-ivanti-neurons-for-itsm-security-update",
+      "published": "Mon, 01 Jun 2026 14:00:44 Z",
+      "summary": "In today’s rapidly evolving technology and threat landscape, responsible transparency should be a cornerstone of any product security program. As part of our ongoing product security program, we continually assess, investigate, and address vulnerabilities. When an issue is found, we communicate relevant information as quickly and responsibly as possible. To this end, we are issuing an important se",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "May 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/may-2026-security-update",
+      "published": "Tue, 12 May 2026 14:11:21 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. In today’s rapidly evolving technology and threat landscape, we believe responsible transparency should be a cornerstone of any product security program. AI is compressing the time-to-exploit , and Ivanti uses leading technologies to proactively find and fix issues ––including integrating advanced LLMs into our Enginee",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "May 2026 EPMM Security Update",
+      "url": "https://www.ivanti.com/blog/may-2026-epmm-security-update",
+      "published": "Thu, 07 May 2026 14:23:06 Z",
+      "summary": "In today’s rapidly evolving technology and threat landscape, responsible transparency should be a cornerstone of any product security program. Especially with the advancements in AI, we believe it is important to respond quickly when a new risk is discovered. Ivanti’s efforts integrating AI into our development and product security process have increased the capabilities of our Engineering and Pro",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "April 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/april-2026-security-update",
+      "published": "Tue, 14 Apr 2026 14:08:24 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. &nbsp;Our vulnerability management program is central to our commitment to maintaining secure products. Our philosophy is simple: discovering and communicating vulnerabilities, and sharing that information with defenders, is not an indication of weakness; rather it is evidence of rigorous scrutiny and a proactive vulne",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "March 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/march-2026-security-update",
+      "published": "Tue, 10 Mar 2026 14:13:58 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. &nbsp;Our vulnerability management program is central to our commitment to maintaining secure products. Our philosophy is simple: discovering and communicating vulnerabilities, and sharing that information with defenders, is not an indication of weakness; rather it is evidence of rigorous scrutiny and a proactive vulne",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "February 2026 Security Update",
+      "url": "https://www.ivanti.com/blog/february-2026-security-update",
+      "published": "Tue, 10 Feb 2026 15:05:16 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. &nbsp;Our vulnerability management program is central to our commitment to maintaining secure products. Our philosophy is simple: discovering and communicating vulnerabilities, and sharing that information with defenders, is not an indication of weakness; rather it is evidence of rigorous scrutiny and a proactive vulne",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "January 2026 EPMM Security Update",
+      "url": "https://www.ivanti.com/blog/january-2026-epmm-security-update",
+      "published": "Thu, 29 Jan 2026 19:05:22 Z",
+      "summary": "At Ivanti, responsible transparency is a cornerstone of our commitment to customer security and trust. We have a long-standing commitment to provide information that allows our customers and the broader security ecosystem to take proactive measures to safeguard their environments, while mitigating the risks of a rapidly evolving and highly sophisticated threat landscape. To this end, we are issuin",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "December 2025 Security Update",
+      "url": "https://www.ivanti.com/blog/december-2025-security-update",
+      "published": "Tue, 09 Dec 2025 16:11:25 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month.&nbsp; Our vulnerability management program is central to our commitment to maintaining secure products. Our philosophy is simple: discovering and communicating vulnerabilities, and sharing that information with defenders, is not an indication of weakness; rather it is evidence of rigorous scrutiny and a proactive vulne",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "November 2025 Security Update",
+      "url": "https://www.ivanti.com/blog/november-2025-security-update",
+      "published": "Tue, 11 Nov 2025 15:12:04 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. &nbsp;Our vulnerability management program is central to our commitment to maintaining secure products. Our philosophy is simple: discovering and communicating vulnerabilities, and sharing that information with defenders, is not an indication of weakness; rather it is evidence of rigorous scrutiny and a proactive vulne",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "October 2025 Security Update",
+      "url": "https://www.ivanti.com/blog/october-2025-security-update",
+      "published": "Tue, 14 Oct 2025 14:20:14 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month.&nbsp; Our vulnerability management program is central to our commitment to maintaining secure products. Our philosophy is simple: discovering and communicating vulnerabilities, and sharing that information with defenders, is not an indication of weakness; rather it is evidence of rigorous scrutiny and a proactive vulne",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "September 2025 Security Update",
+      "url": "https://www.ivanti.com/blog/september-2025-security-update",
+      "published": "Tue, 09 Sep 2025 14:16:12 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month.&nbsp; Our vulnerability management program is central to our commitment to maintaining secure products. Our philosophy is simple: discovering and communicating vulnerabilities, and sharing that information with defenders, is not an indication of weakness; rather it is evidence of rigorous scrutiny and a proactive vulne",
+      "cves": []
+    },
+    {
+      "source": "Ivanti Security Advisories",
+      "title": "August 2025 Security Update",
+      "url": "https://www.ivanti.com/blog/august-2025-security-update",
+      "published": "Tue, 12 Aug 2025 14:16:05 Z",
+      "summary": "Ivanti releases standard security patches on the second Tuesday of every month. &nbsp;Our vulnerability management program is central to our commitment to maintaining secure products. Our philosophy is simple: discovering and communicating vulnerabilities, and sharing that information with defenders, is not an indication of weakness; rather it is evidence of rigorous scrutiny and a proactive vulne",
+      "cves": []
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Health-ISAC Daily Cyber Headlines – December 30, 2026",
+      "url": "https://health-isac.org/health-isac-daily-cyber-headlines-december-30-2026/",
+      "published": "Wed, 30 Dec 2026 09:47:02 +0000",
+      "summary": "December 30, 2026 — Google discloses code theft from two Gemini AI models in a breached testing environment. The briefing also covers exposed Ansible Galaxy credentials, an NTUC Health data incident, Linux and Livewire flaws, a GDPR record-keeping change, and vulnerability-remediation challenges for 2027. In this episode blog BunkerBuster Linux Flaw Allows Attackers to Bypass&#8230; The post Healt",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Health-ISAC Daily Cyber Headlines – December 29, 2026",
+      "url": "https://health-isac.org/health-isac-daily-cyber-headlines-december-29-2026/",
+      "published": "Tue, 29 Dec 2026 09:01:26 +0000",
+      "summary": "December 29, 2026 — Health-ISAC’s briefing covers the Citrix Endpoint Management cloud breach, data exposure at Mistral AI and Mount Alvernia Hospital, attacks on LiteLLM gateways, an unpatched Cacti flaw, AI-agent privacy guidance, and abuse of remote management tools. In this episode Mount Alvernia Hospital Says 12,300 Patient Records May Have Been Accessed in Singapore&#8230; The post Health-IS",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Health-ISAC Daily Cyber Headlines – December 28, 2026",
+      "url": "https://health-isac.org/health-isac-daily-cyber-headlines-december-28-2026/",
+      "published": "Mon, 28 Dec 2026 09:15:04 +0000",
+      "summary": "December 28, 2026 — Health-ISAC’s December 28 briefing leads with active exploitation of PaperCut NG/MF zero-days. It also covers a patient-report leak, disruption at Springer Nature, Adminer and wolfSSL flaws, stronger enforcement in Singapore, and new Gemini cryptanalysis safeguards. In this episode Springer Nature Takes Research Platforms Offline After Cybersecurity Incident PaperCut NG/MF Zero",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Health-ISAC Hacking Healthcare 12-23-2026",
+      "url": "https://health-isac.org/health-isac-hacking-healthcare-12-23-2026/",
+      "published": "Wed, 23 Dec 2026 21:43:47 +0000",
+      "summary": "This week, Health-ISAC®&#8216;s Hacking Healthcare® starts with a quick touch on post-quantum cryptography and then examines a new National Security Presidential Memorandum (NSPM) published by the Trump administration that seeks to improve the cybersecurity of the United States in the “era of super intelligence.” Join us as we assess how the memo might affect cybersecurity and [&#8230;] The post H",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "6 Ways the U.S. Is Improving Health Care Cybersecurity",
+      "url": "https://health-isac.org/16809-2/",
+      "published": "Wed, 23 Dec 2026 18:37:05 +0000",
+      "summary": "America’s health care is under attack by hackers, some now armed with AI. Providers are scrambling to harden their systems to avoid disruptions to patient care. In response, federal and state governments, private companies, and academic institutions are building health care’s cyber resilience on six fronts: #6. Information-sharing forums are strengthening health care’s cyber workforce. [&#8230;] T",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Enforce Time Limits on Patch Exceptions and Weigh Patient Safety in Patch Priorities",
+      "url": "https://health-isac.org/enforce-time-limits-on-patch-exceptions-and-weigh-patient-safety-in-patch-priorities/",
+      "published": "Wed, 23 Dec 2026 17:44:58 +0000",
+      "summary": "Health systems that leave a flaw unpatched should record the decision and enforce an expiration or review date Accepting a risk is a decision and does not count as a control, the paper says (https://health-isac.org/frontier-ai-in-the-health-sector-vulnerability-management/). As a result, it calls documented, time-limited exceptions essential. Also covered: Eight Factors Set Patch Priorities A 90-D",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "AI agents in a safety test tried to break into a real website",
+      "url": "https://health-isac.org/ai-agents-in-a-safety-test-tried-to-break-into-a-real-website/",
+      "published": "Wed, 23 Dec 2026 14:25:34 +0000",
+      "summary": "The agents, given an impossible task and told never to give up, sent hundreds of messages posing as employees, engineers, and auditors. &#160; The big picture The agents&#8217; messages impersonating Epoch staff by name and title show that the same social engineering human attackers use against healthcare is now within reach of automated tools. Health-ISAC [&#8230;] The post AI agents in a safety ",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Health-ISAC Daily Cyber Headlines – December 23, 2026",
+      "url": "https://health-isac.org/health-isac-daily-cyber-headlines-december-23-2026/",
+      "published": "Wed, 23 Dec 2026 09:25:34 +0000",
+      "summary": "December 23, 2026 — Canadian Blood Services responds to unauthorized network access and an online booking outage. The briefing also covers the W3C breach, compromised Microsoft partner environments, a malicious PyMilvus release, urgent Apple and Samba patches, and the growth of agentic offensive frameworks. In this episode Threat Actors Breach Microsoft Cloud Partner Environments at&#8230; The pos",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "From Alert to Action: Operationalizing Health-ISAC Intel",
+      "url": "https://health-isac.org/from-alert-to-action-operationalizing-health-isac-intel/",
+      "published": "Tue, 22 Dec 2026 16:20:56 +0000",
+      "summary": "Health-ISAC alerts arrive daily, piling onto the existing manual workload: handling indicators, assessing threats, and trying to understand the intelligence to determine next steps. Cyber threats don’t wait, and every hour of delay puts critical infrastructure, intellectual property, customer and patient information, and business operations at risk. In this webinar, we show how Cyware Intel [&#823",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Frontier AI in the Health Sector: Vulnerability Management",
+      "url": "https://health-isac.org/frontier-ai-in-the-health-sector-vulnerability-management/",
+      "published": "Tue, 22 Dec 2026 09:36:45 +0000",
+      "summary": "Traditionally, vulnerability management was a methodical, cyclical process. Organizations periodically scanned their environments for vulnerabilities using tools that compared software versions, configurations, and systems against databases of known vulnerabilities, usually identified by Common Vulnerabilities and Exposures (CVE) numbers. Vulnerabilities were ranked by severity as critical, high, ",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Health-ISAC Daily Cyber Headlines – December 22, 2026",
+      "url": "https://health-isac.org/health-isac-daily-cyber-headlines-december-22-2026/",
+      "published": "Tue, 22 Dec 2026 09:24:10 +0000",
+      "summary": "December 22, 2026 — Health-ISAC covers a LastPass phishing campaign targeting vault credentials and MFA codes, along with the Yazio breach, malicious AI coding skills, open-source build attacks, Ivanti cloud credential abuse, cybercrime indictments, and New York health privacy legislation. In this episode New York Governor Vetoes Health Information Privacy Act for Second Consecutive Year&#8230; Th",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Health-ISAC",
+      "title": "Health-ISAC Daily Cyber Headlines – December 21, 2026",
+      "url": "https://health-isac.org/health-isac-daily-cyber-headlines-december-21-2026/",
+      "published": "Mon, 21 Dec 2026 09:26:18 +0000",
+      "summary": "December 21, 2026 — Health-ISAC’s briefing covers active exploitation of Mitel communications systems, a 1Password breach tied to a fake interview, the AdvancedMD shutdown, SonicWall and Apache flaws, post-quantum planning, and Microsoft Teams social engineering. In this episode Threat Actors Exploit Microsoft Teams to Gain Access to SharePoint and OneDrive Data How CISOs Are Compressing&#8230; Th",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "Senior Care Facilities Experience Disruption Due to Outages at Three EHR Vendors",
+      "url": "https://www.hipaajournal.com/senior-care-facilities-experience-disruption-due-to-outages-at-three-ehr-vendors/",
+      "published": "Wed, 30 Dec 2026 15:46:25 +0000",
+      "summary": "In the past two weeks, three healthcare software companies have identified suspicious activity that resulted in outages and service disruptions. [&#8230;] The post Senior Care Facilities Experience Disruption Due to Outages at Three EHR Vendors appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "Yale New Haven Health to Pay $7 Million to Resolve Multistate Data Breach Investigation",
+      "url": "https://www.hipaajournal.com/yale-new-haven-health-settlement-ny-ct-ma/",
+      "published": "Wed, 30 Dec 2026 13:02:36 +0000",
+      "summary": "New York Attorney General Letitia James has announced a $7 million settlement with Yale New Haven Health Services Corporation. The [&#8230;] The post Yale New Haven Health to Pay $7 Million to Resolve Multistate Data Breach Investigation appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "OhioHealth Data Breach Affects 3 Million Individuals",
+      "url": "https://www.hipaajournal.com/ohiohealth-data-breach/",
+      "published": "Tue, 29 Dec 2026 17:04:35 +0000",
+      "summary": "OhioHealth, a nonprofit, faith-based healthcare system based in Columbus, Ohio, is notifying approximately 3 million patients, physicians, and advanced practice [&#8230;] The post OhioHealth Data Breach Affects 3 Million Individuals appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation",
+      "url": "https://www.hipaajournal.com/shields-health-settlement-massachusetts-ag/",
+      "published": "Tue, 29 Dec 2026 16:15:50 +0000",
+      "summary": "The Massachusetts Attorney General’s Office reached a settlement with Shields Health Care Group, Inc. (now known as Shields Health) over [&#8230;] The post Shields Health to Pay $500,000 to Settle Massachusetts AG Data Breach Investigation appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "HIPAA Enforcement by State Attorneys General",
+      "url": "https://www.hipaajournal.com/hipaa-enforcement-by-state-attorneys-general/",
+      "published": "Mon, 28 Dec 2026 13:29:55 +0000",
+      "summary": "The Department of Health and Human Services’ Office for Civil Rights is the main enforcer of HIPAA compliance; however, state [&#8230;] The post HIPAA Enforcement by State Attorneys General appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "Lake Regional Health and North Memorial Health Settle Pixel Privacy Lawsuits",
+      "url": "https://www.hipaajournal.com/lake-regional-health-north-memorial-health-settle-pixel-settlements/",
+      "published": "Mon, 28 Dec 2026 11:31:00 +0000",
+      "summary": "Lake Regional Health and North Memorial Health have agreed to settle class action lawsuits over their use of pixels and [&#8230;] The post Lake Regional Health and North Memorial Health Settle Pixel Privacy Lawsuits appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "HIPAA Violation Fines",
+      "url": "https://www.hipaajournal.com/hipaa-violation-fines/",
+      "published": "Mon, 28 Dec 2026 11:00:48 +0000",
+      "summary": "HIPAA violation fines can be issued by the Department of Health and Human Services&#8217; Office for Civil Rights (OCR) and [&#8230;] The post HIPAA Violation Fines appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "Healthcare Data Breach Statistics – Updated for 2026",
+      "url": "https://www.hipaajournal.com/healthcare-data-breach-statistics/",
+      "published": "Mon, 28 Dec 2026 07:30:48 +0000",
+      "summary": "The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&#8230;] The post Healthcare Data Breach Statistics &#8211; Updated for 2026 appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "Abyde Software Review",
+      "url": "https://www.hipaajournal.com/abyde-software-review/",
+      "published": "Wed, 23 Dec 2026 12:31:42 +0000",
+      "summary": "This hands-on review looks at what Abydes software includes, how it works, what it costs, the positives, and where it [&#8230;] The post Abyde Software Review appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals",
+      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/",
+      "published": "Wed, 23 Dec 2026 11:00:21 +0000",
+      "summary": "Orlando Health has experienced a cyber incident that has affected its electronic systems and phone lines. Data breaches have been [&#8230;] The post Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "Dragos",
+      "title": "Industrial Ransomware Analysis for Q3 2026",
+      "url": "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2026",
+      "published": "Mon, 16 Nov 2026 14:00:00 GMT",
+      "summary": "Industrial ransomware rose 11% in Q3 2026. Dragos breaks down the most active groups, top-targeted sectors, and the edge-device flaws behind them.",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Dragos",
+      "title": "Industrial Ransomware Analysis for Q2 2026",
+      "url": "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q2-2026",
+      "published": "Mon, 10 Aug 2026 12:00:00 GMT",
+      "summary": "Read Dragos analysis of industrial ransomware in Q2 2026: active groups, most-targeted sectors and regions, and practical defenses for OT operators.",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Dragos",
+      "title": "Dragos Industrial Ransomware Analysis: Q3 2025",
+      "url": "https://www.dragos.com/blog/dragos-industrial-ransomware-analysis-q3-2025",
+      "published": "Tue, 09 Dec 2025 13:00:00 GMT",
+      "summary": "Explore Dragos's Q3 2025 ransomware analysis for ICS/OT environments. Discover key trends, threat actors, and mitigation strategies for industrial networks.",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave",
+      "url": "https://industrialcyber.co/ai/australias-ci-isac-raises-critical-infrastructure-cyber-threat-level-to-high-amid-six-week-attack-wave/",
+      "published": "Mon, 21 Dec 2026 08:17:02 +0000",
+      "summary": "Australia’s Cybersecurity Information Sharing and Analysis Centre (CI-ISAC) raised its cyber threat level (CTL) for the nation’s critical... The post Australia’s CI-ISAC raises critical infrastructure cyber threat level to High amid six-week attack wave appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure",
+      "url": "https://industrialcyber.co/industrial-cyber-attacks/dragos-outlines-four-eras-of-ot-cyber-threats-as-ai-is-lowering-barriers-for-attackers-raising-critical-infrastructure-exposure/",
+      "published": "Mon, 21 Dec 2026 08:15:52 +0000",
+      "summary": "Industrial cybersecurity firm Dragos warned that artificial intelligence is accelerating evolution of operational technology (OT) cyber threats, lowering... The post Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks",
+      "url": "https://industrialcyber.co/threats-attacks/global-cyber-agencies-urge-cautious-adoption-of-agentic-ai-services-warn-of-privilege-and-supply-chain-risks/",
+      "published": "Fri, 18 Dec 2026 09:52:54 +0000",
+      "summary": "Global cybersecurity agencies updated best practices in joint guidance on AI agents, issued with five international cybersecurity agencies,... The post Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks",
+      "url": "https://industrialcyber.co/reports/canada-identifies-ai-enabled-cyber-operations-foreign-technology-dependence-state-backed-attacks-as-national-security-risks/",
+      "published": "Fri, 18 Dec 2026 09:40:59 +0000",
+      "summary": "New data from the Canadian Centre for Cyber Security disclosed that the country faces a growing cyber threat... The post Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "NIST proposes security overlays using SP 800-53 controls to address cybersecurity risks across super intelligence systems",
+      "url": "https://industrialcyber.co/nist/nist-proposes-security-overlays-using-sp-800-53-controls-to-address-cybersecurity-risks-across-super-intelligence-systems/",
+      "published": "Fri, 18 Dec 2026 09:37:26 +0000",
+      "summary": "The U.S. National Institute of Standards and Technology (NIST) released initial public drafts of the first two volumes... The post NIST proposes security overlays using SP 800-53 controls to address cybersecurity risks across super intelligence systems appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "InnovAKT joins ISASecure to support industrial organizations in implementing ISA/IEC 62443 standards",
+      "url": "https://industrialcyber.co/news/innovakt-joins-isasecure-to-support-industrial-organizations-in-implementing-isa-iec-62443-standards/",
+      "published": "Fri, 18 Dec 2026 09:36:33 +0000",
+      "summary": "The International Society of Automation (ISA) announced that InnovAKT has officially joined ISASecure, the globally recognized certification program... The post InnovAKT joins ISASecure to support industrial organizations in implementing ISA/IEC 62443 standards appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "Black Kite expands post-quantum readiness capabilities with new susceptibility index and assessment framework",
+      "url": "https://industrialcyber.co/news/black-kite-expands-post-quantum-readiness-capabilities-with-new-susceptibility-index-and-assessment-framework/",
+      "published": "Fri, 18 Dec 2026 09:35:15 +0000",
+      "summary": "Black Kite, vendor of third-party cyber risk management, announced expansion of its first-to-market Post-Quantum Readiness capabilities, initially introduced... The post Black Kite expands post-quantum readiness capabilities with new susceptibility index and assessment framework appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing",
+      "url": "https://industrialcyber.co/threats-attacks/dhs-watchdog-finds-cisa-deployed-cybersecurity-tools-across-federal-agencies-without-required-operational-testing/",
+      "published": "Thu, 17 Dec 2026 09:13:17 +0000",
+      "summary": "The U.S. Department of Homeland Security’s (DHS) Office of Inspector General (OIG) found that the Cybersecurity and Infrastructure... The post DHS watchdog finds CISA deployed cybersecurity tools across federal agencies without required operational testing appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "Industrial Cyber",
+      "title": "RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts",
+      "url": "https://industrialcyber.co/medical/radnet-finds-three-cybersecurity-incidents-affecting-deephealth-and-erad-systems-cites-rise-in-ai-driven-intrusion-attempts/",
+      "published": "Thu, 17 Dec 2026 09:12:43 +0000",
+      "summary": "RadNet Inc., a U.S. provider of outpatient diagnostic imaging services, disclosed three cybersecurity incidents affecting its wholly owned... The post RadNet finds three cybersecurity incidents affecting DeepHealth and eRAD systems, cites rise in AI-driven intrusion attempts appeared first on Industrial Cyber .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "published": "Tue, 29 Dec 2026 08:22:46 +0000",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "2026: The Year Cybersecurity Changed Speed",
+      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "published": "Mon, 21 Dec 2026 14:00:00 +0000",
+      "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "published": "Sat, 19 Dec 2026 12:24:27 +0000",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+      "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+      "published": "Thu, 10 Dec 2026 12:14:25 +0000",
+      "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware &#8216;Turntag&#8217; Hit Hundreds of PLCs appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+      "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+      "published": "Wed, 09 Dec 2026 13:39:14 +0000",
+      "summary": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+      "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking",
+      "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
+      "published": "Tue, 24 Nov 2026 10:44:44 +0000",
+      "summary": "Critical Bluetooth flaws in Elecbrakes controllers could let nearby attackers force trailer braking, potentially causing accidents. The post Elecbrakes Bluetooth Vulnerabilities Expose Trailers to Forced Braking appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine",
+      "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
+      "published": "Tue, 24 Nov 2026 10:35:04 +0000",
+      "summary": "The company told the ASX that a cybersecurity incident at its Wyoming uranium project would temporarily affect operations. The post Peninsula Energy Halts Trading After Cyber Incident Hits US Uranium Mine appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
+      "url": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
+      "published": "Mon, 16 Nov 2026 11:05:42 +0000",
+      "summary": "Vulncheck disclosed 14 vulnerabilities affecting Copeland XWEB EVO controllers, including two that threat actors quickly targeted. The post Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "SecurityWeek ICS/OT",
+      "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
+      "url": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
+      "published": "Sat, 14 Nov 2026 08:40:22 +0000",
+      "summary": "Officials say there is no evidence of a cyberattack behind the nationwide FAA outage, which may have been caused by a software update. The post No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update appeared first on SecurityWeek .",
+      "cves": [],
+      "sector": "manufacturing"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Google Blocks Attempt to Steal Gemini AI Model Code",
+      "url": "https://www.bankinfosecurity.com/google-blocks-attempt-to-steal-gemini-ai-model-code-a-33840",
+      "published": "",
+      "summary": "Attacker Breached Testing Environment for Gemini 4 Hydrogen, Gemini 4 Carbon Models Google said in a blog post that its security team detected an attacker exploiting a vulnerability tied to an employee credential to access a standalone testing environment. The hacker attempted to steal the code of two Google artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Citrix Details Christmas Eve Breach, Urges Secrets Rotation",
+      "url": "https://www.bankinfosecurity.com/citrix-details-christmas-eve-breach-urges-secrets-rotation-a-33838",
+      "published": "",
+      "summary": "All Customers of Citrix Endpoint Management Advised to Rotate Every Stored Secret An attacker breached Citrix's cloud-hosted unified Endpoint Management platform on Christmas Eve and stole customer data, after exploiting a flaw in an Apache software component that Citrix hadn't yet patched. The company is advising all customers to rotate every secret being stored.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Pentagon Turns to AI to Scale Cyber Operations",
+      "url": "https://www.bankinfosecurity.com/pentagon-turns-to-ai-to-scale-cyber-operations-a-33836",
+      "published": "",
+      "summary": "New Cyber Strategy Calls for AI Automation and Joint Operations With Industry The Pentagon's new Cyber Strategy calls for automating military cyber operations with artificial intelligence and moving beyond traditional information sharing toward joint operations with the private sector to detect, defend against and disrupt adversaries at machine speed.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Anthropic Faces Spyware Allegations Over Claude Desktop",
+      "url": "https://www.bankinfosecurity.com/anthropic-faces-spyware-allegations-over-claude-desktop-a-33831",
+      "published": "",
+      "summary": "AI Lab Says Device Monitoring Program Was a Limited Test to Catch Account Farms Anthropic is being accused of installing spyware through its Claude Desktop for Windows. The artificial intelligence lab said it was conducting a limited test to catch account farms. Users found a program called Umber Finch embedded in Windows systems.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "FDIC Issues Guidance to Areas in Illinois Impacted by Severe Storms",
+      "url": "https://www.bankinfosecurity.com/agency-releases/fdic-issues-guidance-to-areas-in-illinois-impacted-by-severe-r-2805",
+      "published": "",
+      "summary": "The FDIC has announced a series of steps intended to provide regulatory relief to financial institutions and facilitate recovery in areas of Illinois affected by severe storms, straight-line winds, and tornadoes.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "FDIC: Institutions Encouraged to Work with Borrowers Impacted by Shutdown",
+      "url": "https://www.bankinfosecurity.com/agency-releases/fdic-institutions-encouraged-to-work-borrowers-impacted-by-r-2804",
+      "published": "",
+      "summary": "Five federal regulatory agencies encourage financial institutions to work with customers affected by the federal government shutdown.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "FFIEC: Statement on End of Microsoft Support for Windows XP",
+      "url": "https://www.bankinfosecurity.com/agency-releases/ffiec-statement-on-end-microsoft-support-for-windows-xp-r-2803",
+      "published": "",
+      "summary": "The FFIEC on Oct. 7 issued a joint statement concerning Microsoft's discontinuation of support for its Windows XP operating system as of April 8, 2014.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "FDIC: Supervisory Approach to Payment Processing Relationships with Merchant Customers",
+      "url": "https://www.bankinfosecurity.com/agency-releases/fdic-supervisory-approach-to-payment-processing-relationships-r-2802",
+      "published": "",
+      "summary": "The FDIC is clarifying its policy and supervisory approach related to facilitating payment processing services directly, or indirectly through a third party, for merchant customers engaged in higher-risk activities.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Live Webinar | Resigned Friday. Their Agents Didn’t. Governing the human-agent workforce before your next leaver event",
+      "url": "https://www.bankinfosecurity.com/webinars/live-webinar-resigned-friday-their-agents-didnt-governing-human-agent-w-7564",
+      "published": "",
+      "summary": "",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Live Webinar |  Four Points of Exposure Across the Asset Lifecycle",
+      "url": "https://www.bankinfosecurity.com/webinars/live-webinar-four-points-exposure-across-asset-lifecycle-w-7561",
+      "published": "",
+      "summary": "",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Live Webinar |  Four Points of Exposure Across the Asset Lifecycle",
+      "url": "https://www.bankinfosecurity.com/webinars/live-webinar-four-points-exposure-across-asset-lifecycle-w-7560",
+      "published": "",
+      "summary": "",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Webinar | From Attack Paths to Verified Fixes: How Financial Security Leaders Keep Exposure Management Moving",
+      "url": "https://www.bankinfosecurity.com/webinars/webinar-from-attack-paths-to-verified-fixes-how-financial-security-w-7550",
+      "published": "",
+      "summary": "",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "UK's Cyber Action Plan Targets Threats, Resilience, Growth",
+      "url": "https://www.bankinfosecurity.com/interviews/uks-cyber-action-plan-targets-threats-resilience-growth-i-5559",
+      "published": "",
+      "summary": "Britain's new National Cyber Action Plan shows the government taking a more \"urgent\" approach to bolstering the nation's cybersecurity, although some of the over three dozen proposals risk imposing additional burdens on cybercrime victims, said cybersecurity policy expert Jen Ellis.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "How Agentic AI Is Reshaping the Modern SOC",
+      "url": "https://www.bankinfosecurity.com/interviews/how-agentic-ai-reshaping-modern-soc-i-5554",
+      "published": "",
+      "summary": "Agentic AI is redefining security operations by embedding intelligence across detection, investigation and response. Optiv's Ben Spencer and Google Cloud's Wayne Kearns explain how AI-powered SOCs strengthen defense, why human expertise is essential and how MSSPs can accelerate enterprise adoption.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "How Renown Health Is Reshaping Its Digital ID Strategy",
+      "url": "https://www.bankinfosecurity.com/interviews/how-renown-health-reshaping-its-digital-id-strategy-i-5553",
+      "published": "",
+      "summary": "Renown Health is reshaping digital ID management with a strategy that reduces friction for clinicians, strengthens security and prepares the organization for emerging AI-driven identity challenges, said Steven Ramirez, Renown Health's chief information security and technology officer.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "How Cloud Security Risks Grow With Home-Based Care",
+      "url": "https://www.bankinfosecurity.com/interviews/how-cloud-security-risks-grow-home-based-care-i-5552",
+      "published": "",
+      "summary": "As hospital-at-home programs expand and AI adoption accelerates, healthcare organizations face mounting cloud security demands. Anahi Santiago, CISO of ChristianaCare, discusses vendor accountability, identity management, clinical AI risks and the need for stronger cybersecurity foundations.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Why Financial Institutions Are Taking Themselves Offline",
+      "url": "https://www.bankinfosecurity.com/blogs/financial-institutions-are-taking-themselves-offline-p-4294",
+      "published": "",
+      "summary": "Most December Outages Linked to Attacks or Suspicious Activity; Others Precautionary Banks, insurers and credit unions in at least 13 countries switched off digital services in December. Most were responding to an attack or suspicious activity, while others acted as a precaution. Customers lost access, but whether the shutdowns limited the damage is still unclear.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "2026 Cybersecurity: AI Agents and Hard Deadlines Ahead",
+      "url": "https://www.bankinfosecurity.com/blogs/2026-cybersecurity-ai-agents-hard-deadlines-ahead-p-4286",
+      "published": "",
+      "summary": "AI Reshapes Cyber Risk as Post-Quantum Deadlines Loom The 2026 cybersecurity landscape was reshaped by autonomous AI agents, expanding attack capabilities and renewed urgency of post-quantum cryptography. As 2027 brings in cryptographic deadlines, enterprises must strengthen AI governance, secure machine identities and automate certificate management.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Worst Vulnerabilities of 2026 Hiding in Plain Sight",
+      "url": "https://www.bankinfosecurity.com/blogs/worst-vulnerabilities-2026-hiding-in-plain-sight-p-4283",
+      "published": "",
+      "summary": "Years-Old Flaws in Common Software Are Surfacing Fast, and Boards Need Answers Several of 2026's worst software flaws sat unnoticed in widely used code for years before anyone reported them. Attackers moved within days of disclosure, and AI is speeding up discovery and exploitation. Here's what boards and security teams should ask and do about the software they rely on.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
+      "title": "Preparing Cybersecurity Careers for the Quantum Era",
+      "url": "https://www.bankinfosecurity.com/blogs/preparing-cybersecurity-careers-for-quantum-era-p-4282",
+      "published": "",
+      "summary": "NSA Deadlines, NIST Standards and a Skills Gap Put Quantum Readiness Into Practice Post-quantum cryptography is shifting from algorithm selection to implementation. NSA and federal deadlines, larger cryptographic keys and scarce expertise are creating urgent work for professionals with skills in discovery, migration testing and security careers.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "American Banker",
+      "title": "Coinbase hack part of $10 billion crypto theft surge in 2026",
+      "url": "https://www.americanbanker.com/news/coinbase-hack-part-of-10-billion-crypto-theft-surge-in-2026",
+      "published": "Mon, 28 Dec 2026 19:11:33 GMT",
+      "summary": "AI and social engineering were involved in attacks on Binance and other victims, according to a Chainalysis report.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "Banking Dive",
+      "title": "BofA sharpens scam-fighting strategy",
+      "url": "https://www.bankingdive.com/news/bofa-sharpens-scam-fighting-strategy-fraud-prevention-ai/886491/",
+      "published": "Tue, 22 Dec 2026 07:45:00 -0500",
+      "summary": "&ldquo;What we&rsquo;ve learned is that we have to keep reminding clients to take advantage of the tools that are available&rdquo; as scam tactics become more sophisticated, said Jenn Ehresman, BofA&rsquo;s head of consumer client protection.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in PaperCut NG/MF Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-papercut-ngmf-could-allow-for-remote-code-execution_2026-166",
+      "published": "Mon, 28 Dec 2026 23:11:55 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in PaperCut NG/MF, the most severe of which could allow for remote code execution. PaperCut NG/MF are self-hosted print management platforms widely used by government agencies, educational institutions, and enterprises to manage and control printing across large networks. Successful exploitation of the most severe of these vulnerabilities could allow f",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "A Vulnerability in Node.js Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-nodejs-could-allow-for-remote-code-execution_2026-165",
+      "published": "Fri, 25 Dec 2026 21:49:54 -0500",
+      "summary": "A vulnerability has been discovered in Node.js, which could allow for remote code execution. Node.js is an open-source, cross-platform JavaScript runtime environment. Successful exploitation of this vulnerability could result in arbitrary code execution. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or create new acc",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in ServiceNow AI Platform Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164",
+      "published": "Tue, 22 Dec 2026 19:10:23 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in the ServiceNow AI Platform, the most severe of which could allow for arbitrary code execution. ServiceNow is an enterprise cloud platform widely used by government agencies, financial institutions, and large organizations for IT service management, workflow automation, and AI-powered business operations. Successful exploitation of the most severe of",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "A Vulnerability in Samba Could Allow for Information Disclosure",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-samba-could-allow-for-information-disclosure_2026-163",
+      "published": "Tue, 22 Dec 2026 09:31:24 -0500",
+      "summary": "A vulnerability has been discovered in Samba that could allow for information disclosure. Samba is an open-source software suite that enables file and print services between Windows, Linux, and Unix systems over a network. Successful exploitation of this vulnerability may allow a remote unauthenticated attacker to disclosure of up to 8 KiB of server memory per request and can be repeated to harves",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mitel-micollab-and-mivoice-business-solution-virtual-instance-could-allow-for-arbitrary-code-execution_2026-162",
+      "published": "Fri, 18 Dec 2026 20:08:49 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), the most severe of which could allow for arbitrary code execution. Mitel MiCollab is a unified communications platform for voice, video, and messaging collaboration. MiVoice Business Solution Virtual Instance (MiVB SVI) is a virtualized business telephony platform. Successful ",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in PHP Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-161",
+      "published": "Thu, 17 Dec 2026 16:43:52 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in PHP, the most severe of which could allow for remote code execution. PHP is a widely used, open-source server-side scripting language designed primarily for web development. Successful exploitation of the most severe of these vulnerabilities could result in remote code execution in the context of the PHP process or web server worker. Depending on th",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Cisco Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-cisco-products-could-allow-for-arbitrary-code-execution_2026-160",
+      "published": "Wed, 16 Dec 2026 15:44:09 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Cisco products, the most severe of which could allow for arbitrary code execution. Cisco ASA Software is the operating system for Cisco's classic firewall appliances. Cisco FTD Software is the newer next-generation firewall image that adds intrusion prevention and application control. Successful exploitation of the most severe of these vulnerabiliti",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-159",
+      "published": "Wed, 16 Dec 2026 05:17:33 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Google Chrome, the most severe of which could allow for arbitrary code execution. Google Chrome is a web browser used to access the Internet. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution. Depending on the privileges associated with the account, an attacker could then install programs; v",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Oracle Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-oracle-products-could-allow-for-arbitrary-code-execution_2026-158",
+      "published": "Wed, 16 Dec 2026 01:59:42 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Oracle products, the most severe of which could allow for arbitrary code execution. Oracle provides database, middleware, enterprise resource planning, communications, and cloud infrastructure software widely deployed across government, financial, healthcare, and enterprise environments. Successful exploitation of the most severe of these vulnerabil",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Apple Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-apple-products-could-allow-for-arbitrary-code-execution_2026-157",
+      "published": "Tue, 15 Dec 2026 07:35:38 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Apple products, the most severe of which could allow for arbitrary code execution. Apple develops and maintains operating systems and software for iPhone, iPad, Mac, Apple Watch, Apple TV, Apple Vision Pro, and developer tools widely used in enterprise, government, and home environments. Successful exploitation of the most severe of these vulnerabil",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "A Vulnerability in Palo Alto Networks PAN-OS Could Allow for Denial of Service",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-palo-alto-networks-pan-os-could-allow-for-denial-of-service_2026-156",
+      "published": "Fri, 11 Dec 2026 13:26:56 -0500",
+      "summary": "A vulnerability has been discovered in Palo Alto Networks PAN-OS Software that could allow for denial of service (DoS). PAN-OS is the operating system that powers all Palo Alto Networks next-generation firewalls. Successful exploitation of this vulnerability may cause the firewall to reboot and enter maintenance mode. This issue impacts all PAN-OS firewalls and Panorama appliances that have any SA",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "A Vulnerability in Microsoft Internet Information Services (IIS) Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-internet-information-services-iis-could-allow-for-remote-code-execution_2026-155",
+      "published": "Thu, 10 Dec 2026 18:24:31 -0500",
+      "summary": "A vulnerability has been discovered in Microsoft Internet Information Services (IIS), which could allow for remote code execution. IIS is the web server built into Microsoft Windows and Windows Server, used to host websites and web applications. Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to bypass application access restrictions and, depending on t",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Citrix NetScaler ADC, Gateway, and SVM Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-citrix-netscaler-adc-gateway-and-svm-could-allow-for-remote-code-execution_2026-154",
+      "published": "Thu, 10 Dec 2026 18:22:00 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Citrix NetScaler ADC, Gateway, and SVM, the most severe of which could allow for remote code execution. Citrix NetScaler ADC (Application Delivery Controller) is an enterprise networking platform and traffic management device designed to optimize, secure, and accelerate the delivery of web and cloud applications. Citrix NetScaler Gateway provides se",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-153",
+      "published": "Thu, 10 Dec 2026 10:37:02 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Google Chrome, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the logged on user. Depending on the privileges associated with the user an attacker could then install programs; view, change, or delete data",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Fortinet Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-fortinet-products-could-allow-for-arbitrary-code-execution_2026-152",
+      "published": "Thu, 10 Dec 2026 10:35:36 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Fortinet products, the most severe of which could allow for arbitrary code execution. Fortinet develops network security products including firewalls, VPN appliances, and centralized management and analytics platforms widely used in enterprise and government environments. Successful exploitation of the most severe of these vulnerabilities could allo",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Adobe Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-adobe-products-could-allow-for-arbitrary-code-execution_2026-151",
+      "published": "Wed, 09 Dec 2026 05:13:10 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Adobe products, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could result in arbitrary code execution in the context of the logged-on user. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in HP Advance Products Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-hp-advance-products-could-allow-for-remote-code-execution_2026-150",
+      "published": "Wed, 09 Dec 2026 04:59:54 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in HP Advance products, the most severe of which could allow for remote code execution. HP Advance is an enterprise print and scan management software suite used to manage HP multifunction printers and document workflows in corporate environments. Successful exploitation of the most severe of these vulnerabilities could allow for remote code execution ",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in WatchGuard Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-watchguard-products-could-allow-for-arbitrary-code-execution_2026-149",
+      "published": "Tue, 08 Dec 2026 16:21:17 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in WatchGuard Fireware OS and WatchGuard System Manager, the most severe of which could allow for arbitrary code execution. WatchGuard Fireware OS is the operating system that powers WatchGuard Firebox appliances, and WatchGuard System Manager is WatchGuard's management software for Firebox appliances. Successful exploitation of the most severe of thes",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Ivanti Products Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-ivanti-products-could-allow-for-remote-code-execution_2026-148",
+      "published": "Tue, 08 Dec 2026 14:43:06 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Ivanti products, the most severe of which could allow for remote code execution. Ivanti IT Service Management (ITSM) is an IT service management platform. Ivanti Virtual Traffic Manager (VTM) is an application delivery controller (ADC) and load balancer. Successful exploitation of the most severe of these vulnerabilities could result in remote code ",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Critical Patches Issued for Microsoft Products, December 8, 2026",
+      "url": "https://www.cisecurity.org/advisory/critical-patches-issued-for-microsoft-products-december-8-2026_2026-147",
+      "published": "Tue, 08 Dec 2026 14:37:36 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Microsoft products, the most severe of which could allow for remote code execution. Successful exploitation of the most severe of these vulnerabilities could result in an attacker gaining the same privileges as the logged-on user. Depending on the privileges associated with the user, an attacker could then install programs; view, change, or delete d",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Mozilla Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mozilla-products-could-allow-for-arbitrary-code-execution_2026-146",
+      "published": "Tue, 08 Dec 2026 13:26:04 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Mozilla products, the most severe of which could allow for arbitrary code execution. Mozilla Firefox is a web browser used to access the Internet. Mozilla Firefox ESR is a version of the web browser intended to be deployed in large organizations. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execu",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "A Vulnerability in Microsoft Exchange Server Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-exchange-server-could-allow-for-arbitrary-code-execution_2026-145",
+      "published": "Mon, 07 Dec 2026 10:51:36 -0500",
+      "summary": "A vulnerability has been discovered in Microsoft Exchange Server that could allow for arbitrary code execution. Microsoft Exchange Server is an enterprise-level email and collaboration platform developed by Microsoft that runs on Windows Server. Successful exploitation of this vulnerability could result in arbitrary code execution. Depending on the privileges associated with the account, an attack",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "A Vulnerability in Microsoft Azure API Management Could Allow for Privilege Escalation",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-microsoft-azure-api-management-could-allow-for-privilege-escalation_2026-144",
+      "published": "Sun, 06 Dec 2026 16:18:44 -0500",
+      "summary": "A vulnerability has been discovered in Microsoft Azure API Management (APIM) Classic tiers, which could allow for privilege escalation. Azure API Management is a Microsoft-managed cloud service that organizations use to publish, secure, monitor, and manage APIs, and it stores credentials such as subscription keys, named values, and backend secrets. Successful exploitation of this vulnerability cou",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Juniper Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-juniper-products-could-allow-for-arbitrary-code-execution_2026-143",
+      "published": "Thu, 26 Nov 2026 11:40:54 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Juniper Session Smart Router and Session Smart Conductor, the most severe of which could allow for arbitrary command execution as root. Session Smart Router is Juniper’s software-based SD-WAN router, and Session Smart Conductor is the management and orchestration platform for a fleet of these routers. Successful exploitation of the most severe of th",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in VMware Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-vmware-products-could-allow-for-arbitrary-code-execution_2026-142",
+      "published": "Wed, 25 Nov 2026 09:46:58 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in VMware products, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could result in arbitrary code execution. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or create new accounts with f",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Mozilla Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mozilla-products-could-allow-for-arbitrary-code-execution_2026-141",
+      "published": "Wed, 25 Nov 2026 09:43:29 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Mozilla products, the most severe of which could allow for arbitrary code execution. Mozilla Firefox is a web browser used to access the Internet. Mozilla Firefox ESR is a version of the web browser intended to be deployed in large organizations. Mozilla Thunderbird is a free, open-source email client and personal information manager. Successful exp",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "A Vulnerability in VMware Products Could Allow for Authentication Bypass",
+      "url": "https://www.cisecurity.org/advisory/a-vulnerability-in-vmware-products-could-allow-for-authentication-bypass_2026-140",
+      "published": "Fri, 20 Nov 2026 15:40:39 -0500",
+      "summary": "A vulnerability has been discovered in VMware vCenter, which could allow for authentication bypass. VMware vCenter Server is a centralized management platform used to administer VMware vSphere environments, including ESXi hosts and the virtual machines running on them. Successful exploitation of this vulnerability could allow an unauthenticated attacker with network access to vCenter to bypass aut",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Mitel MiCollab Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-mitel-micollab-could-allow-for-arbitrary-code-execution_2026-139",
+      "published": "Fri, 20 Nov 2026 15:39:44 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Mitel MiCollab, the most severe of which could allow for arbitrary code execution. Mitel MiCollab is a unified communications and collaboration platform that combines voice, video, chat, conferencing, and mobility features for enterprise users. Successful exploitation of the most severe of these vulnerabilities could result in arbitrary code executi",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in PHP Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-php-could-allow-for-remote-code-execution_2026-137",
+      "published": "Fri, 20 Nov 2026 13:02:56 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in PHP, the most severe of which could allow for remote code execution. PHP is a widely used, open-source server-side scripting language designed primarily for web development. Successful exploitation of the most severe of these vulnerabilities could allow for unauthenticated remote code execution in the context of the affected service account. Dependi",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-138",
+      "published": "Thu, 19 Nov 2026 15:59:57 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Google Chrome, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the logged on user. Depending on the privileges associated with the user an attacker could then install programs; view, change, or delete data",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in NGINX Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-nginx-could-allow-for-remote-code-execution_2026-136",
+      "published": "Thu, 19 Nov 2026 11:55:05 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in NGINX, the most severe of which could allow for remote code execution. NGINX is software used for web serving, reverse proxying, caching, and load balancing. Successful exploitation of the most severe of these vulnerabilities could result in remote code execution. Depending on the privileges associated with the account, an attacker could then instal",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Oracle Products Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-oracle-products-could-allow-for-remote-code-execution_2026-135",
+      "published": "Tue, 17 Nov 2026 21:37:59 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Oracle products, the most severe of which could allow for remote code execution. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. Accounts configured to have fewer user rights on the system could be less impacted than those th",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Microsoft Products Could Allow for Remote Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-microsoft-products-could-allow-for-remote-code-execution_2026-134",
+      "published": "Mon, 16 Nov 2026 20:07:49 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Microsoft products, the most severe of which could allow for remote code execution. Microsoft SharePoint Server is a web-based platform for collaboration and document management. Microsoft Office is a suite of productivity applications, including Word, Excel, and OneNote. Microsoft 365 Apps for Enterprise is the subscription-based version of Microso",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Multiple Vulnerabilities in Fortinet Products Could Allow for Arbitrary Code Execution",
+      "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-fortinet-products-could-allow-for-arbitrary-code-execution_2026-133",
+      "published": "Wed, 11 Nov 2026 00:39:09 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Fortinet FortiOS, FortiManager, FortiAnalyzer, and other Fortinet products, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could result in arbitrary code execution. Depending on the privileges associated with the account, an attacker could then install programs; ",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MS-ISAC Advisories",
+      "title": "Critical Patches Issued for Microsoft Products, November 10, 2026",
+      "url": "https://www.cisecurity.org/advisory/critical-patches-issued-for-microsoft-products-november-10-2026_2026-132",
+      "published": "Tue, 10 Nov 2026 15:11:49 -0500",
+      "summary": "Multiple vulnerabilities have been discovered in Microsoft products, the most severe of which could allow for remote code execution. Successful exploitation of the most severe of these vulnerabilities could result in an attacker gaining the same privileges as the logged-on user. Depending on the privileges associated with the user, an attacker could then install programs; view, change, or delete d",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "“Secure by Demand: Holding EdTech Accountable for K-12 Security” Webinar",
+      "url": "https://www.k12six.org/news/secure-by-demand-holding-edtech-accountable-for-k-12-security-webinar",
+      "published": "Wed, 14 Oct 2026 18:19:48 +0000",
+      "summary": "The PowerSchool and Canvas breaches raised hard questions for the edtech industry: when vendors set cybersecurity priorities and budgets, who’s actually in the room? Students, parents, and school communities usually aren’t, and this webinar makes the case for changing that. Register to join us on 10/16.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Launches Expert Webinar Series for 2026 Cybersecurity Awareness Month",
+      "url": "https://www.k12six.org/news/k12-six-launches-expert-webinar-series-for-2026-cybersecurity-awareness-month",
+      "published": "Tue, 29 Sep 2026 21:12:43 +0000",
+      "summary": "In honor of Cybersecurity Awareness month, K12 SIX is pleased to announce a weekly webinar series to help school systems stay ahead of evolving cyber threats.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Announces 2026-27 Steering Committee Members and Officers",
+      "url": "https://www.k12six.org/news/k12-six-announces-2026-27-steering-committee-members-and-officers",
+      "published": "Mon, 07 Sep 2026 12:23:12 +0000",
+      "summary": "K12 SIX, the only information sharing and analysis center (ISAC) dedicated to the U.S. K-12 education sector, is proud to announce its 2026-27 Steering Committee membership and leadership.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Call for Speakers, Registration Opens for 5th Annual K12 SIX National Cybersecurity Conference",
+      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-5th-annual-k12six-national-cybersecurity-conference",
+      "published": "Mon, 07 Sep 2026 12:15:33 +0000",
+      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 5th Annual K12 SIX National Cybersecurity Conference to be held February 17-19, 2027 in Atlanta, GA.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "National Council of ISACs Welcomes K12 SIX",
+      "url": "https://www.k12six.org/news/national-council-of-isacs-welcomes-k12-six",
+      "published": "Thu, 30 Jul 2026 17:42:50 +0000",
+      "summary": "The National Council of ISACs (NCI) has welcomed the K12 Security Information eXchange (K12 SIX) to its membership, extending critical Infrastructure threat Intelligence to the K-12 education sector.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Practical K-12 Vendor Risk Management",
+      "url": "https://www.k12six.org/news/practical-k-12-vendor-risk-management",
+      "published": "Thu, 25 Jun 2026 18:10:56 +0000",
+      "summary": "As cyber attacks against the education sector increase—including against education companies directly—district IT leaders are increasingly being tasked with vendor risk management. To assist, K12 SIX is pleased to announce the availability of new, practical guidance about how to implement and operate a vendor risk management program in your school or district.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Updates K-12 Cybersecurity Recommendations for 2026",
+      "url": "https://www.k12six.org/news/k12-six-updates-k-12-cybersecurity-recommendations-for-2024-25-school-year-wpy9b",
+      "published": "Thu, 16 Apr 2026 15:14:45 +0000",
+      "summary": "Developed by K-12 IT practitioners, for K-12 IT practitioners—and aligned to cybersecurity risk management best practices—the K12 SIX Essentials series establishes baseline cybersecurity standards for U.S. school systems and provides guidance and tools to support their implementation.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Announces Expert-Led Webinar Series for 2025 Cybersecurity Awareness Month",
+      "url": "https://www.k12six.org/news/2025ocam",
+      "published": "Tue, 23 Sep 2025 14:02:10 +0000",
+      "summary": "In recognition of Cybersecurity Awareness Month, the K12 Security Information eXchange (K12 SIX) presents a series of weekly webinars designed to help U.S. school districts strengthen their defenses against modern cyber threats.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Comments on Secretary’s Supplemental Priority on Advancing Artificial Intelligence in Education",
+      "url": "https://www.k12six.org/news/k12-six-comments-on-secretarys-supplemental-priority-on-advancing-artificial-intelligence-in-education",
+      "published": "Wed, 03 Sep 2025 15:47:49 +0000",
+      "summary": "K12 SIX submitted comments regarding the U.S. Department of Education's new proposed funding priority entitled “Advancing Artificial Intelligence in Education.” We recommended that the Secretary add a category of allowable projects and proposals designed to enhance cybersecurity with AI, for AI, and from AI.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Call for Speakers, Registration Opens for 4th Annual National K-12 Cybersecurity Leadership Conference",
+      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-4th-annual-national-k-12-cybersecurity-leadership-conference-5k5a4",
+      "published": "Tue, 02 Sep 2025 18:19:18 +0000",
+      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 4th Annual National K-12 Cybersecurity Leadership Conference to be held February 24-26, 2026 in Albuquerque, NM.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Announces 2025-26 Steering Committee",
+      "url": "https://www.k12six.org/news/k12-six-announces-2025-26-steering-committee",
+      "published": "Tue, 12 Aug 2025 11:30:00 +0000",
+      "summary": "K12 SIX is proud to announce the membership of its inaugural Steering Committee. Its members are drawn from across the U.S. and represent every category of K12 SIX membership: public and private K-12 organizations, school districts ranging in size from 2,200 to over 100,000 students, and regional and state education agencies.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Celebrates Five Years as U.S. K-12 Education Sector’s Cyber Threat Intelligence Community",
+      "url": "https://www.k12six.org/news/k12-six-celebrates-five-years-as-us-k-12-education-sectors-cyber-threat-intelligence-community",
+      "published": "Thu, 12 Jun 2025 12:53:16 +0000",
+      "summary": "Celebrating its fifth anniversary of operations this year, K12 SIX is committed to helping school districts and other K-12 organizations prevent and respond to evolving cyber threats, together.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Call for Public Input: Essential Cybersecurity Protections for K-12 Schools (2025-26 SY)",
+      "url": "https://www.k12six.org/news/call-for-public-input-essential-cybersecurity-protections-for-schools-hwyc2",
+      "published": "Tue, 06 May 2025 20:41:21 +0000",
+      "summary": "The K12 SIX Technical Working Group is pleased to open a call for public input into the 2025-26 school year update and revision to the K12 SIX Essential Cybersecurity Protections Series. The goal of the series is to communicate the most important defenses that K-12 school systems can implement to dramatically reduce the cybersecurity risks they are facing. Entering its fourth annual update and rev",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Contributes to Verizon 2025 Data Breach Investigations Report",
+      "url": "https://www.k12six.org/news/k12-six-contributes-to-verizon-2025-data-breach-investigations-report",
+      "published": "Mon, 28 Apr 2025 18:17:52 +0000",
+      "summary": "K12 SIX - alongside other Global Resilience Federation communities - is pleased to have contributed to the Verizon 2025 Data Breach Investigations Report (DBIR). The Data Breach Investigations Report (DBIR) focuses on the analysis of anonymized cybersecurity incident data that Verizon collects every year from almost a hundred data contributors. Those data points are normalized using the Vocabulary",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "PowerSchool Cyber Incident FAQ",
+      "url": "https://www.k12six.org/news/powerschool-cyber-incident-faq",
+      "published": "Sun, 12 Jan 2025 19:05:35 +0000",
+      "summary": "On January 7, 2025, the edtech software provider, PowerSchool, announced a cyber incident to its customers across the U.S. Since the company has not posted any information about this incident on its public-facing website, the purpose of this FAQ is to provide some preliminary information about the incident directly to the K-12 community. While members of K12 SIX have benefitted from numerous ad ho",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Updates K-12 Cybersecurity Recommendations for 2024-25 School Year",
+      "url": "https://www.k12six.org/news/k12-six-updates-k-12-cybersecurity-recommendations-for-2024-25-school-year",
+      "published": "Fri, 18 Oct 2024 15:22:16 +0000",
+      "summary": "The K12 SIX Technical Working Group is pleased to release the 2024-25 updates to its popular ‘K12 SIX Essential Cybersecurity Protections’ series of products. Developed by K-12 IT practitioners, for K-12 IT practitioners—and aligned to cybersecurity risk management best practices—the K12 SIX Essentials series establishes baseline cybersecurity standards for U.S. school systems and provides guidanc",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Secure Our Schools: K12 SIX Aims to Shore Up School Cybersecurity During Cybersecurity Awareness Month",
+      "url": "https://www.k12six.org/news/secure-our-schools-k12-six-aims-to-shore-up-school-cybersecurity-during-cybersecurity-awareness-month",
+      "published": "Mon, 30 Sep 2024 17:52:31 +0000",
+      "summary": "K12 SIX is pleased to announce a series of new resources and events designed to help U.S. school systems better defend their school communities from emerging cybersecurity threats such as ransomware and data breaches. During October 2024—in support of National Cybersecurity Awareness Month—K12 SIX will host a weekly webinar series, release annual updates to its widely relied upon K-12 cybersecurit",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Releases Applicant Guidance for FCC K-12 Cybersecurity Pilot Program Investments",
+      "url": "https://www.k12six.org/news/k12-six-releases-applicant-guidance-for-fcc-k-12-cybersecurity-pilot-program-investments",
+      "published": "Fri, 13 Sep 2024 17:55:03 +0000",
+      "summary": "In an effort to maximize the benefit of the FCC's new Schools and Libraries Cybersecurity Pilot Program, K12 SIX members collaborated to identify and assess a wide array of potentially eligible commercial cybersecurity activities and solutions that may significantly reduce cybersecurity risks commonly facing school systems. The guidance, \"FCC Schools and Libraries Cybersecurity Pilot Program: Advi",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Call for Speakers, Registration Opens for 3rd Annual National K-12 Cybersecurity Leadership Conference",
+      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-3rd-annual-national-k-12-cybersecurity-leadership-conference",
+      "published": "Mon, 05 Aug 2024 16:51:24 +0000",
+      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 3rd Annual National K-12 Cybersecurity Leadership Conference to be held February 24-26, 2025 in San Diego, CA.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Releases Guidance on Mitigating Compromised Accounts",
+      "url": "https://www.k12six.org/news/k12-six-releases-guidance-on-mitigating-compromised-accounts",
+      "published": "Mon, 17 Jun 2024 19:57:12 +0000",
+      "summary": "Previously released as a member-only resource, K12 SIX is pleased to make available to the wider K-12 community new guidance entitled, “Mitigating Compromised K-12 Google Workspace/Microsoft 365 for Education Accounts.” When K-12 user accounts are compromised, it takes more than a password reset to ensure the ongoing security and privacy of your school system’s data and IT systems. Developed by K-",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "StateScoop",
+      "title": "Pennsylvania turns to mapping, drones and data to prepare for climate change",
+      "url": "https://statescoop.com/pennsylvania-turns-to-mapping-drones-and-data-to-prepare-for-climate-change/",
+      "published": "Wed, 30 Dec 2026 13:00:00 +0000",
+      "summary": "Pennsylvania’s conservation agency is using GIS, drone imagery and climate data to identify environmental risks, protect public infrastructure and guide investments in communities vulnerable to extreme weather. Pennsylvania’s Department of Conservation and Natural Resources is turning to data analytics, drone imagery and geographic information systems to help protect the state’s forests, parks and",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "StateScoop",
+      "title": "Wyoming links weekend cyberattack to AI-assisted exploitation of server vulnerabilities",
+      "url": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/",
+      "published": "Tue, 22 Dec 2026 18:11:43 +0000",
+      "summary": "Wyoming is coordinating with federal and state cybersecurity partners to investigate the breach, assess the potential data exposure and strengthen protections before reconnecting affected government services.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "StateScoop",
+      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+      "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
+      "published": "Tue, 22 Dec 2026 18:05:52 +0000",
+      "summary": "From unemployment system outages to emergency declarations, state governments are confronting a new era of cyber threats.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "StateScoop",
+      "title": "New Jersey governor unveils AI safety framework with focus on emergency shutdowns, accountability",
+      "url": "https://statescoop.com/new-jersey-governor-unveils-ai-safety-framework-with-focus-on-emergency-shutdowns-accountability/",
+      "published": "Fri, 18 Dec 2026 19:27:25 +0000",
+      "summary": "The framework outlines five priorities for governing advanced AI, including government oversight of power models, independent evaluations and stronger protections for public infrastructure against cyber threats.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "3 decades of customer trust: How Computer Man! balances service, security and growth",
+      "url": "https://www.msspalert.com/news/3-decades-of-customer-trust-how-computer-man-balances-service-security-and-growth",
+      "published": "2026-12-29T13:16:31-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "Commvault executive discusses AI-driven cyber threats and recovery strategies",
+      "url": "https://www.msspalert.com/brief/commvault-executive-discusses-ai-driven-cyber-threats-and-recovery-strategies",
+      "published": "2026-12-29T11:43:05-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "Palo Alto Networks to acquire Terra Security for agentic offensive security",
+      "url": "https://www.msspalert.com/brief/palo-alto-networks-to-acquire-terra-security-for-agentic-offensive-security",
+      "published": "2026-12-29T11:23:13-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "HaloPSA and MSPbots security incidents expose managed service providers",
+      "url": "https://www.msspalert.com/brief/halopsa-and-mspbots-security-incidents-expose-managed-service-providers",
+      "published": "2026-12-29T11:20:21-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "Command Zero CEO warns of rising AI cyber threats",
+      "url": "https://www.msspalert.com/news/command-zero-ceo-warns-of-rising-ai-cyber-threats",
+      "published": "2026-12-29T10:59:27-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "Agentic AI and autonomous operations to reshape cybersecurity by 2027",
+      "url": "https://www.msspalert.com/brief/agentic-ai-and-autonomous-operations-to-reshape-cybersecurity-by-2027",
+      "published": "2026-12-28T09:24:21-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "Sophos ends support for unified threat management firewalls",
+      "url": "https://www.msspalert.com/news/sophos-ends-support-for-unified-threat-management-firewalls",
+      "published": "2026-12-28T08:55:41-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "Lizard Squad and the 2014 holiday gaming attacks",
+      "url": "https://www.msspalert.com/brief/lizard-squad-and-the-2014-holiday-gaming-attacks",
+      "published": "2026-12-26T20:42:06-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "The 10 biggest data storage stories of 2026: from AI to acquisitions and a supply crisis",
+      "url": "https://www.msspalert.com/brief/the-10-biggest-data-storage-stories-of-2026-from-ai-to-acquisitions-and-a-supply-crisis",
+      "published": "2026-12-25T09:25:44-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "MSSP Alert",
+      "title": "Managed service providers face growing demand as AI accelerates patch management",
+      "url": "https://www.msspalert.com/news/managed-service-providers-face-growing-demand-as-artificial-intelligence-accelerates-patch-management",
+      "published": "2026-12-25T09:17:02-05:00",
+      "summary": "",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "SDR Career Path: How Huntress SDRs Get Promoted",
+      "url": "https://www.huntress.com/blog/sdr-career-growth-launchpad",
+      "published": "2026-12-30T13:00:00Z",
+      "summary": "14 Huntress SDRs moved into new roles in 2026, from sales to ops to engineering. See how six alumni got there and what the team does to make it happen.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "2027 Cybercrime Report",
+      "url": "https://www.huntress.com/blog/cybercrime-trends-2027",
+      "published": "2026-12-29T05:00:00Z",
+      "summary": "New Huntress survey data shows nearly 1 in 5 organizations saw attacks on their AI infrastructure this year. Discover 9 cybercrime trends shaping 2027.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "What Is Cookie Hijacking? Attacks & Prevention",
+      "url": "https://www.huntress.com/blog/why-hackers-don't-need-passwords-anymore",
+      "published": "2026-12-28T17:00:00Z",
+      "summary": "Cookie hijacking lets attackers skip passwords and MFA with a stolen session cookie. Learn how these attacks work, the tools behind them, and how to stop them.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "90+ Data Breach Statistics for 2027 (+ What They Mean)",
+      "url": "https://www.huntress.com/blog/data-breach-statistics",
+      "published": "2026-12-28T17:00:00Z",
+      "summary": "Wondering what attackers target most? Explore key data breach statistics, real cleanup costs, and practical steps you can take to keep your business safe.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
+      "url": "https://www.huntress.com/blog/halo2shell-halopsa",
+      "published": "2026-12-28T00:00:00Z",
+      "summary": "Public exploit code lets an unauthenticated attacker take full control of a self-hosted HaloPSA server, then use the credentials it stores to reach the MSP's clients. On-premises customers should take HaloPSA offline now.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "When the Plan Becomes Real: An MSP's Incident Response Playbook",
+      "url": "https://www.huntress.com/blog/an-msp-incident-response-playbook",
+      "published": "2026-12-23T14:00:00Z",
+      "summary": "Your incident response plan is written, but what happens when you actually have to use it? Learn incident response best practices and what MSPs can expect during and after an incident.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
+      "url": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
+      "published": "2026-12-22T21:00:00Z",
+      "summary": "Windows Server 2028 previews add krbdsvc, a new Kerberos service account. I turned the feature on, forged a ticket, and show what to watch for.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Adversary Infrastructure New Huntress ITDR Feature",
+      "url": "https://www.huntress.com/blog/itdr-adversary-infrastructure",
+      "published": "2026-12-22T18:00:00Z",
+      "summary": "Adversary Infrastructure is a new Managed ITDR feature that blocks attackers at Microsoft 365 sign-in, turning one tenant’s attack into fleet-wide protection.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Where Cybercrime Scam Money Goes: From Fake Ads to Spy Ring",
+      "url": "https://www.huntress.com/blog/declassified-apac-follow-the-money",
+      "published": "2026-12-22T08:00:00Z",
+      "summary": "A fake JB Hi-Fi ad, a $30 robot puppy and a Russian spy ring show how cybercrime scam money moves across borders. See where it goes and how to cut it off.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "How Cybercrime Became 2026’s Business of the Year",
+      "url": "https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year",
+      "published": "2026-12-21T08:00:00Z",
+      "summary": "Organized cybercrime scaled like a business in 2026. See how AI, specialization, and social engineering fueled attacks—and what defenders can do to slow them.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "AI Agent Governance Needs Human Oversight | Huntress",
+      "url": "https://www.huntress.com/blog/ai-agent-governance-human-oversight",
+      "published": "2026-12-21T08:00:00Z",
+      "summary": "AI agents need clear limits, audit trails, and a human who can intervene. Huntress proposes a practical governance test for small organizations.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Rapid Response Rewind: 2026 Incident Recap | Huntress",
+      "url": "https://www.huntress.com/blog/2026-rapid-response-rewind",
+      "published": "2026-12-18T14:00:00Z",
+      "summary": "Tradecraft Tuesday recap: how Huntress runs a cybersecurity Rapid Response, 2026's biggest incidents, lessons learned and predictions for 2027.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Everyday Pests in the Huntress Tragic Quadrant | Huntress",
+      "url": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
+      "published": "2026-12-17T15:00:00Z",
+      "summary": "Exposed edge devices, ClickFix, and malicious attachments sit in the Tragic Quadrant's Everyday Pests corner. See the data and how to squash them early.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "macOS 27.3 Adds Granular Privacy Controls | Huntress",
+      "url": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
+      "published": "2026-12-17T14:00:00Z",
+      "summary": "macOS 27.3 adds granular Full Disk Access and app-control permissions. Learn what changes for users and developers, and how to prepare.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Inside the Lorem Ipsum Loader",
+      "url": "https://www.huntress.com/blog/inside-lorem-ipsum-loader",
+      "published": "2026-12-16T14:00:00Z",
+      "summary": "A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "published": "2026-12-15T22:00:00Z",
+      "summary": "Huntress is seeing exploitation of NemesIIS (CVE-2026-142748) on IIS servers. Here is what we observed, how to hunt for it, and what to patch.",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
+      "url": "https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion",
+      "published": "2026-12-15T14:00:00Z",
+      "summary": "A fake Cloudflare check led to a signed-binary sideload, SYSTEM in under two hours, and stolen registry hives. Here is how the Huntress SOC contained it.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Mac Endpoint Security: How It Works & Its Limits",
+      "url": "https://www.huntress.com/blog/endpoint-security-in-a-macos-world",
+      "published": "2026-12-14T17:00:00Z",
+      "summary": "Learn about Mac Endpoint Security from Gatekeeper and XProtect to Apple’s Endpoint Security API, how it works, and what business Macs need beyond built-in defenses.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Aurora Ransomware: From VPN Access to Encryption",
+      "url": "https://www.huntress.com/blog/aurora-ransomware",
+      "published": "2026-12-14T15:00:00Z",
+      "summary": "Huntress traces an Aurora ransomware attack from VPN access to encrypted network shares and explains what defenders can do to reduce their risk.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress",
+      "url": "https://www.huntress.com/blog/hostile-harbor-phishing-kit",
+      "published": "2026-12-14T14:00:00Z",
+      "summary": "Huntress is tracking an AiTM phishing kit that relays MFA and enrolls its own authenticator within seconds. See how it works and how to defend against it.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Shadow AI: How MSPs Lead the AI Security Conversation",
+      "url": "https://www.huntress.com/blog/shadow-ai-msp-security-conversation",
+      "published": "2026-12-11T14:00:00Z",
+      "summary": "Shadow AI is putting your clients' data at risk. Learn how MSPs can start the AI governance conversation and become the guardrail clients need.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Deepfake Awareness Training | Managed SAT Episode Generator for Employees",
+      "url": "https://www.huntress.com/blog/deepfake-awareness-training-episode-generator",
+      "published": "2026-12-10T14:00:00Z",
+      "summary": "Deepfake awareness training lets employees safely practice spotting impersonation. See how Managed SAT’s Deepfake Episode Generator works.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "GTA VI Release Sparks a New Wave of Malware",
+      "url": "https://www.huntress.com/blog/gta-vi-malware",
+      "published": "2026-12-10T14:00:00Z",
+      "summary": "GTA VI is out on console with no PC release date. Threat actors are filling the gap with fake PC installers and emulators on GitHub that deliver malware.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "CMMC Change Control: Block Attacks Without Delay | Huntress",
+      "url": "https://www.huntress.com/blog/cmmc-change-control",
+      "published": "2026-12-09T19:30:00Z",
+      "summary": "CMMC change control requires approval for system changes. Learn how pre-approving security-improving changes lets you block attackers faster.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
+      "url": "https://www.huntress.com/blog/drupal-webshell-attack",
+      "published": "2026-12-09T14:00:00Z",
+      "summary": "Drupal admin login led to a fake module, a webshell, and a Microsoft 365 AiTM phishing page on the victim's own site. See the chain and how to stop it.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress",
+      "url": "https://www.huntress.com/blog/deepfake-fraud-statistics",
+      "published": "2026-12-09T05:00:00Z",
+      "summary": "Get the latest deepfake fraud statistics from Huntress, Gartner, and IBM, plus why verifying requests works better than trying to spot a fake face or voice.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "The MSP Playbook for the Huntress Tragic Quadrant",
+      "url": "https://www.huntress.com/blog/msp-tragic-quadrant-playbook",
+      "published": "2026-12-08T16:00:00Z",
+      "summary": "See how MSPs can use the Huntress Tragic Quadrant to connect cyber threats to business impact and recommend clear next steps to clients.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "QuickBooks Tech Support Scam Hides an Account in QBO",
+      "url": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
+      "published": "2026-12-08T14:00:00Z",
+      "summary": "A fake QuickBooks support call led to custom malware and a hidden user in QuickBooks Online. See how the scam works and why reimaging won't remove it.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress",
+      "url": "https://www.huntress.com/blog/detecting-artex-intrusions",
+      "published": "2026-12-07T14:00:00Z",
+      "summary": "Huntress breaks down ARTEX-assisted intrusions with 270+ commands in an hour, zz strings, leaked intent IDs, and how defenders can detect and stop them.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+      "url": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+      "published": "2026-12-04T21:00:00Z",
+      "summary": "Huntress was named a Blue Team provider for the TSA’s Resilient SI initiative—alongside CrowdStrike, Palo Alto Networks, and Cloudflare—providing 24/7 cybersecurity for US critical infrastructure.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+      "url": "https://www.huntress.com/blog/clickfix-incident-response",
+      "published": "2026-12-04T14:00:00Z",
+      "summary": "ClickFix incident response starts with one click. See Huntress data on repeat clicks, a real fake-Docker lure, and what users should do next.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Operation Broken Ledger: Scrambaiters Take on Cybercrime",
+      "url": "https://www.huntress.com/blog/operation-broken-ledger",
+      "published": "2026-12-03T18:00:00Z",
+      "summary": "Operation Broke Ledger put 60+ scrambaiters, hackers, and law enforcement in Tampa for a week. See what Huntress learned fighting cybercrime as a network.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+      "url": "https://www.huntress.com/blog/device-code-phishing-m365-registrations",
+      "published": "2026-12-03T14:00:00Z",
+      "summary": "Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "AD RMS Part 3: The Forgery Crosses the Trust",
+      "url": "https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust",
+      "published": "2026-12-02T14:00:00Z",
+      "summary": "A stolen AD RMS licensor private key is not a one-deployment problem. Across a trust, it forges identities that any trusting deployment honors, opening that deployment's own documents, which were never protected with the stolen key.",
+      "cves": [],
+      "sector": "professional"
+    },
+    {
+      "source": "Huntress",
+      "title": "Threat Hunting: What It Is, How It Works, & Why It Matters",
+      "url": "https://www.huntress.com/blog/what-is-threat-hunting",
+      "published": "2026-12-01T21:00:00Z",
+      "summary": "Huntress breaks down threat hunting, how the process works, which methodologies matter, and why human-led detection catches what automation misses.",
+      "cves": [],
+      "sector": "professional"
     }
   ],
   "sourceCounts": {
@@ -4267,7 +6513,23 @@
     "Krebs on Security": 10,
     "The Record": 5,
     "CyberScoop": 10,
-    "Cybersecurity Dive": 10
+    "Cybersecurity Dive": 10,
+    "Cisco Security Advisories": 35,
+    "Palo Alto Networks Security Advisories": 25,
+    "Ivanti Security Advisories": 19,
+    "Health-ISAC": 12,
+    "HIPAA Journal": 10,
+    "Dragos": 3,
+    "Industrial Cyber": 9,
+    "SecurityWeek ICS/OT": 10,
+    "BankInfoSecurity": 20,
+    "American Banker": 1,
+    "Banking Dive": 1,
+    "MS-ISAC Advisories": 35,
+    "K12 SIX": 20,
+    "StateScoop": 4,
+    "MSSP Alert": 10,
+    "Huntress": 35
   },
   "errors": {}
 }
