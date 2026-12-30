@@ -3,22 +3,21 @@
 Writes data/indicators.json from three abuse.ch projects. Their data is free to use, including
 commercially, under CC0 (https://abuse.ch/terms-of-use/); we credit abuse.ch anyway.
 
-- ThreatFox: indicators shared in the last 48 hours (IP addresses, domains and URLs, each with the
-  malware family). The export covers only 48 hours, so entries from earlier runs are kept for 30 days.
-- URLhaus: malware distribution URLs added in the last 30 days that are still online. Only the host
-  is kept, and hosts on shared platforms (code hosting, file sharing, CDNs) are dropped, because
+- ThreatFox: indicators shared in the last 7 days (IP addresses, domains and URLs, each with the
+  malware family), from its community API. Entries from earlier runs are kept for 30 days.
+- URLhaus: the most recent malware distribution URLs that are still online, from its community API.
+  Only the host is kept, and hosts on shared platforms (code hosting, file sharing, CDNs) are dropped, because
   matching them would flag normal traffic.
 - Feodo Tracker: botnet command-and-control servers (Emotet, QakBot, Pikabot and others).
 
 Only network indicators are kept (IP addresses and domains), because the dashboard matches them
 against the remote addresses in alerts and the destinations in firewall rules. File hashes are left out.
 
-abuse.ch asks automated clients to send a free Auth-Key. Set the ABUSECH_AUTH_KEY repository secret to
-send one; without it the public exports are tried as they are.
+ThreatFox and URLhaus need a free abuse.ch Auth-Key (https://auth.abuse.ch/): set it as the ABUSECH_AUTH_KEY
+repository secret. Without it those two are skipped and Feodo Tracker, which needs no key, still runs.
 
 Each part is collected on its own, and a part that fails keeps its previous values.
 """
-import csv
 import datetime as dt
 import io
 import ipaddress
@@ -48,11 +47,17 @@ SHARED = re.compile(r'(^|\.)(github\.com|githubusercontent\.com|gitlab\.com|bitb
                     r'catbox\.moe|transfer\.sh|filebin\.net|gofile\.io|anonfiles\.com|cloudflare\.com|akamaihd\.net)$', re.I)
 
 
-def get(url, raw=False, timeout=90):
+KEY = os.environ.get('ABUSECH_AUTH_KEY', '').strip()
+
+
+def get(url, raw=False, timeout=90, body=None):
     h = {'User-Agent': UA}
-    if os.environ.get('ABUSECH_AUTH_KEY'):
-        h['Auth-Key'] = os.environ['ABUSECH_AUTH_KEY']
-    with urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout) as r:
+    if KEY:
+        h['Auth-Key'] = KEY
+    if body is not None:
+        body = json.dumps(body).encode()
+        h['Content-Type'] = 'application/json'
+    with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=timeout) as r:
         data = r.read()
     if data[:2] == b'PK':                                   # some exports come zipped
         with zipfile.ZipFile(io.BytesIO(data)) as z:
@@ -99,11 +104,19 @@ def item(value, src, malware, seen, ref='', conf=None):
     return out
 
 
+class NoKey(Exception):
+    pass
+
+
 def threatfox(old):
-    data = get('https://threatfox.abuse.ch/export/json/recent/')
+    if not KEY:
+        raise NoKey('needs the free abuse.ch Auth-Key (ABUSECH_AUTH_KEY secret)')
+    data = get('https://threatfox-api.abuse.ch/api/v1/', body={'query': 'get_iocs', 'days': 7})
+    if data.get('query_status') not in ('ok', 'no_result'):
+        raise ValueError('ThreatFox answered ' + str(data.get('query_status')))
     rows = []
-    for entries in (data.values() if isinstance(data, dict) else []):
-        for e in entries if isinstance(entries, list) else [entries]:
+    for entries in [data.get('data') or []]:
+        for e in entries:
             t, val = e.get('ioc_type', ''), e.get('ioc_value', '')
             if t == 'ip:port':
                 val = val.rsplit(':', 1)[0]
@@ -111,27 +124,33 @@ def threatfox(old):
                 val = host_of(val)
             elif t != 'domain':
                 continue
-            ioc_id = e.get('ioc_id') or e.get('id') or ''
+            ioc_id = e.get('id') or e.get('ioc_id') or ''
             ref = 'https://threatfox.abuse.ch/ioc/%s/' % ioc_id if str(ioc_id).isdigit() else ''
             r = item(val, 'ThreatFox', e.get('malware_printable'), day(e.get('first_seen_utc')), ref, e.get('confidence_level'))
             if r:
                 rows.append(r)
     cutoff = (NOW - dt.timedelta(days=KEEP_DAYS)).strftime('%Y-%m-%d')
-    rows += [r for r in old if r.get('d', '') >= cutoff]       # the export is 48 hours: keep 30 days
+    rows += [r for r in old if r.get('d', '') >= cutoff]       # the API gives 7 days: keep 30
     return rows
 
 
 def urlhaus(old):
-    text = get('https://urlhaus.abuse.ch/downloads/csv_recent/', raw=True).decode('utf-8', 'replace')
-    lines = [l for l in text.splitlines() if l and not l.startswith('#')]
+    if not KEY:
+        raise NoKey('needs the free abuse.ch Auth-Key (ABUSECH_AUTH_KEY secret)')
+    data = get('https://urlhaus-api.abuse.ch/v1/urls/recent/')
+    if data.get('query_status') not in ('ok', 'no_results'):
+        raise ValueError('URLhaus answered ' + str(data.get('query_status')))
     rows = []
-    for rec in csv.reader(lines):
-        if len(rec) < 8 or rec[3] != 'online':
+    for e in data.get('urls') or []:
+        if e.get('url_status') != 'online':
             continue
-        r = item(host_of(rec[2]), 'URLhaus', rec[5] if rec[5] != 'malware_download' else (rec[6].split(',')[0] if rec[6] else ''), day(rec[1]), rec[7] if rec[7].startswith('https://') else '')
+        tags = e.get('tags') or []
+        r = item(e.get('host') or host_of(e.get('url', '')), 'URLhaus', tags[0] if tags else e.get('threat', ''), day(e.get('date_added')),
+                 e.get('urlhaus_reference', '') if str(e.get('urlhaus_reference', '')).startswith('https://') else '')
         if r:
             rows.append(r)
-    return rows
+    cutoff = (NOW - dt.timedelta(days=KEEP_DAYS)).strftime('%Y-%m-%d')
+    return rows + [r for r in old if r.get('d', '') >= cutoff]
 
 
 def feodo(old):
@@ -172,6 +191,10 @@ if __name__ == '__main__':
         try:
             doc[key] = dedupe(fn(prev), CAP[key])
             worked += 1
+        except NoKey as e:
+            doc[key] = prev
+            doc.setdefault('skipped', {})[key] = str(e)
+            print('Skipped:', name, e)
         except Exception as e:
             doc['errors'][key] = str(e)[:300]
             doc[key] = prev
