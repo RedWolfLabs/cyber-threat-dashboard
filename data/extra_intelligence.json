@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:45:23.426991+00:00",
+ "generatedAt": "2026-12-30T07:50:03.030871+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 111,
-  "vulncheck_kev": 478,
+  "vulncheck_kev": 480,
   "breaches": 19,
   "sec_incidents": 3
  },
@@ -29,8 +29,8 @@
   "days": 30,
   "groups": {
    "n0n": {
-    "posts": 328,
-    "last": "2026-12-29"
+    "posts": 333,
+    "last": "2026-12-30"
    },
    "bavacai": {
     "posts": 295,
@@ -60,10 +60,6 @@
     "posts": 39,
     "last": "2026-12-29"
    },
-   "inc ransom": {
-    "posts": 38,
-    "last": "2026-12-28"
-   },
    "m3rx": {
     "posts": 37,
     "last": "2026-12-29"
@@ -71,6 +67,10 @@
    "alduin": {
     "posts": 37,
     "last": "2026-12-29"
+   },
+   "inc ransom": {
+    "posts": 36,
+    "last": "2026-12-28"
    },
    "play": {
     "posts": 36,
@@ -132,10 +132,6 @@
     "posts": 17,
     "last": "2026-12-23"
    },
-   "inception": {
-    "posts": 15,
-    "last": "2026-12-13"
-   },
    "interlock": {
     "posts": 15,
     "last": "2026-12-26"
@@ -147,6 +143,10 @@
    "aoqin leaks": {
     "posts": 14,
     "last": "2026-12-22"
+   },
+   "inception": {
+    "posts": 14,
+    "last": "2026-12-13"
    },
    "whitearmor": {
     "posts": 14,
@@ -192,6 +192,10 @@
     "posts": 12,
     "last": "2026-12-23"
    },
+   "obsoft": {
+    "posts": 12,
+    "last": "2026-12-30"
+   },
    "payload": {
     "posts": 12,
     "last": "2026-12-28"
@@ -202,10 +206,6 @@
    },
    "tempest": {
     "posts": 12,
-    "last": "2026-12-18"
-   },
-   "nightspire": {
-    "posts": 11,
     "last": "2026-12-18"
    },
    "takahashi": {
@@ -224,9 +224,9 @@
     "posts": 11,
     "last": "2026-12-07"
    },
-   "obsoft": {
-    "posts": 11,
-    "last": "2026-12-29"
+   "nightspire": {
+    "posts": 10,
+    "last": "2026-12-18"
    },
    "scarlettgroup": {
     "posts": 10,
@@ -332,6 +332,10 @@
     "posts": 4,
     "last": "2026-12-26"
    },
+   "majinahanashi": {
+    "posts": 4,
+    "last": "2026-12-30"
+   },
    "shiba": {
     "posts": 4,
     "last": "2026-12-29"
@@ -367,10 +371,6 @@
    "insomnia": {
     "posts": 3,
     "last": "2026-12-29"
-   },
-   "majinahanashi": {
-    "posts": 3,
-    "last": "2026-12-12"
    },
    "exfs team": {
     "posts": 3,
@@ -539,6 +539,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2025-60787",
+   "v": "motioneye_project",
+   "p": "motioneye",
+   "n": "motioneye_project motioneye Improper Input Validation",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-117614",
    "v": "Jenkins",
    "p": "Jenkins",
@@ -647,6 +656,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-52728",
+   "v": "pluginsGLPI",
+   "p": "GenericObject",
+   "n": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": "2026-12-29"
+  },
+  {
    "c": "CVE-2026-134637",
    "v": "Webmin",
    "p": "Webmin",
@@ -656,13 +674,13 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-52728",
-   "v": "pluginsGLPI",
-   "p": "GenericObject",
-   "n": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "c": "CVE-2026-68524",
+   "v": "Apache",
+   "p": "OFBiz",
+   "n": "Apache OFBiz Improper Control of Generation of Code",
    "a": "2026-12-29",
    "r": 1,
-   "cisa": "2026-12-29"
+   "cisa": ""
   },
   {
    "c": "CVE-2004-2687",
@@ -1061,15 +1079,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-120706",
-   "v": "OSGeo",
-   "p": "GeoServer",
-   "n": "OSGeo GeoServer Server-Side Request Forgery",
-   "a": "2026-12-23",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-146670",
    "v": "Evidian",
    "p": "Web Access Manager",
@@ -1083,6 +1092,15 @@
    "v": "Forgejo",
    "p": "Forgejo",
    "n": "forgejo forgejo Access of Resource Using Incompatible Type",
+   "a": "2026-12-23",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-120706",
+   "v": "OSGeo",
+   "p": "GeoServer",
+   "n": "OSGeo GeoServer Server-Side Request Forgery",
    "a": "2026-12-23",
    "r": 1,
    "cisa": ""
@@ -1889,15 +1907,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-73689",
-   "v": "ICT Innovations",
-   "p": "ICTBroadcast",
-   "n": "  Improper Neutralization of Special Elements used in an SQL Command",
-   "a": "2026-12-17",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-152654",
    "v": "SonicWall",
    "p": "SMA1000 Appliances",
@@ -1911,6 +1920,15 @@
    "v": "Linux",
    "p": "Kernel",
    "n": "Linux Kernel Use After Free",
+   "a": "2026-12-17",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-73689",
+   "v": "ICT Innovations",
+   "p": "ICTBroadcast",
+   "n": "  Improper Neutralization of Special Elements used in an SQL Command",
    "a": "2026-12-17",
    "r": 1,
    "cisa": ""
@@ -2357,15 +2375,6 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2026-10180",
-   "v": "trendnet",
-   "p": "tew-432brp",
-   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2020-17526",
    "v": "Apache",
    "p": "Airflow",
@@ -2382,6 +2391,15 @@
    "a": "2026-12-16",
    "r": 1,
    "cisa": "2026-12-16"
+  },
+  {
+   "c": "CVE-2026-10180",
+   "v": "trendnet",
+   "p": "tew-432brp",
+   "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-143965",
@@ -2843,15 +2861,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-116625",
-   "v": "dgamoni",
-   "p": "LocateAndFilter",
-   "n": "dgamoni locateandfilter Unrestricted Upload of File with Dangerous Type",
-   "a": "2026-12-10",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-145705",
    "v": "Microsoft",
    "p": "Windows",
@@ -2868,6 +2877,15 @@
    "a": "2026-12-10",
    "r": 1,
    "cisa": "2026-12-10"
+  },
+  {
+   "c": "CVE-2026-116625",
+   "v": "dgamoni",
+   "p": "LocateAndFilter",
+   "n": "dgamoni locateandfilter Unrestricted Upload of File with Dangerous Type",
+   "a": "2026-12-10",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-138005",
@@ -3077,10 +3095,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147684",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
+   "c": "CVE-2023-27584",
+   "v": "linuxfoundation",
+   "p": "dragonfly",
+   "n": "linuxfoundation dragonfly Use of Hard-coded Cryptographic Key",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -3095,10 +3113,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-27584",
-   "v": "linuxfoundation",
-   "p": "dragonfly",
-   "n": "linuxfoundation dragonfly Use of Hard-coded Cryptographic Key",
+   "c": "CVE-2026-147684",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -3185,19 +3203,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-123135",
-   "v": "langgenius",
-   "p": "dify",
-   "n": "langgenius dify Use of Hard-coded Password",
+   "c": "CVE-2026-107505",
+   "v": "Apache",
+   "p": "camel",
+   "n": "Apache camel Improper Authentication",
    "a": "2026-12-08",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-107505",
-   "v": "Apache",
-   "p": "camel",
-   "n": "Apache camel Improper Authentication",
+   "c": "CVE-2026-123135",
+   "v": "langgenius",
+   "p": "dify",
+   "n": "langgenius dify Use of Hard-coded Password",
    "a": "2026-12-08",
    "r": 1,
    "cisa": ""
@@ -3464,19 +3482,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-122051",
-   "v": "Edimax",
-   "p": "br-6208ac_firmware",
-   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "c": "CVE-2026-145722",
+   "v": "Systancia",
+   "p": "CyberElements Gate, CyberElements Cleanroom",
+   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
    "a": "2026-12-07",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145722",
-   "v": "Systancia",
-   "p": "CyberElements Gate, CyberElements Cleanroom",
-   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
+   "c": "CVE-2026-122051",
+   "v": "Edimax",
+   "p": "br-6208ac_firmware",
+   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
    "a": "2026-12-07",
    "r": 1,
    "cisa": ""
@@ -4085,24 +4103,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-140097",
-   "v": "Vite",
-   "p": "Vite",
-   "n": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": "2026-12-11"
-  },
-  {
-   "c": "CVE-2025-32395",
-   "v": "vitejs",
-   "p": "Vite",
-   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2023-47422",
    "v": "Tenda",
    "p": "tx9_firmware",
@@ -4121,6 +4121,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-140097",
+   "v": "Vite",
+   "p": "Vite",
+   "n": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": "2026-12-11"
+  },
+  {
    "c": "CVE-2026-125615",
    "v": "Six Apart",
    "p": "Movable Type",
@@ -4128,6 +4137,15 @@
    "a": "2026-12-01",
    "r": 1,
    "cisa": "2026-12-23"
+  },
+  {
+   "c": "CVE-2025-32395",
+   "v": "vitejs",
+   "p": "Vite",
+   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
   },
   {
    "c": "CVE-2026-7049",
@@ -4607,13 +4625,13 @@
    "cisa": "2026-11-25"
   },
   {
-   "c": "CVE-2026-84939",
-   "v": "Apache",
-   "p": "freemarker",
-   "n": "Apache freemarker Relative Path Traversal",
+   "c": "CVE-2026-129243",
+   "v": "OSGeo",
+   "p": "GeoServer",
+   "n": "OSGeo GeoServer Incorrect Authorization Vulnerability",
    "a": "2026-11-25",
    "r": 1,
-   "cisa": ""
+   "cisa": "2026-11-27"
   },
   {
    "c": "CVE-2026-47884",
@@ -4625,13 +4643,13 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-129243",
-   "v": "OSGeo",
-   "p": "GeoServer",
-   "n": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "c": "CVE-2026-84939",
+   "v": "Apache",
+   "p": "freemarker",
+   "n": "Apache freemarker Relative Path Traversal",
    "a": "2026-11-25",
    "r": 1,
-   "cisa": "2026-11-27"
+   "cisa": ""
   },
   {
    "c": "CVE-2026-124007",
