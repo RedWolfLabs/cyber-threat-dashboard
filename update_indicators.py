@@ -114,6 +114,8 @@ def threatfox(old):
     data = get('https://threatfox-api.abuse.ch/api/v1/', body={'query': 'get_iocs', 'days': 7})
     if data.get('query_status') not in ('ok', 'no_result'):
         raise ValueError('ThreatFox answered ' + str(data.get('query_status')))
+    print('ThreatFox status', data.get('query_status'), type(data.get('data')).__name__, len(data.get('data') or []), sorted((data.get('data') or [{}])[0].keys()) if isinstance(data.get('data'), list) and data.get('data') else str(data.get('data'))[:200])  # PROBE
+    print('ThreatFox types', __import__('collections').Counter(e.get('ioc_type') for e in (data.get('data') or []) if isinstance(e, dict)))  # PROBE
     rows = []
     for entries in [data.get('data') or []]:
         for e in entries:
