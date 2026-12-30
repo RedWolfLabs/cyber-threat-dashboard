@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:46:05.424241+00:00",
+  "generatedAt": "2026-12-30T01:03:12.661153+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -3964,6 +3964,14 @@
     },
     {
       "source": "Krebs on Security",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "published": "Tue, 29 Dec 2026 23:17:21 +0000",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+      "cves": []
+    },
+    {
+      "source": "Krebs on Security",
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "published": "Mon, 21 Dec 2026 23:05:56 +0000",
@@ -4032,14 +4040,6 @@
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "published": "Tue, 10 Nov 2026 21:55:03 +0000",
       "summary": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
-      "cves": []
-    },
-    {
-      "source": "Krebs on Security",
-      "title": "Want to Rent an Internet Address at the White House?",
-      "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "published": "Thu, 05 Nov 2026 04:36:17 +0000",
-      "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
       "cves": []
     },
     {
