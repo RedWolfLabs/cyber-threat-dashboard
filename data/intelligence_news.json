@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-31T18:51:28.960702+00:00",
+  "generatedAt": "2026-12-31T21:42:07.822095+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "published": "Thu, 31 Dec 2026 15:56:54 -0500",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -114,14 +122,6 @@
       "cves": [
         "CVE-2026-81735"
       ]
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "published": "Tue, 29 Dec 2026 11:32:43 -0500",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-      "cves": []
     },
     {
       "source": "SANS Internet Storm Center",
@@ -4591,12 +4591,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
       "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0340"
+        "CVE-2026-0339"
       ]
     },
     {
@@ -4611,12 +4611,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0339"
+        "CVE-2026-0340"
       ]
     },
     {
@@ -4631,16 +4631,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-      "published": "2026-12-14T04:45:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0342"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
       "published": "2026-12-14T04:45:00.000Z",
@@ -4651,12 +4641,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "published": "2026-12-14T04:45:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0334"
+        "CVE-2026-0342"
       ]
     },
     {
@@ -4671,6 +4661,14 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
       "published": "2026-12-09T22:20:00.000Z",
@@ -4681,11 +4679,13 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
-      "cves": []
+      "cves": [
+        "CVE-2026-0334"
+      ]
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4766,6 +4766,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0329"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
       "published": "2026-11-11T17:00:00.000Z",
@@ -4786,22 +4796,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+      "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
       "published": "2026-11-11T17:00:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0328"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0329"
+        "CVE-2026-0324"
       ]
     },
     {
@@ -5354,6 +5354,15 @@
     },
     {
       "source": "BankInfoSecurity",
+      "title": "US Agencies Clarify Cryptography Risks From AI",
+      "url": "https://www.bankinfosecurity.com/us-agencies-clarify-cryptography-risks-from-ai-a-33860",
+      "published": "",
+      "summary": "Agencies Flag AI Risks to DSA, Legacy Diffie-Hellman and Pairing-Based Cryptography U.S. security agencies identified cryptographic algorithms requiring immediate mitigation, including DSA, deprecated Diffie-Hellman groups and pairing-based cryptography, ending weeks of speculation over which algorithms face heightened risks from artificial intelligence advances.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
       "title": "Breach Roundup: Suspicious Activity Disrupts Dutch Banks",
       "url": "https://www.bankinfosecurity.com/breach-roundup-suspicious-activity-disrupts-dutch-banks-a-33859",
       "published": "",
@@ -5376,15 +5385,6 @@
       "url": "https://www.bankinfosecurity.com/ship-production-vector-search-in-minutes-a-33852",
       "published": "",
       "summary": "An Elasticsearch Vector Database Workshop What if building production-ready vector search didn't require managing multiple retrieval pipelines? Watch this session to explore how Elasticsearch Vector Database simplifies semantic and hybrid search, reduces infrastructure overhead and provides a scalable foundation for RAG and agentic AI applications.",
-      "cves": [],
-      "sector": "finance"
-    },
-    {
-      "source": "BankInfoSecurity",
-      "title": "Inside the Rise of Chaotic AI Autonomous Hacking",
-      "url": "https://www.bankinfosecurity.com/inside-rise-chaotic-ai-autonomous-hacking-a-33851",
-      "published": "",
-      "summary": "Attackers Sacrifice Precision and Control for Speed and Lower Costs Behind the alarming headlines of machine-speed hacking lies a messy reality. Microsoft's analysis of exposed attacker conversations reveals how offensive AI agents misunderstand instructions, fabricate results and take unintended actions as hackers prioritize speed and lower costs.",
       "cves": [],
       "sector": "finance"
     },
@@ -5426,6 +5426,15 @@
     },
     {
       "source": "BankInfoSecurity",
+      "title": "Your Secrets Have an Identity Problem",
+      "url": "https://www.bankinfosecurity.com/webinars/your-secrets-have-identity-problem-w-7577",
+      "published": "",
+      "summary": "",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
       "title": "Live Webinar | Resigned Friday. Their Agents Didn’t. Governing the human-agent workforce before your next leaver event",
       "url": "https://www.bankinfosecurity.com/webinars/live-webinar-resigned-friday-their-agents-didnt-governing-human-agent-w-7564",
       "published": "",
@@ -5446,15 +5455,6 @@
       "source": "BankInfoSecurity",
       "title": "Live Webinar |  Four Points of Exposure Across the Asset Lifecycle",
       "url": "https://www.bankinfosecurity.com/webinars/live-webinar-four-points-exposure-across-asset-lifecycle-w-7560",
-      "published": "",
-      "summary": "",
-      "cves": [],
-      "sector": "finance"
-    },
-    {
-      "source": "BankInfoSecurity",
-      "title": "Webinar | Beyond the SIEM: Operationalizing AI in SecOps with Cribl and Tines",
-      "url": "https://www.bankinfosecurity.com/webinars/webinar-beyond-siem-operationalizing-ai-in-secops-cribl-tines-w-7558",
       "published": "",
       "summary": "",
       "cves": [],
@@ -5534,19 +5534,19 @@
     },
     {
       "source": "American Banker",
-      "title": "Cyberattacks hit payments in China; Amazon cozies up with Instinct",
-      "url": "https://www.americanbanker.com/payments/news/cyberattacks-hit-payments-in-china-amazon-cozies-up-with-instinct",
-      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
-      "summary": "Hackers hit settlement accounts at more than 50 third-party payment providers in China; Amazon has opened up its e-commerce platform to Instinct, a personal assistant, after previously blocking most AI agents from browsing its massive catalogue of products; and more in this week’s global payments roundup.",
+      "title": "Gateway names Wells Fargo veteran as chief banking officer",
+      "url": "https://www.americanbanker.com/news/gateway-names-wells-fargo-veteran-as-chief-banking-officer",
+      "published": "Thu, 31 Dec 2026 20:00:00 GMT",
+      "summary": "Gateway First Bank named Brice King as chief banking officer, Maybank in Singapore suffered a cybersecurity incident in the latest wave of cyberattacks targeting Asian lenders, Sumitomo Mitsui Financial Group announced plans to acquire a controlling stake in Yes Bank, and more in this week's banking news roundup.",
       "cves": [],
       "sector": "finance"
     },
     {
-      "source": "Banking Dive",
-      "title": "MoneyGram fined $5M over cyberattack",
-      "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
-      "published": "Wed, 23 Dec 2026 11:25:46 -0500",
-      "summary": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
+      "source": "American Banker",
+      "title": "Cyberattacks hit payments in China; Amazon cozies up with Instinct",
+      "url": "https://www.americanbanker.com/payments/news/cyberattacks-hit-payments-in-china-amazon-cozies-up-with-instinct",
+      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
+      "summary": "Hackers hit settlement accounts at more than 50 third-party payment providers in China; Amazon has opened up its e-commerce platform to Instinct, a personal assistant, after previously blocking most AI agents from browsing its massive catalogue of products; and more in this week’s global payments roundup.",
       "cves": [],
       "sector": "finance"
     },
@@ -6505,15 +6505,6 @@
       "summary": "President Trump signed the Taxpayer Assistance and Service Act into law Tuesday as part of the SECURE 2.0 Technical Corrections Act of 2026, with a wide-ranging set of provisions affecting tax preparer regulation, IRS administration, retirement planning and fraud deterrence.",
       "cves": [],
       "sector": "professional"
-    },
-    {
-      "source": "Accounting Today",
-      "title": "Are accounting firms prioritizing the wrong cyber threats?",
-      "url": "https://www.accountingtoday.com/opinion/are-accounting-firms-prioritizing-the-wrong-cyber-threats",
-      "published": "Wed, 30 Dec 2026 16:26:35 GMT",
-      "summary": "Business email compromise presents a significant and often underestimated threat to accounting firms.",
-      "cves": [],
-      "sector": "professional"
     }
   ],
   "sourceCounts": {
@@ -6555,14 +6546,14 @@
     "Industrial Cyber": 9,
     "SecurityWeek ICS/OT": 10,
     "BankInfoSecurity": 20,
-    "American Banker": 1,
-    "Banking Dive": 2,
+    "American Banker": 2,
+    "Banking Dive": 1,
     "MS-ISAC Advisories": 35,
     "K12 SIX": 20,
     "StateScoop": 4,
     "MSSP Alert": 10,
     "Huntress": 35,
-    "Accounting Today": 2
+    "Accounting Today": 1
   },
   "errors": {}
 }
