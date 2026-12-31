@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:00:09.213744+00:00",
+  "generatedAt": "2026-12-31T03:56:25.296233+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -536,6 +536,30 @@
     },
     {
       "source": "The Hacker News",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "published": "Thu, 31 Dec 2026 07:47:50 +0530",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "published": "Thu, 31 Dec 2026 06:48:44 +0530",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "published": "Thu, 31 Dec 2026 06:44:13 +0530",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
       "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
       "published": "Wed, 30 Dec 2026 20:48:58 +0530",
@@ -800,30 +824,6 @@
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "published": "Sat, 26 Dec 2026 14:17:44 +0530",
       "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "published": "Sat, 26 Dec 2026 12:16:11 +0530",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "published": "Sat, 26 Dec 2026 03:40:54 +0530",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
       "cves": []
     },
     {
@@ -4567,6 +4567,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-111497"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: CRITICAL)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "published": "2026-12-23T00:00:00.000Z",
@@ -4578,12 +4588,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-      "published": "2026-12-23T00:00:00.000Z",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-111497"
+        "CVE-2026-0332"
       ]
     },
     {
@@ -4594,16 +4604,6 @@
       "summary": "",
       "cves": [
         "CVE-2026-0340"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "published": "2026-12-19T00:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0332"
       ]
     },
     {
@@ -4648,22 +4648,22 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0334"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0333"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0334"
       ]
     },
     {
@@ -5530,6 +5530,24 @@
       "sector": "finance"
     },
     {
+      "source": "American Banker",
+      "title": "Cyberattacks hit payments in China; Amazon cozies up with Instinct",
+      "url": "https://www.americanbanker.com/payments/news/cyberattacks-hit-payments-in-china-amazon-cozies-up-with-instinct",
+      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
+      "summary": "Hackers hit settlement accounts at more than 50 third-party payment providers in China; Amazon has opened up its e-commerce platform to Instinct, a personal assistant, after previously blocking most AI agents from browsing its massive catalogue of products; and more in this week’s global payments roundup.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "Banking Dive",
+      "title": "MoneyGram fined $5M over cyberattack",
+      "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+      "published": "Wed, 23 Dec 2026 11:25:46 -0500",
+      "summary": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
       "source": "Banking Dive",
       "title": "BofA sharpens scam-fighting strategy",
       "url": "https://www.bankingdive.com/news/bofa-sharpens-scam-fighting-strategy-fraud-prevention-ai/886491/",
@@ -5850,6 +5868,186 @@
       "url": "https://www.cisecurity.org/advisory/critical-patches-issued-for-microsoft-products-november-10-2026_2026-132",
       "published": "Tue, 10 Nov 2026 15:11:49 -0500",
       "summary": "Multiple vulnerabilities have been discovered in Microsoft products, the most severe of which could allow for remote code execution. Successful exploitation of the most severe of these vulnerabilities could result in an attacker gaining the same privileges as the logged-on user. Depending on the privileges associated with the user, an attacker could then install programs; view, change, or delete d",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "“Secure by Demand: Holding EdTech Accountable for K-12 Security” Webinar",
+      "url": "https://www.k12six.org/news/secure-by-demand-holding-edtech-accountable-for-k-12-security-webinar",
+      "published": "Wed, 14 Oct 2026 18:19:48 +0000",
+      "summary": "The PowerSchool and Canvas breaches raised hard questions for the edtech industry: when vendors set cybersecurity priorities and budgets, who’s actually in the room? Students, parents, and school communities usually aren’t, and this webinar makes the case for changing that. Register to join us on 10/16.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Launches Expert Webinar Series for 2026 Cybersecurity Awareness Month",
+      "url": "https://www.k12six.org/news/k12-six-launches-expert-webinar-series-for-2026-cybersecurity-awareness-month",
+      "published": "Tue, 29 Sep 2026 21:12:43 +0000",
+      "summary": "In honor of Cybersecurity Awareness month, K12 SIX is pleased to announce a weekly webinar series to help school systems stay ahead of evolving cyber threats.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Announces 2026-27 Steering Committee Members and Officers",
+      "url": "https://www.k12six.org/news/k12-six-announces-2026-27-steering-committee-members-and-officers",
+      "published": "Mon, 07 Sep 2026 12:23:12 +0000",
+      "summary": "K12 SIX, the only information sharing and analysis center (ISAC) dedicated to the U.S. K-12 education sector, is proud to announce its 2026-27 Steering Committee membership and leadership.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Call for Speakers, Registration Opens for 5th Annual K12 SIX National Cybersecurity Conference",
+      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-5th-annual-k12six-national-cybersecurity-conference",
+      "published": "Mon, 07 Sep 2026 12:15:33 +0000",
+      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 5th Annual K12 SIX National Cybersecurity Conference to be held February 17-19, 2027 in Atlanta, GA.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "National Council of ISACs Welcomes K12 SIX",
+      "url": "https://www.k12six.org/news/national-council-of-isacs-welcomes-k12-six",
+      "published": "Thu, 30 Jul 2026 17:42:50 +0000",
+      "summary": "The National Council of ISACs (NCI) has welcomed the K12 Security Information eXchange (K12 SIX) to its membership, extending critical Infrastructure threat Intelligence to the K-12 education sector.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Practical K-12 Vendor Risk Management",
+      "url": "https://www.k12six.org/news/practical-k-12-vendor-risk-management",
+      "published": "Thu, 25 Jun 2026 18:10:56 +0000",
+      "summary": "As cyber attacks against the education sector increase—including against education companies directly—district IT leaders are increasingly being tasked with vendor risk management. To assist, K12 SIX is pleased to announce the availability of new, practical guidance about how to implement and operate a vendor risk management program in your school or district.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Updates K-12 Cybersecurity Recommendations for 2026",
+      "url": "https://www.k12six.org/news/k12-six-updates-k-12-cybersecurity-recommendations-for-2024-25-school-year-wpy9b",
+      "published": "Thu, 16 Apr 2026 15:14:45 +0000",
+      "summary": "Developed by K-12 IT practitioners, for K-12 IT practitioners—and aligned to cybersecurity risk management best practices—the K12 SIX Essentials series establishes baseline cybersecurity standards for U.S. school systems and provides guidance and tools to support their implementation.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Announces Expert-Led Webinar Series for 2025 Cybersecurity Awareness Month",
+      "url": "https://www.k12six.org/news/2025ocam",
+      "published": "Tue, 23 Sep 2025 14:02:10 +0000",
+      "summary": "In recognition of Cybersecurity Awareness Month, the K12 Security Information eXchange (K12 SIX) presents a series of weekly webinars designed to help U.S. school districts strengthen their defenses against modern cyber threats.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Comments on Secretary’s Supplemental Priority on Advancing Artificial Intelligence in Education",
+      "url": "https://www.k12six.org/news/k12-six-comments-on-secretarys-supplemental-priority-on-advancing-artificial-intelligence-in-education",
+      "published": "Wed, 03 Sep 2025 15:47:49 +0000",
+      "summary": "K12 SIX submitted comments regarding the U.S. Department of Education's new proposed funding priority entitled “Advancing Artificial Intelligence in Education.” We recommended that the Secretary add a category of allowable projects and proposals designed to enhance cybersecurity with AI, for AI, and from AI.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Call for Speakers, Registration Opens for 4th Annual National K-12 Cybersecurity Leadership Conference",
+      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-4th-annual-national-k-12-cybersecurity-leadership-conference-5k5a4",
+      "published": "Tue, 02 Sep 2025 18:19:18 +0000",
+      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 4th Annual National K-12 Cybersecurity Leadership Conference to be held February 24-26, 2026 in Albuquerque, NM.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Announces 2025-26 Steering Committee",
+      "url": "https://www.k12six.org/news/k12-six-announces-2025-26-steering-committee",
+      "published": "Tue, 12 Aug 2025 11:30:00 +0000",
+      "summary": "K12 SIX is proud to announce the membership of its inaugural Steering Committee. Its members are drawn from across the U.S. and represent every category of K12 SIX membership: public and private K-12 organizations, school districts ranging in size from 2,200 to over 100,000 students, and regional and state education agencies.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Celebrates Five Years as U.S. K-12 Education Sector’s Cyber Threat Intelligence Community",
+      "url": "https://www.k12six.org/news/k12-six-celebrates-five-years-as-us-k-12-education-sectors-cyber-threat-intelligence-community",
+      "published": "Thu, 12 Jun 2025 12:53:16 +0000",
+      "summary": "Celebrating its fifth anniversary of operations this year, K12 SIX is committed to helping school districts and other K-12 organizations prevent and respond to evolving cyber threats, together.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Call for Public Input: Essential Cybersecurity Protections for K-12 Schools (2025-26 SY)",
+      "url": "https://www.k12six.org/news/call-for-public-input-essential-cybersecurity-protections-for-schools-hwyc2",
+      "published": "Tue, 06 May 2025 20:41:21 +0000",
+      "summary": "The K12 SIX Technical Working Group is pleased to open a call for public input into the 2025-26 school year update and revision to the K12 SIX Essential Cybersecurity Protections Series. The goal of the series is to communicate the most important defenses that K-12 school systems can implement to dramatically reduce the cybersecurity risks they are facing. Entering its fourth annual update and rev",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Contributes to Verizon 2025 Data Breach Investigations Report",
+      "url": "https://www.k12six.org/news/k12-six-contributes-to-verizon-2025-data-breach-investigations-report",
+      "published": "Mon, 28 Apr 2025 18:17:52 +0000",
+      "summary": "K12 SIX - alongside other Global Resilience Federation communities - is pleased to have contributed to the Verizon 2025 Data Breach Investigations Report (DBIR). The Data Breach Investigations Report (DBIR) focuses on the analysis of anonymized cybersecurity incident data that Verizon collects every year from almost a hundred data contributors. Those data points are normalized using the Vocabulary",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "PowerSchool Cyber Incident FAQ",
+      "url": "https://www.k12six.org/news/powerschool-cyber-incident-faq",
+      "published": "Sun, 12 Jan 2025 19:05:35 +0000",
+      "summary": "On January 7, 2025, the edtech software provider, PowerSchool, announced a cyber incident to its customers across the U.S. Since the company has not posted any information about this incident on its public-facing website, the purpose of this FAQ is to provide some preliminary information about the incident directly to the K-12 community. While members of K12 SIX have benefitted from numerous ad ho",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Updates K-12 Cybersecurity Recommendations for 2024-25 School Year",
+      "url": "https://www.k12six.org/news/k12-six-updates-k-12-cybersecurity-recommendations-for-2024-25-school-year",
+      "published": "Fri, 18 Oct 2024 15:22:16 +0000",
+      "summary": "The K12 SIX Technical Working Group is pleased to release the 2024-25 updates to its popular ‘K12 SIX Essential Cybersecurity Protections’ series of products. Developed by K-12 IT practitioners, for K-12 IT practitioners—and aligned to cybersecurity risk management best practices—the K12 SIX Essentials series establishes baseline cybersecurity standards for U.S. school systems and provides guidanc",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Secure Our Schools: K12 SIX Aims to Shore Up School Cybersecurity During Cybersecurity Awareness Month",
+      "url": "https://www.k12six.org/news/secure-our-schools-k12-six-aims-to-shore-up-school-cybersecurity-during-cybersecurity-awareness-month",
+      "published": "Mon, 30 Sep 2024 17:52:31 +0000",
+      "summary": "K12 SIX is pleased to announce a series of new resources and events designed to help U.S. school systems better defend their school communities from emerging cybersecurity threats such as ransomware and data breaches. During October 2024—in support of National Cybersecurity Awareness Month—K12 SIX will host a weekly webinar series, release annual updates to its widely relied upon K-12 cybersecurit",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Releases Applicant Guidance for FCC K-12 Cybersecurity Pilot Program Investments",
+      "url": "https://www.k12six.org/news/k12-six-releases-applicant-guidance-for-fcc-k-12-cybersecurity-pilot-program-investments",
+      "published": "Fri, 13 Sep 2024 17:55:03 +0000",
+      "summary": "In an effort to maximize the benefit of the FCC's new Schools and Libraries Cybersecurity Pilot Program, K12 SIX members collaborated to identify and assess a wide array of potentially eligible commercial cybersecurity activities and solutions that may significantly reduce cybersecurity risks commonly facing school systems. The guidance, \"FCC Schools and Libraries Cybersecurity Pilot Program: Advi",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "Call for Speakers, Registration Opens for 3rd Annual National K-12 Cybersecurity Leadership Conference",
+      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-3rd-annual-national-k-12-cybersecurity-leadership-conference",
+      "published": "Mon, 05 Aug 2024 16:51:24 +0000",
+      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 3rd Annual National K-12 Cybersecurity Leadership Conference to be held February 24-26, 2025 in San Diego, CA.",
+      "cves": [],
+      "sector": "government"
+    },
+    {
+      "source": "K12 SIX",
+      "title": "K12 SIX Releases Guidance on Mitigating Compromised Accounts",
+      "url": "https://www.k12six.org/news/k12-six-releases-guidance-on-mitigating-compromised-accounts",
+      "published": "Mon, 17 Jun 2024 19:57:12 +0000",
+      "summary": "Previously released as a member-only resource, K12 SIX is pleased to make available to the wider K-12 community new guidance entitled, “Mitigating Compromised K-12 Google Workspace/Microsoft 365 for Education Accounts.” When K-12 user accounts are compromised, it takes more than a password reset to ensure the ongoing security and privacy of your school system’s data and IT systems. Developed by K-",
       "cves": [],
       "sector": "government"
     },
@@ -6313,186 +6511,6 @@
       "summary": "Business email compromise presents a significant and often underestimated threat to accounting firms.",
       "cves": [],
       "sector": "professional"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "“Secure by Demand: Holding EdTech Accountable for K-12 Security” Webinar",
-      "url": "https://www.k12six.org/news/secure-by-demand-holding-edtech-accountable-for-k-12-security-webinar",
-      "published": "Wed, 14 Oct 2026 18:19:48 +0000",
-      "summary": "The PowerSchool and Canvas breaches raised hard questions for the edtech industry: when vendors set cybersecurity priorities and budgets, who’s actually in the room? Students, parents, and school communities usually aren’t, and this webinar makes the case for changing that. Register to join us on 10/16.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Launches Expert Webinar Series for 2026 Cybersecurity Awareness Month",
-      "url": "https://www.k12six.org/news/k12-six-launches-expert-webinar-series-for-2026-cybersecurity-awareness-month",
-      "published": "Tue, 29 Sep 2026 21:12:43 +0000",
-      "summary": "In honor of Cybersecurity Awareness month, K12 SIX is pleased to announce a weekly webinar series to help school systems stay ahead of evolving cyber threats.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Announces 2026-27 Steering Committee Members and Officers",
-      "url": "https://www.k12six.org/news/k12-six-announces-2026-27-steering-committee-members-and-officers",
-      "published": "Mon, 07 Sep 2026 12:23:12 +0000",
-      "summary": "K12 SIX, the only information sharing and analysis center (ISAC) dedicated to the U.S. K-12 education sector, is proud to announce its 2026-27 Steering Committee membership and leadership.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "Call for Speakers, Registration Opens for 5th Annual K12 SIX National Cybersecurity Conference",
-      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-5th-annual-k12six-national-cybersecurity-conference",
-      "published": "Mon, 07 Sep 2026 12:15:33 +0000",
-      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 5th Annual K12 SIX National Cybersecurity Conference to be held February 17-19, 2027 in Atlanta, GA.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "National Council of ISACs Welcomes K12 SIX",
-      "url": "https://www.k12six.org/news/national-council-of-isacs-welcomes-k12-six",
-      "published": "Thu, 30 Jul 2026 17:42:50 +0000",
-      "summary": "The National Council of ISACs (NCI) has welcomed the K12 Security Information eXchange (K12 SIX) to its membership, extending critical Infrastructure threat Intelligence to the K-12 education sector.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "Practical K-12 Vendor Risk Management",
-      "url": "https://www.k12six.org/news/practical-k-12-vendor-risk-management",
-      "published": "Thu, 25 Jun 2026 18:10:56 +0000",
-      "summary": "As cyber attacks against the education sector increase—including against education companies directly—district IT leaders are increasingly being tasked with vendor risk management. To assist, K12 SIX is pleased to announce the availability of new, practical guidance about how to implement and operate a vendor risk management program in your school or district.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Updates K-12 Cybersecurity Recommendations for 2026",
-      "url": "https://www.k12six.org/news/k12-six-updates-k-12-cybersecurity-recommendations-for-2024-25-school-year-wpy9b",
-      "published": "Thu, 16 Apr 2026 15:14:45 +0000",
-      "summary": "Developed by K-12 IT practitioners, for K-12 IT practitioners—and aligned to cybersecurity risk management best practices—the K12 SIX Essentials series establishes baseline cybersecurity standards for U.S. school systems and provides guidance and tools to support their implementation.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Announces Expert-Led Webinar Series for 2025 Cybersecurity Awareness Month",
-      "url": "https://www.k12six.org/news/2025ocam",
-      "published": "Tue, 23 Sep 2025 14:02:10 +0000",
-      "summary": "In recognition of Cybersecurity Awareness Month, the K12 Security Information eXchange (K12 SIX) presents a series of weekly webinars designed to help U.S. school districts strengthen their defenses against modern cyber threats.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Comments on Secretary’s Supplemental Priority on Advancing Artificial Intelligence in Education",
-      "url": "https://www.k12six.org/news/k12-six-comments-on-secretarys-supplemental-priority-on-advancing-artificial-intelligence-in-education",
-      "published": "Wed, 03 Sep 2025 15:47:49 +0000",
-      "summary": "K12 SIX submitted comments regarding the U.S. Department of Education's new proposed funding priority entitled “Advancing Artificial Intelligence in Education.” We recommended that the Secretary add a category of allowable projects and proposals designed to enhance cybersecurity with AI, for AI, and from AI.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "Call for Speakers, Registration Opens for 4th Annual National K-12 Cybersecurity Leadership Conference",
-      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-4th-annual-national-k-12-cybersecurity-leadership-conference-5k5a4",
-      "published": "Tue, 02 Sep 2025 18:19:18 +0000",
-      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 4th Annual National K-12 Cybersecurity Leadership Conference to be held February 24-26, 2026 in Albuquerque, NM.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Announces 2025-26 Steering Committee",
-      "url": "https://www.k12six.org/news/k12-six-announces-2025-26-steering-committee",
-      "published": "Tue, 12 Aug 2025 11:30:00 +0000",
-      "summary": "K12 SIX is proud to announce the membership of its inaugural Steering Committee. Its members are drawn from across the U.S. and represent every category of K12 SIX membership: public and private K-12 organizations, school districts ranging in size from 2,200 to over 100,000 students, and regional and state education agencies.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Celebrates Five Years as U.S. K-12 Education Sector’s Cyber Threat Intelligence Community",
-      "url": "https://www.k12six.org/news/k12-six-celebrates-five-years-as-us-k-12-education-sectors-cyber-threat-intelligence-community",
-      "published": "Thu, 12 Jun 2025 12:53:16 +0000",
-      "summary": "Celebrating its fifth anniversary of operations this year, K12 SIX is committed to helping school districts and other K-12 organizations prevent and respond to evolving cyber threats, together.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "Call for Public Input: Essential Cybersecurity Protections for K-12 Schools (2025-26 SY)",
-      "url": "https://www.k12six.org/news/call-for-public-input-essential-cybersecurity-protections-for-schools-hwyc2",
-      "published": "Tue, 06 May 2025 20:41:21 +0000",
-      "summary": "The K12 SIX Technical Working Group is pleased to open a call for public input into the 2025-26 school year update and revision to the K12 SIX Essential Cybersecurity Protections Series. The goal of the series is to communicate the most important defenses that K-12 school systems can implement to dramatically reduce the cybersecurity risks they are facing. Entering its fourth annual update and rev",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Contributes to Verizon 2025 Data Breach Investigations Report",
-      "url": "https://www.k12six.org/news/k12-six-contributes-to-verizon-2025-data-breach-investigations-report",
-      "published": "Mon, 28 Apr 2025 18:17:52 +0000",
-      "summary": "K12 SIX - alongside other Global Resilience Federation communities - is pleased to have contributed to the Verizon 2025 Data Breach Investigations Report (DBIR). The Data Breach Investigations Report (DBIR) focuses on the analysis of anonymized cybersecurity incident data that Verizon collects every year from almost a hundred data contributors. Those data points are normalized using the Vocabulary",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "PowerSchool Cyber Incident FAQ",
-      "url": "https://www.k12six.org/news/powerschool-cyber-incident-faq",
-      "published": "Sun, 12 Jan 2025 19:05:35 +0000",
-      "summary": "On January 7, 2025, the edtech software provider, PowerSchool, announced a cyber incident to its customers across the U.S. Since the company has not posted any information about this incident on its public-facing website, the purpose of this FAQ is to provide some preliminary information about the incident directly to the K-12 community. While members of K12 SIX have benefitted from numerous ad ho",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Updates K-12 Cybersecurity Recommendations for 2024-25 School Year",
-      "url": "https://www.k12six.org/news/k12-six-updates-k-12-cybersecurity-recommendations-for-2024-25-school-year",
-      "published": "Fri, 18 Oct 2024 15:22:16 +0000",
-      "summary": "The K12 SIX Technical Working Group is pleased to release the 2024-25 updates to its popular ‘K12 SIX Essential Cybersecurity Protections’ series of products. Developed by K-12 IT practitioners, for K-12 IT practitioners—and aligned to cybersecurity risk management best practices—the K12 SIX Essentials series establishes baseline cybersecurity standards for U.S. school systems and provides guidanc",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "Secure Our Schools: K12 SIX Aims to Shore Up School Cybersecurity During Cybersecurity Awareness Month",
-      "url": "https://www.k12six.org/news/secure-our-schools-k12-six-aims-to-shore-up-school-cybersecurity-during-cybersecurity-awareness-month",
-      "published": "Mon, 30 Sep 2024 17:52:31 +0000",
-      "summary": "K12 SIX is pleased to announce a series of new resources and events designed to help U.S. school systems better defend their school communities from emerging cybersecurity threats such as ransomware and data breaches. During October 2024—in support of National Cybersecurity Awareness Month—K12 SIX will host a weekly webinar series, release annual updates to its widely relied upon K-12 cybersecurit",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Releases Applicant Guidance for FCC K-12 Cybersecurity Pilot Program Investments",
-      "url": "https://www.k12six.org/news/k12-six-releases-applicant-guidance-for-fcc-k-12-cybersecurity-pilot-program-investments",
-      "published": "Fri, 13 Sep 2024 17:55:03 +0000",
-      "summary": "In an effort to maximize the benefit of the FCC's new Schools and Libraries Cybersecurity Pilot Program, K12 SIX members collaborated to identify and assess a wide array of potentially eligible commercial cybersecurity activities and solutions that may significantly reduce cybersecurity risks commonly facing school systems. The guidance, \"FCC Schools and Libraries Cybersecurity Pilot Program: Advi",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "Call for Speakers, Registration Opens for 3rd Annual National K-12 Cybersecurity Leadership Conference",
-      "url": "https://www.k12six.org/news/call-for-speakers-registration-opens-for-3rd-annual-national-k-12-cybersecurity-leadership-conference",
-      "published": "Mon, 05 Aug 2024 16:51:24 +0000",
-      "summary": "K12 SIX is pleased to announce the availability of the Call for Speakers and Registration for the 3rd Annual National K-12 Cybersecurity Leadership Conference to be held February 24-26, 2025 in San Diego, CA.",
-      "cves": [],
-      "sector": "government"
-    },
-    {
-      "source": "K12 SIX",
-      "title": "K12 SIX Releases Guidance on Mitigating Compromised Accounts",
-      "url": "https://www.k12six.org/news/k12-six-releases-guidance-on-mitigating-compromised-accounts",
-      "published": "Mon, 17 Jun 2024 19:57:12 +0000",
-      "summary": "Previously released as a member-only resource, K12 SIX is pleased to make available to the wider K-12 community new guidance entitled, “Mitigating Compromised K-12 Google Workspace/Microsoft 365 for Education Accounts.” When K-12 user accounts are compromised, it takes more than a password reset to ensure the ongoing security and privacy of your school system’s data and IT systems. Developed by K-",
-      "cves": [],
-      "sector": "government"
     }
   ],
   "sourceCounts": {
@@ -6534,14 +6552,14 @@
     "Industrial Cyber": 9,
     "SecurityWeek ICS/OT": 10,
     "BankInfoSecurity": 20,
-    "Banking Dive": 1,
+    "American Banker": 1,
+    "Banking Dive": 2,
     "MS-ISAC Advisories": 35,
+    "K12 SIX": 20,
     "StateScoop": 4,
     "MSSP Alert": 10,
     "Huntress": 35,
     "Accounting Today": 2
   },
-  "errors": {
-    "K12 SIX": "<urlopen error [Errno 104] Connection reset by peer>"
-  }
+  "errors": {}
 }
