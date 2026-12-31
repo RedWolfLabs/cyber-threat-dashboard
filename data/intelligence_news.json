@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T09:55:15.375035+00:00",
+  "generatedAt": "2026-12-31T12:57:36.942112+00:00",
   "items": [
     {
       "source": "BleepingComputer",
-      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "published": "Thu, 31 Dec 2026 03:15:23 -0500",
       "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
@@ -125,6 +125,14 @@
     },
     {
       "source": "SANS Internet Storm Center",
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "url": "https://isc.sans.edu/diary/rss/33664",
+      "published": "Thu, 31 Dec 2026 12:39:55 GMT",
+      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
       "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
       "url": "https://isc.sans.edu/diary/rss/33662",
       "published": "Wed, 30 Dec 2026 15:45:03 GMT",
@@ -193,14 +201,6 @@
       "url": "https://isc.sans.edu/diary/rss/33646",
       "published": "Tue, 22 Dec 2026 02:00:02 GMT",
       "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
-      "url": "https://isc.sans.edu/diary/rss/33644",
-      "published": "Mon, 21 Dec 2026 12:07:47 GMT",
-      "summary": "&#x5b;This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
       "cves": []
     },
     {
@@ -536,6 +536,14 @@
     },
     {
       "source": "The Hacker News",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "published": "Thu, 31 Dec 2026 17:24:01 +0530",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
       "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "published": "Thu, 31 Dec 2026 14:21:31 +0530",
@@ -819,11 +827,29 @@
       "cves": []
     },
     {
-      "source": "The Hacker News",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "published": "Mon, 28 Dec 2026 09:46:20 +0530",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "source": "SecurityWeek",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "published": "Thu, 31 Dec 2026 10:47:21 +0000",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+      "cves": []
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "published": "Thu, 31 Dec 2026 10:30:44 +0000",
+      "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+      "cves": [
+        "CVE-2026-149566"
+      ]
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "published": "Thu, 31 Dec 2026 10:11:07 +0000",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -880,30 +906,6 @@
       "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
       "published": "Tue, 29 Dec 2026 17:58:28 +0000",
       "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-      "published": "Tue, 29 Dec 2026 13:02:30 +0000",
-      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "published": "Tue, 29 Dec 2026 13:00:19 +0000",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "cves": []
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "published": "Tue, 29 Dec 2026 10:50:00 +0000",
-      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
       "cves": []
     },
     {
@@ -2824,6 +2826,86 @@
       "cves": []
     },
     {
+      "source": "Securelist",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "published": "Mon, 28 Dec 2026 11:00:16 +0000",
+      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "published": "Thu, 24 Dec 2026 08:00:08 +0000",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "published": "Wed, 23 Dec 2026 10:00:34 +0000",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "How I taught a fly to detect vishing emails",
+      "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "published": "Tue, 22 Dec 2026 08:00:17 +0000",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "published": "Mon, 21 Dec 2026 10:00:34 +0000",
+      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "A new Rekoobe variant seen in the wild",
+      "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "published": "Fri, 18 Dec 2026 08:00:20 +0000",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "published": "Thu, 17 Dec 2026 14:28:47 +0000",
+      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+      "url": "https://securelist.com/python-pickle-exploitation/122317/",
+      "published": "Wed, 16 Dec 2026 08:00:30 +0000",
+      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "published": "Tue, 15 Dec 2026 08:48:06 +0000",
+      "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+      "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+      "published": "Mon, 14 Dec 2026 10:00:49 +0000",
+      "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
+      "cves": []
+    },
+    {
       "source": "ESET WeLiveSecurity",
       "title": "What is a data breach? Costs, causes and how to respond",
       "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
@@ -3983,6 +4065,14 @@
     },
     {
       "source": "The Record",
+      "title": "European banks shut off online services as cyberattacks surge",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
       "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
       "published": "Wed, 30 Dec 2026 22:00:00 GMT",
@@ -4014,11 +4104,11 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "Slovakia confirms cyberattack on government systems",
-      "url": "https://therecord.media/slovakia-cyberattack-government-office",
-      "published": "Wed, 30 Dec 2026 13:15:00 GMT",
-      "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+      "source": "CyberScoop",
+      "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+      "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
+      "published": "Thu, 31 Dec 2026 11:00:00 +0000",
+      "summary": "AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era The post The velocity gap: AI’s cybersecurity risk is hiding in plain sight appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4094,19 +4184,27 @@
       "cves": []
     },
     {
-      "source": "CyberScoop",
-      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
-      "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
-      "published": "Thu, 24 Dec 2026 14:56:44 +0000",
-      "summary": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
-      "cves": []
-    },
-    {
       "source": "Cybersecurity Dive",
       "title": "Orlando Health reports cyber incident disrupting phones, IT systems",
       "url": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/",
       "published": "Wed, 23 Dec 2026 11:00:00 -0500",
-      "summary": "Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
+      "summary": "The health system, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Congress tees up cybersecurity help for water utilities in 2 major bills",
+      "url": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/",
+      "published": "Wed, 23 Dec 2026 10:47:00 -0500",
+      "summary": "Lawmakers authorized aid that experts say is long overdue &mdash;&nbsp;but the programs still need funding.",
+      "cves": []
+    },
+    {
+      "source": "Cybersecurity Dive",
+      "title": "Erie Insurance discloses operations disruption, data theft from cyberattack",
+      "url": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/",
+      "published": "Wed, 23 Dec 2026 09:44:00 -0500",
+      "summary": "The incident is the latest in a series of recent attacks hitting insurance and financial services firms.&nbsp;",
       "cves": []
     },
     {
@@ -4163,22 +4261,6 @@
       "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
       "published": "Fri, 18 Dec 2026 10:57:32 -0500",
       "summary": "Regulators are working with the intelligence community and sharing information with banks to bolster cyber resilience plans.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "US government agencies fail to prevent hackers from impersonating them",
-      "url": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
-      "published": "Fri, 18 Dec 2026 09:00:00 -0500",
-      "summary": "Many agencies, including some with national-security roles, aren&rsquo;t consistently using a simple technology that blocks email-spoofing attacks, according to Sen. Ron Wyden.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "Hackers breach DOJ emergency alert system with NemesIIS exploit",
-      "url": "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
-      "published": "Thu, 17 Dec 2026 11:44:00 -0500",
-      "summary": "The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.",
       "cves": []
     },
     {
@@ -6422,86 +6504,6 @@
       "summary": "Business email compromise presents a significant and often underestimated threat to accounting firms.",
       "cves": [],
       "sector": "professional"
-    },
-    {
-      "source": "Securelist",
-      "title": "What happens after infection? A look at common C2 communication methods",
-      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
-      "published": "Mon, 28 Dec 2026 11:00:16 +0000",
-      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
-      "published": "Thu, 24 Dec 2026 08:00:08 +0000",
-      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
-      "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
-      "published": "Wed, 23 Dec 2026 10:00:34 +0000",
-      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "How I taught a fly to detect vishing emails",
-      "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
-      "published": "Tue, 22 Dec 2026 08:00:17 +0000",
-      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
-      "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
-      "published": "Mon, 21 Dec 2026 10:00:34 +0000",
-      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "A new Rekoobe variant seen in the wild",
-      "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
-      "published": "Fri, 18 Dec 2026 08:00:20 +0000",
-      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Threat landscape for industrial automation systems. Q3 2026",
-      "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
-      "published": "Thu, 17 Dec 2026 14:28:47 +0000",
-      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "published": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-      "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
-      "published": "Tue, 15 Dec 2026 08:48:06 +0000",
-      "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
-      "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
-      "published": "Mon, 14 Dec 2026 10:00:49 +0000",
-      "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
-      "cves": []
     }
   ],
   "sourceCounts": {
@@ -6522,6 +6524,7 @@
     "Zero Day Initiative": 35,
     "Cisco Talos": 15,
     "Palo Alto Unit 42": 15,
+    "Securelist": 10,
     "ESET WeLiveSecurity": 35,
     "Cofense": 12,
     "FBI IC3": 5,
@@ -6551,7 +6554,5 @@
     "Huntress": 35,
     "Accounting Today": 2
   },
-  "errors": {
-    "Securelist": "<urlopen error timed out>"
-  }
+  "errors": {}
 }
