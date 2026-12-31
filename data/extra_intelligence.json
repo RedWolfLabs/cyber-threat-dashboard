@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:43:46.724415+00:00",
+ "generatedAt": "2026-12-31T07:53:07.664194+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 114,
-  "vulncheck_kev": 472,
+  "vulncheck_kev": 477,
   "breaches": 20,
   "sec_incidents": 3
  },
@@ -81,8 +81,8 @@
     "last": "2026-12-18"
    },
    "everest": {
-    "posts": 28,
-    "last": "2026-12-26"
+    "posts": 30,
+    "last": "2026-12-31"
    },
    "redwire": {
     "posts": 27,
@@ -93,8 +93,8 @@
     "last": "2026-12-25"
    },
    "wasp": {
-    "posts": 24,
-    "last": "2026-12-30"
+    "posts": 25,
+    "last": "2026-12-31"
    },
    "emperador": {
     "posts": 23,
@@ -136,10 +136,6 @@
     "posts": 15,
     "last": "2026-12-13"
    },
-   "inception": {
-    "posts": 14,
-    "last": "2026-12-13"
-   },
    "whitearmor": {
     "posts": 14,
     "last": "2026-12-28"
@@ -164,6 +160,10 @@
     "posts": 13,
     "last": "2026-12-26"
    },
+   "inception": {
+    "posts": 13,
+    "last": "2026-12-13"
+   },
    "shard": {
     "posts": 13,
     "last": "2026-12-15"
@@ -171,10 +171,6 @@
    "x corp": {
     "posts": 13,
     "last": "2026-12-25"
-   },
-   "aoqin leaks": {
-    "posts": 12,
-    "last": "2026-12-22"
    },
    "dark project": {
     "posts": 12,
@@ -200,10 +196,6 @@
     "posts": 12,
     "last": "2026-12-18"
    },
-   "hyflock": {
-    "posts": 11,
-    "last": "2026-12-28"
-   },
    "wallstreet": {
     "posts": 11,
     "last": "2026-12-21"
@@ -216,9 +208,17 @@
     "posts": 11,
     "last": "2026-12-07"
    },
+   "aoqin leaks": {
+    "posts": 11,
+    "last": "2026-12-22"
+   },
    "eclipse": {
     "posts": 11,
     "last": "2026-12-24"
+   },
+   "hyflock": {
+    "posts": 10,
+    "last": "2026-12-28"
    },
    "takahashi": {
     "posts": 10,
@@ -240,10 +240,6 @@
     "posts": 10,
     "last": "2026-12-30"
    },
-   "space bears": {
-    "posts": 9,
-    "last": "2026-12-22"
-   },
    "kotik": {
     "posts": 9,
     "last": "2026-12-12"
@@ -259,6 +255,10 @@
    "global secret group": {
     "posts": 8,
     "last": "2026-12-23"
+   },
+   "space bears": {
+    "posts": 8,
+    "last": "2026-12-22"
    },
    "iah647": {
     "posts": 8,
@@ -380,6 +380,10 @@
     "posts": 3,
     "last": "2026-12-30"
    },
+   "nullset": {
+    "posts": 3,
+    "last": "2026-12-31"
+   },
    "byod": {
     "posts": 2,
     "last": "2026-12-03"
@@ -395,6 +399,10 @@
    "leaknet": {
     "posts": 2,
     "last": "2026-12-22"
+   },
+   "sub-rosa": {
+    "posts": 2,
+    "last": "2026-12-31"
    },
    "run some wares": {
     "posts": 2,
@@ -428,10 +436,6 @@
     "posts": 2,
     "last": "2026-12-30"
    },
-   "nullset": {
-    "posts": 2,
-    "last": "2026-12-30"
-   },
    "clop": {
     "posts": 1,
     "last": "2026-12-02"
@@ -447,10 +451,6 @@
    "onslaught": {
     "posts": 1,
     "last": "2026-12-12"
-   },
-   "sub-rosa": {
-    "posts": 1,
-    "last": "2026-12-15"
    },
    "termite": {
     "posts": 1,
@@ -487,6 +487,51 @@
   }
  },
  "vulncheck_kev": [
+  {
+   "c": "CVE-2026-149411",
+   "v": "wwbn",
+   "p": "avideo",
+   "n": "wwbn avideo Improper Authentication",
+   "a": "2026-12-31",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145051",
+   "v": "wwbn",
+   "p": "avideo",
+   "n": "wwbn avideo Improper Authentication",
+   "a": "2026-12-31",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-150654",
+   "v": "wwbn",
+   "p": "avideo",
+   "n": "wwbn avideo Missing Authorization",
+   "a": "2026-12-31",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145028",
+   "v": "wwbn",
+   "p": "avideo",
+   "n": "wwbn avideo Missing Authorization",
+   "a": "2026-12-31",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-126805",
+   "v": "wwbn",
+   "p": "avideo",
+   "n": "wwbn avideo Incorrect Authorization",
+   "a": "2026-12-31",
+   "r": 1,
+   "cisa": ""
+  },
   {
    "c": "CVE-2026-140350",
    "v": "wwbn",
@@ -2963,19 +3008,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147683",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Exposure of Sensitive Information to an Unauthorized Actor",
+   "c": "CVE-2026-140098",
+   "v": "vitejs",
+   "p": "Vite",
+   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
    "a": "2026-12-11",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-140098",
-   "v": "vitejs",
-   "p": "Vite",
-   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "c": "CVE-2026-147683",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Exposure of Sensitive Information to an Unauthorized Actor",
    "a": "2026-12-11",
    "r": 1,
    "cisa": ""
@@ -3233,15 +3278,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145672",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM External Control of File Name or Path",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-147684",
    "v": "LiteLLM",
    "p": "LiteLLM",
@@ -3264,6 +3300,15 @@
    "v": "linuxfoundation",
    "p": "dragonfly",
    "n": "linuxfoundation dragonfly Use of Hard-coded Cryptographic Key",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145672",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM External Control of File Name or Path",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -3296,15 +3341,6 @@
    "cisa": "2026-12-10"
   },
   {
-   "c": "CVE-2025-55752",
-   "v": "Apache",
-   "p": "Tomcat",
-   "n": "Apache Tomcat Relative Path Traversal",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2020-9402",
    "v": "djangoproject",
    "p": "django",
@@ -3318,6 +3354,15 @@
    "v": "Western Digital",
    "p": "My Cloud OS 3",
    "n": "Western Digital my_cloud_os_5 Improper Neutralization of Special Elements used in an OS Command",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2025-55752",
+   "v": "Apache",
+   "p": "Tomcat",
+   "n": "Apache Tomcat Relative Path Traversal",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -3557,15 +3602,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-48023",
-   "v": "anyscale",
-   "p": "ray",
-   "n": "anyscale ray Server-Side Request Forgery",
-   "a": "2026-12-07",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-108917",
    "v": "Edimax",
    "p": "br-6208ac_firmware",
@@ -3588,6 +3624,15 @@
    "v": "Systancia",
    "p": "CyberElements Gate, CyberElements Cleanroom",
    "n": "systancia cyberelements_cleanroom Execution with Unnecessary Privileges",
+   "a": "2026-12-07",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2023-48023",
+   "v": "anyscale",
+   "p": "ray",
+   "n": "anyscale ray Server-Side Request Forgery",
    "a": "2026-12-07",
    "r": 1,
    "cisa": ""
@@ -3620,19 +3665,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-122051",
-   "v": "Edimax",
-   "p": "br-6208ac_firmware",
-   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "c": "CVE-2026-145722",
+   "v": "Systancia",
+   "p": "CyberElements Gate, CyberElements Cleanroom",
+   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
    "a": "2026-12-07",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145722",
-   "v": "Systancia",
-   "p": "CyberElements Gate, CyberElements Cleanroom",
-   "n": "systancia cyberelements_cleanroom Inclusion of Functionality from Untrusted Control Sphere",
+   "c": "CVE-2026-122051",
+   "v": "Edimax",
+   "p": "br-6208ac_firmware",
+   "n": "Edimax br-6208ac_firmware Improper Neutralization of Special Elements in Output Used by a Downstream Component",
    "a": "2026-12-07",
    "r": 1,
    "cisa": ""
@@ -3917,19 +3962,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2025-68155",
-   "v": "vitejs",
-   "p": "vite-plugin-react",
-   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-120707",
+   "v": "GeoServer",
+   "p": "GeoServer GeoFence extension",
+   "n": "GeoServer GeoFence Source IP Rules Bypass via X-Forwarded-For Vulnerability",
    "a": "2026-12-03",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-120707",
-   "v": "GeoServer",
-   "p": "GeoServer GeoFence extension",
-   "n": "GeoServer GeoFence Source IP Rules Bypass via X-Forwarded-For Vulnerability",
+   "c": "CVE-2025-68155",
+   "v": "vitejs",
+   "p": "vite-plugin-react",
+   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-12-03",
    "r": 1,
    "cisa": ""
@@ -4241,15 +4286,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-133637",
-   "v": "Apache",
-   "p": "Struts",
-   "n": "Apache Struts Improper Neutralization of Special Elements used in an Expression Language Statement",
-   "a": "2026-12-01",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2023-47422",
    "v": "Tenda",
    "p": "tx9_firmware",
@@ -4290,6 +4326,15 @@
    "v": "vitejs",
    "p": "Vite",
    "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "a": "2026-12-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-133637",
+   "v": "Apache",
+   "p": "Struts",
+   "n": "Apache Struts Improper Neutralization of Special Elements used in an Expression Language Statement",
    "a": "2026-12-01",
    "r": 1,
    "cisa": ""
