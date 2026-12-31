@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:56:25.296233+00:00",
+  "generatedAt": "2026-12-31T07:14:02.553753+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -1678,6 +1678,30 @@
     },
     {
       "source": "Help Net Security",
+      "title": "Chicane: Open-source deception proxy for AI attackers",
+      "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+      "published": "Thu, 31 Dec 2026 06:00:49 +0000",
+      "summary": "Manifold Security&#8217;s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it changes headers or tools and moves to another endpoint. Chicane answers with a 2",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "The identity security blind spots attackers are counting on",
+      "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+      "published": "Thu, 31 Dec 2026 05:30:46 +0000",
+      "summary": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams are struggling, and what attackers are taking advantage of. Here’s a look at some of the findings that",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
+      "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+      "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+      "published": "Thu, 31 Dec 2026 05:00:21 +0000",
+      "summary": "Ask a room full of IT leaders if they could handle an AI system going off the rails, and nearly every hand goes up. Ask who has a plan for it, and most of those hands come back down. That&#8217;s roughly what happened when HPE surveyed 2,450 of them: 93% were confident they could catch a misbehaving AI and recover, but just 38% have incident-response procedures in place. That was easier to live wi",
+      "cves": []
+    },
+    {
+      "source": "Help Net Security",
       "title": "Companies gave AI agents power they’re struggling to take back",
       "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
       "published": "Wed, 30 Dec 2026 06:30:40 +0000",
@@ -1730,30 +1754,6 @@
       "url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
       "published": "Tue, 29 Dec 2026 06:00:41 +0000",
       "summary": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first security check, enabling notifications, and checking an email address for data exposure. My security he",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Automation overtakes humans in responding to high-impact security incidents",
-      "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
-      "published": "Tue, 29 Dec 2026 05:30:17 +0000",
-      "summary": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from holding primary decision authority at nearly three quarters of organizations to 47%, respondents said. Another 10% let sys",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
-      "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
-      "published": "Tue, 29 Dec 2026 05:00:33 +0000",
-      "summary": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field&#8217;s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware. The records at stake cover victims, witnesses and suspects. An outside attacker has to break ",
-      "cves": []
-    },
-    {
-      "source": "Help Net Security",
-      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
-      "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
-      "published": "Mon, 28 Dec 2026 06:30:17 +0000",
-      "summary": "Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an account&#8217;s IAM policies, ranks each risky grant by severity, and pairs every finding with the least-privilege change that would remove it. A role or user allowed to edit IAM policies can often grant itse",
       "cves": []
     },
     {
@@ -3280,46 +3280,6 @@
       "cves": []
     },
     {
-      "source": "FBI IC3",
-      "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261217",
-      "published": "Thu, 17 Dec 2026 17:00:00 -05:00",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "FBI IC3",
-      "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
-      "published": "Sat, 05 Dec 2026 09:00:00 -05:00",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "FBI IC3",
-      "title": "Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261201",
-      "published": "Tue, 01 Dec 2026 10:00:00 -05:00",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "FBI IC3",
-      "title": "Suspicious Letters Containing White Powder Mailed to State and Local Election Officials, Media Organizations, and Public and Private Polling Companies",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261023-2",
-      "published": "Fri, 23 Oct 2026 14:00:00 -04:00",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "FBI IC3",
-      "title": "Critical Vulnerability Alert: PHP Core",
-      "url": "https://www.ic3.gov/PSA/2026/PSA261023",
-      "published": "Fri, 23 Oct 2026 13:30:00 -04:00",
-      "summary": "",
-      "cves": []
-    },
-    {
       "source": "UK NCSC",
       "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
       "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
@@ -4567,16 +4527,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-      "published": "2026-12-23T00:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-111497"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: CRITICAL)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "published": "2026-12-23T00:00:00.000Z",
@@ -4584,6 +4534,16 @@
       "cves": [
         "CVE-2026-109618",
         "CVE-2026-109619"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-111497"
       ]
     },
     {
@@ -4628,22 +4588,22 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-      "published": "2026-12-14T04:45:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0342"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
       "published": "2026-12-14T04:45:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0343"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "published": "2026-12-14T04:45:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0342"
       ]
     },
     {
@@ -4658,16 +4618,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0334"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
       "published": "2026-12-09T22:20:00.000Z",
@@ -4678,11 +4628,23 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
-      "cves": []
+      "cves": [
+        "CVE-2026-0334"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0336"
+      ]
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4696,13 +4658,11 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
-      "cves": [
-        "CVE-2026-0336"
-      ]
+      "cves": []
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4783,22 +4743,22 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0328"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
       "published": "2026-11-11T17:00:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0329"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0328"
       ]
     },
     {
@@ -6511,6 +6471,46 @@
       "summary": "Business email compromise presents a significant and often underestimated threat to accounting firms.",
       "cves": [],
       "sector": "professional"
+    },
+    {
+      "source": "FBI IC3",
+      "title": "North Korean TraderTraitor Operated Fictitious Company \"CITA Lab\" to Target Blockchain and Cryptocurrency Company DevOps Employees",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261217",
+      "published": "Thu, 17 Dec 2026 17:00:00 -05:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "published": "Sat, 05 Dec 2026 09:00:00 -05:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261201",
+      "published": "Tue, 01 Dec 2026 10:00:00 -05:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "Suspicious Letters Containing White Powder Mailed to State and Local Election Officials, Media Organizations, and Public and Private Polling Companies",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261023-2",
+      "published": "Fri, 23 Oct 2026 14:00:00 -04:00",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "FBI IC3",
+      "title": "Critical Vulnerability Alert: PHP Core",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261023",
+      "published": "Fri, 23 Oct 2026 13:30:00 -04:00",
+      "summary": "",
+      "cves": []
     }
   ],
   "sourceCounts": {
@@ -6534,7 +6534,6 @@
     "Securelist": 10,
     "ESET WeLiveSecurity": 35,
     "Cofense": 12,
-    "FBI IC3": 5,
     "UK NCSC": 20,
     "Canadian Centre for Cyber Security": 35,
     "Australian Cyber Security Centre": 10,
@@ -6561,5 +6560,7 @@
     "Huntress": 35,
     "Accounting Today": 2
   },
-  "errors": {}
+  "errors": {
+    "FBI IC3": "HTTP Error 403: Forbidden"
+  }
 }
