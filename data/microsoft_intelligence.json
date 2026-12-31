@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-30T22:04:41.501860+00:00",
+  "generatedAt": "2026-12-31T01:28:53.312474+00:00",
   "items": [
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+      "published": "Wed, 30 Dec 2026 08:00:00 -0800",
+      "summary": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-142746"
+      ]
+    },
+    {
+      "source": "Microsoft Security Response Center",
+      "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+      "published": "Wed, 30 Dec 2026 08:00:00 -0800",
+      "summary": "Added FAQ information. This is an informational change only.",
+      "cves": [
+        "CVE-2026-145337"
+      ]
+    },
     {
       "source": "Microsoft Security Response Center",
       "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
@@ -679,26 +699,6 @@
       "summary": "Updated an acknowledgement. This is an informational change only.",
       "cves": [
         "CVE-2026-69591"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-69625 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69625",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-69625"
-      ]
-    },
-    {
-      "source": "Microsoft Security Response Center",
-      "title": "CVE-2026-69618 Windows SMB Client Information Disclosure Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69618",
-      "published": "Mon, 28 Dec 2026 08:00:00 -0800",
-      "summary": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-69618"
       ]
     },
     {
