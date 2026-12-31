@@ -1,6 +1,22 @@
 {
-  "generatedAt": "2026-12-31T12:57:36.942112+00:00",
+  "generatedAt": "2026-12-31T15:52:48.173594+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "published": "Thu, 31 Dec 2026 10:49:47 -0500",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "cves": []
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
@@ -105,22 +121,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "published": "Tue, 29 Dec 2026 10:00:16 -0500",
       "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "published": "Tue, 29 Dec 2026 09:43:10 -0500",
-      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "published": "Tue, 29 Dec 2026 07:28:42 -0500",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
       "cves": []
     },
     {
@@ -910,6 +910,22 @@
     },
     {
       "source": "Dark Reading",
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "published": "Thu, 31 Dec 2026 14:30:54 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "published": "Thu, 31 Dec 2026 14:00:00 GMT",
+      "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "cves": []
+    },
+    {
+      "source": "Dark Reading",
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
       "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
       "published": "Wed, 30 Dec 2026 14:00:00 GMT",
@@ -1170,22 +1186,6 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
       "published": "Thu, 17 Dec 2026 06:00:00 GMT",
       "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "published": "Wed, 16 Dec 2026 22:23:17 GMT",
-      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-      "cves": []
-    },
-    {
-      "source": "Dark Reading",
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "published": "Wed, 16 Dec 2026 20:38:20 GMT",
-      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
       "cves": []
     },
     {
@@ -2703,6 +2703,14 @@
     },
     {
       "source": "Palo Alto Unit 42",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "published": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Unit 42",
       "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
       "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
       "published": "Wed, 30 Dec 2026 21:00:43 +0000",
@@ -2815,14 +2823,6 @@
       "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
       "published": "Wed, 02 Dec 2026 23:00:38 +0000",
       "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
-      "cves": []
-    },
-    {
-      "source": "Palo Alto Unit 42",
-      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
-      "published": "Wed, 02 Dec 2026 15:00:42 +0000",
-      "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands. The post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42 .",
       "cves": []
     },
     {
@@ -4065,6 +4065,30 @@
     },
     {
       "source": "The Record",
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "published": "Thu, 31 Dec 2026 14:37:00 GMT",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "url": "https://therecord.media/france-cyberattacks-website-offline",
+      "published": "Thu, 31 Dec 2026 14:15:00 GMT",
+      "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "url": "https://therecord.media/spain-football-rfef-cyberattack",
+      "published": "Thu, 31 Dec 2026 13:15:00 GMT",
+      "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+      "cves": []
+    },
+    {
+      "source": "The Record",
       "title": "European banks shut off online services as cyberattacks surge",
       "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
@@ -4080,27 +4104,11 @@
       "cves": []
     },
     {
-      "source": "The Record",
-      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-      "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-      "published": "Wed, 30 Dec 2026 20:52:00 GMT",
-      "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "Rhode Island cancels New Year court dates after cyberattack",
-      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-      "published": "Wed, 30 Dec 2026 19:55:00 GMT",
-      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
-      "cves": []
-    },
-    {
-      "source": "The Record",
-      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-      "published": "Wed, 30 Dec 2026 18:30:00 GMT",
-      "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+      "source": "CyberScoop",
+      "title": "How to decide what to patch in a same-day exploitation era",
+      "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/",
+      "published": "Thu, 31 Dec 2026 14:00:00 +0000",
+      "summary": "Attackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks. Finding the next one starts with knowing what an attacker could reach. The post How to decide what to patch in a same-day exploitation era appeared first on CyberScoop .",
       "cves": []
     },
     {
@@ -4176,11 +4184,11 @@
       "cves": []
     },
     {
-      "source": "CyberScoop",
-      "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
-      "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
-      "published": "Thu, 24 Dec 2026 17:36:29 +0000",
-      "summary": "The long-awaited document was signed off by Secretary of Defense Pete Hegseth. The post Pentagon unveils new cyber strategy that highlights AI threats and opportunities appeared first on CyberScoop .",
+      "source": "Cybersecurity Dive",
+      "title": "US authorities urge abandonment of older encryption algorithms that AI can crack",
+      "url": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/",
+      "published": "Thu, 31 Dec 2026 08:27:00 -0500",
+      "summary": "The vulnerable algorithms are no longer widely used, but officials are concerned about lingering use in critical infrastructure.",
       "cves": []
     },
     {
@@ -4253,14 +4261,6 @@
       "url": "https://www.cybersecuritydive.com/news/attackers-exploit-sap-netweaver-vulnerability-weeks-disclosure/886305/",
       "published": "Fri, 18 Dec 2026 11:04:20 -0500",
       "summary": "Researchers warn that exploitation can trigger a full system compromise and spread the&nbsp;impact to other connected systems.",
-      "cves": []
-    },
-    {
-      "source": "Cybersecurity Dive",
-      "title": "AI-enabled attacks top of mind for the Fed: Bowman",
-      "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
-      "published": "Fri, 18 Dec 2026 10:57:32 -0500",
-      "summary": "Regulators are working with the intelligence community and sharing information with banks to bolster cyber resilience plans.",
       "cves": []
     },
     {
@@ -4569,6 +4569,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-111497"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: CRITICAL)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "published": "2026-12-23T00:00:00.000Z",
@@ -4580,12 +4590,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-      "published": "2026-12-23T00:00:00.000Z",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-111497"
+        "CVE-2026-0340"
       ]
     },
     {
@@ -4596,16 +4606,6 @@
       "summary": "",
       "cves": [
         "CVE-2026-0332"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-      "published": "2026-12-19T00:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0340"
       ]
     },
     {
@@ -4650,6 +4650,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0334"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
       "published": "2026-12-09T22:20:00.000Z",
@@ -4660,22 +4670,20 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0335"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0334"
       ]
     },
     {
@@ -4697,14 +4705,6 @@
       "cves": [
         "CVE-2026-0341"
       ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": []
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4765,6 +4765,26 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0328"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0329"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
       "published": "2026-11-11T17:00:00.000Z",
@@ -4781,26 +4801,6 @@
       "summary": "",
       "cves": [
         "CVE-2026-0325"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0329"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0328"
       ]
     },
     {
@@ -5065,6 +5065,24 @@
     },
     {
       "source": "HIPAA Journal",
+      "title": "MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit",
+      "url": "https://www.hipaajournal.com/mcbs-data-breach-settlement/",
+      "published": "Thu, 31 Dec 2026 14:00:11 +0000",
+      "summary": "MCBS, LLC, has settled class action litigation stemming from a September 2025 data breach that affected 1,261,464 patients of its [&#8230;] The post MCBS Agrees to Pay $2.3 Million to Settle Data Breach Lawsuit appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
+      "title": "Baylor Scott & White Health Data Breach May Affect Almost 8.78M Individuals",
+      "url": "https://www.hipaajournal.com/baylor-scott-white-health-data-breach/",
+      "published": "Thu, 31 Dec 2026 13:12:52 +0000",
+      "summary": "Baylor Scott &#38; White Health, the largest nonprofit health system in Texas, has notified the Texas attorney general about a [&#8230;] The post Baylor Scott &#038; White Health Data Breach May Affect Almost 8.78M Individuals appeared first on The HIPAA Journal .",
+      "cves": [],
+      "sector": "healthcare"
+    },
+    {
+      "source": "HIPAA Journal",
       "title": "Senior Care Facilities Experience Disruption Due to Outages at Three EHR Vendors",
       "url": "https://www.hipaajournal.com/senior-care-facilities-experience-disruption-due-to-outages-at-three-ehr-vendors/",
       "published": "Wed, 30 Dec 2026 15:46:25 +0000",
@@ -5132,24 +5150,6 @@
       "url": "https://www.hipaajournal.com/healthcare-data-breach-statistics/",
       "published": "Mon, 28 Dec 2026 07:30:48 +0000",
       "summary": "The HIPAA Journal has compiled healthcare data breach statistics from October 2009, when the Department of Health and Human Services [&#8230;] The post Healthcare Data Breach Statistics &#8211; Updated for 2026 appeared first on The HIPAA Journal .",
-      "cves": [],
-      "sector": "healthcare"
-    },
-    {
-      "source": "HIPAA Journal",
-      "title": "Abyde Software Review",
-      "url": "https://www.hipaajournal.com/abyde-software-review/",
-      "published": "Wed, 23 Dec 2026 12:31:42 +0000",
-      "summary": "This hands-on review looks at what Abydes software includes, how it works, what it costs, the positives, and where it [&#8230;] The post Abyde Software Review appeared first on The HIPAA Journal .",
-      "cves": [],
-      "sector": "healthcare"
-    },
-    {
-      "source": "HIPAA Journal",
-      "title": "Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals",
-      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/",
-      "published": "Wed, 23 Dec 2026 11:00:21 +0000",
-      "summary": "Orlando Health has experienced a cyber incident that has affected its electronic systems and phone lines. Data breaches have been [&#8230;] The post Orlando Health Discloses Cyber Incident Affecting Florida and Alabama Hospitals appeared first on The HIPAA Journal .",
       "cves": [],
       "sector": "healthcare"
     },
@@ -5353,6 +5353,15 @@
     },
     {
       "source": "BankInfoSecurity",
+      "title": "Cryptohack Roundup: North Korea's Estimated $7B Annual Haul",
+      "url": "https://www.bankinfosecurity.com/cryptohack-roundup-north-koreas-estimated-7b-annual-haul-a-33855",
+      "published": "",
+      "summary": "Also: Coinbase Hack Tied to Deposit Verification, Bittensor Upgrade Ends in Theft This week, North Korea's illicit 2026 cryptocurrency haul pegged at $6.95 billion, Coinbase reveals hack attack details, and three other platforms get hit. Lido takes precautions, wallets face threats, Save and Initia wind down, Aave tackles debt, China flags malware and India pursues fraud cases.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
       "title": "Inside the Rise of Chaotic AI Autonomous Hacking",
       "url": "https://www.bankinfosecurity.com/inside-rise-chaotic-ai-autonomous-hacking-a-33851",
       "published": "",
@@ -5375,15 +5384,6 @@
       "url": "https://www.bankinfosecurity.com/ot-security-faces-ai-speed-safety-dilemma-a-33842",
       "published": "",
       "summary": "Nozomi Networks CEO Andrea Carcano on Trusting AI to Make Defensive Decisions Industrial plants depend on components that must operate around the clock. Nozomi Networks CEO Andrea Carcano explains why AI-powered cyberattacks demand faster defensive decisions and why false positives can have serious consequences when automated responses go wrong.",
-      "cves": [],
-      "sector": "finance"
-    },
-    {
-      "source": "BankInfoSecurity",
-      "title": "Google Blocks Attempt to Steal Gemini AI Model Code",
-      "url": "https://www.bankinfosecurity.com/google-blocks-attempt-to-steal-gemini-ai-model-code-a-33840",
-      "published": "",
-      "summary": "Attacker Breached Testing Environment for Gemini 4 Hydrogen, Gemini 4 Carbon Models Google said in a blog post that its security team detected an attacker exploiting a vulnerability tied to an employee credential to access a standalone testing environment. The hacker attempted to steal the code of two Google artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
       "cves": [],
       "sector": "finance"
     },
@@ -5515,19 +5515,19 @@
     },
     {
       "source": "BankInfoSecurity",
-      "title": "Who Decides What Science an AI Will Refuse?",
-      "url": "https://www.bankinfosecurity.com/blogs/who-decides-what-science-ai-will-refuse-p-4289",
+      "title": "Why Yesterday's 'Safe Choice' Is Tomorrow's Enterprise Risk",
+      "url": "https://www.bankinfosecurity.com/blogs/yesterdays-safe-choice-tomorrows-enterprise-risk-p-4293",
       "published": "",
-      "summary": "Why Private Restrictions on Legitimate Research Need Public Accountability As AI models become scientific research tools, restrictions imposed by private technology companies raise questions about scientific freedom and accountability. Researchers need transparent rules, independent oversight and a way to challenge restrictions on legitimate research.",
+      "summary": "Quantum, AI, Hybrid Connectivity and Space Demand a New Boardroom Playbook Technology cycles that once spanned five to seven years now fit into a single budget cycle. With quantum security, autonomous AI, hybrid connectivity and space infrastructure all competing for boardroom attention, static architectures will fail first. Organizations must build for change.",
       "cves": [],
       "sector": "finance"
     },
     {
       "source": "BankInfoSecurity",
-      "title": "2026 Cybersecurity: AI Agents and Hard Deadlines Ahead",
-      "url": "https://www.bankinfosecurity.com/blogs/2026-cybersecurity-ai-agents-hard-deadlines-ahead-p-4286",
+      "title": "Who Decides What Science an AI Will Refuse?",
+      "url": "https://www.bankinfosecurity.com/blogs/who-decides-what-science-ai-will-refuse-p-4289",
       "published": "",
-      "summary": "AI Reshapes Cyber Risk as Post-Quantum Deadlines Loom The 2026 cybersecurity landscape was reshaped by autonomous AI agents, expanding attack capabilities and renewed urgency of post-quantum cryptography. As 2027 brings in cryptographic deadlines, enterprises must strengthen AI governance, secure machine identities and automate certificate management.",
+      "summary": "Why Private Restrictions on Legitimate Research Need Public Accountability As AI models become scientific research tools, restrictions imposed by private technology companies raise questions about scientific freedom and accountability. Researchers need transparent rules, independent oversight and a way to challenge restrictions on legitimate research.",
       "cves": [],
       "sector": "finance"
     },
