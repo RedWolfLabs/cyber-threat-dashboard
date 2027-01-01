@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T01:50:34.587475+00:00",
+ "generatedAt": "2027-01-01T07:53:38.673312+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -28,16 +28,16 @@
  "ransomware": {
   "days": 30,
   "groups": {
-   "n0n": {
-    "posts": 307,
-    "last": "2026-12-30"
-   },
    "bavacai": {
     "posts": 295,
     "last": "2026-12-28"
    },
+   "n0n": {
+    "posts": 284,
+    "last": "2026-12-30"
+   },
    "the gentlemen": {
-    "posts": 199,
+    "posts": 178,
     "last": "2026-12-28"
    },
    "2027 dataleaks": {
@@ -80,10 +80,6 @@
     "posts": 29,
     "last": "2026-12-28"
    },
-   "vortex": {
-    "posts": 27,
-    "last": "2026-12-31"
-   },
    "redwire": {
     "posts": 27,
     "last": "2026-12-28"
@@ -103,6 +99,10 @@
    "lockbit5": {
     "posts": 22,
     "last": "2026-12-30"
+   },
+   "vortex": {
+    "posts": 19,
+    "last": "2026-12-31"
    },
    "ven0m": {
     "posts": 19,
@@ -172,10 +172,6 @@
     "posts": 13,
     "last": "2026-12-25"
    },
-   "dark project": {
-    "posts": 12,
-    "last": "2026-12-29"
-   },
    "ransomhouse": {
     "posts": 12,
     "last": "2026-12-23"
@@ -196,14 +192,6 @@
     "posts": 12,
     "last": "2026-12-18"
    },
-   "falcon": {
-    "posts": 11,
-    "last": "2026-12-29"
-   },
-   "lamashtu": {
-    "posts": 11,
-    "last": "2026-12-07"
-   },
    "aoqin leaks": {
     "posts": 11,
     "last": "2026-12-22"
@@ -216,6 +204,10 @@
     "posts": 11,
     "last": "2026-12-26"
    },
+   "dark project": {
+    "posts": 11,
+    "last": "2026-12-29"
+   },
    "takahashi": {
     "posts": 10,
     "last": "2026-12-26"
@@ -227,6 +219,10 @@
    "h4x0r laab": {
     "posts": 10,
     "last": "2026-12-10"
+   },
+   "falcon": {
+    "posts": 10,
+    "last": "2026-12-29"
    },
    "gunra": {
     "posts": 10,
@@ -260,6 +256,10 @@
     "posts": 9,
     "last": "2026-12-26"
    },
+   "lamashtu": {
+    "posts": 8,
+    "last": "2026-12-07"
+   },
    "global secret group": {
     "posts": 8,
     "last": "2026-12-23"
@@ -271,6 +271,10 @@
    "space bears": {
     "posts": 8,
     "last": "2026-12-22"
+   },
+   "anubis": {
+    "posts": 8,
+    "last": "2027-01-01"
    },
    "mimori": {
     "posts": 8,
@@ -291,10 +295,6 @@
    "osiris2026": {
     "posts": 7,
     "last": "2026-12-28"
-   },
-   "anubis": {
-    "posts": 7,
-    "last": "2026-12-24"
    },
    "endzone": {
     "posts": 7,
@@ -331,10 +331,6 @@
    "climax": {
     "posts": 5,
     "last": "2026-12-30"
-   },
-   "black x": {
-    "posts": 4,
-    "last": "2026-12-22"
    },
    "black nevas": {
     "posts": 4,
@@ -380,6 +376,10 @@
     "posts": 3,
     "last": "2026-12-29"
    },
+   "black x": {
+    "posts": 3,
+    "last": "2026-12-22"
+   },
    "exfs team": {
     "posts": 3,
     "last": "2026-12-26"
@@ -387,10 +387,6 @@
    "nullset": {
     "posts": 3,
     "last": "2026-12-31"
-   },
-   "byod": {
-    "posts": 2,
-    "last": "2026-12-03"
    },
    "black eris": {
     "posts": 2,
@@ -447,6 +443,10 @@
    "clop": {
     "posts": 1,
     "last": "2026-12-02"
+   },
+   "byod": {
+    "posts": 1,
+    "last": "2026-12-03"
    },
    "securotrop": {
     "posts": 1,
@@ -3367,28 +3367,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147684",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-145673",
    "v": "LiteLLM",
    "p": "LiteLLM",
    "n": "LiteLLM LiteLLM Improper Input Validation",
-   "a": "2026-12-09",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-145672",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM External Control of File Name or Path",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -3416,6 +3398,24 @@
    "v": "linuxfoundation",
    "p": "dragonfly",
    "n": "linuxfoundation dragonfly Use of Hard-coded Cryptographic Key",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-147684",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
+   "a": "2026-12-09",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-145672",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM External Control of File Name or Path",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
@@ -4132,19 +4132,19 @@
    "cisa": "2026-12-10"
   },
   {
-   "c": "CVE-2026-140348",
-   "v": "praison",
-   "p": "praisonai",
-   "n": "praison praisonai Missing Authentication for Critical Functionality",
+   "c": "CVE-2026-38360",
+   "v": "fohrloop",
+   "p": "dash-uploader",
+   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
    "a": "2026-12-03",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-38360",
-   "v": "fohrloop",
-   "p": "dash-uploader",
-   "n": "  Improper Limitation of a Pathname to a Restricted Directory",
+   "c": "CVE-2026-140348",
+   "v": "praison",
+   "p": "praisonai",
+   "n": "praison praisonai Missing Authentication for Critical Functionality",
    "a": "2026-12-03",
    "r": 1,
    "cisa": ""
