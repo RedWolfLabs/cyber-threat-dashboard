@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:53:38.673312+00:00",
+ "generatedAt": "2027-01-01T13:40:28.745821+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -20,7 +20,7 @@
  },
  "errors": {},
  "counts": {
-  "ransomware": 116,
+  "ransomware": 115,
   "vulncheck_kev": 474,
   "breaches": 20,
   "sec_incidents": 3
@@ -33,11 +33,11 @@
     "last": "2026-12-28"
    },
    "n0n": {
-    "posts": 284,
+    "posts": 262,
     "last": "2026-12-30"
    },
    "the gentlemen": {
-    "posts": 178,
+    "posts": 166,
     "last": "2026-12-28"
    },
    "2027 dataleaks": {
@@ -45,7 +45,7 @@
     "last": "2026-12-30"
    },
    "qilin": {
-    "posts": 106,
+    "posts": 102,
     "last": "2026-12-30"
    },
    "brain cipher": {
@@ -69,8 +69,8 @@
     "last": "2026-12-29"
    },
    "inc ransom": {
-    "posts": 31,
-    "last": "2026-12-28"
+    "posts": 32,
+    "last": "2027-01-01"
    },
    "everest": {
     "posts": 30,
@@ -80,13 +80,13 @@
     "posts": 29,
     "last": "2026-12-28"
    },
+   "wasp": {
+    "posts": 28,
+    "last": "2027-01-01"
+   },
    "redwire": {
     "posts": 27,
     "last": "2026-12-28"
-   },
-   "wasp": {
-    "posts": 27,
-    "last": "2027-01-01"
    },
    "memory hole": {
     "posts": 25,
@@ -160,6 +160,10 @@
     "posts": 13,
     "last": "2026-12-13"
    },
+   "eclipse": {
+    "posts": 13,
+    "last": "2027-01-01"
+   },
    "leakeddata": {
     "posts": 13,
     "last": "2026-12-24"
@@ -196,10 +200,6 @@
     "posts": 11,
     "last": "2026-12-22"
    },
-   "eclipse": {
-    "posts": 11,
-    "last": "2026-12-24"
-   },
    "interlock": {
     "posts": 11,
     "last": "2026-12-26"
@@ -207,10 +207,6 @@
    "dark project": {
     "posts": 11,
     "last": "2026-12-29"
-   },
-   "takahashi": {
-    "posts": 10,
-    "last": "2026-12-26"
    },
    "scarlettgroup": {
     "posts": 10,
@@ -240,6 +236,10 @@
     "posts": 9,
     "last": "2026-12-12"
    },
+   "osiris2026": {
+    "posts": 9,
+    "last": "2027-01-01"
+   },
    "wallstreet": {
     "posts": 9,
     "last": "2026-12-21"
@@ -254,6 +254,10 @@
    },
    "silentvault": {
     "posts": 9,
+    "last": "2026-12-26"
+   },
+   "takahashi": {
+    "posts": 8,
     "last": "2026-12-26"
    },
    "lamashtu": {
@@ -280,10 +284,6 @@
     "posts": 8,
     "last": "2026-12-27"
    },
-   "netrunner": {
-    "posts": 7,
-    "last": "2026-12-22"
-   },
    "payoutsking": {
     "posts": 7,
     "last": "2026-12-21"
@@ -291,10 +291,6 @@
    "the cabal": {
     "posts": 7,
     "last": "2026-12-25"
-   },
-   "osiris2026": {
-    "posts": 7,
-    "last": "2026-12-28"
    },
    "endzone": {
     "posts": 7,
@@ -319,6 +315,10 @@
    "azur group": {
     "posts": 6,
     "last": "2026-12-15"
+   },
+   "blackledger": {
+    "posts": 6,
+    "last": "2027-01-01"
    },
    "bravox": {
     "posts": 5,
@@ -388,10 +388,6 @@
     "posts": 3,
     "last": "2026-12-31"
    },
-   "black eris": {
-    "posts": 2,
-    "last": "2026-12-02"
-   },
    "handsome boy hacking club": {
     "posts": 2,
     "last": "2026-12-04"
@@ -405,6 +401,10 @@
     "last": "2026-12-31"
    },
    "run some wares": {
+    "posts": 2,
+    "last": "2026-12-22"
+   },
+   "netrunner": {
     "posts": 2,
     "last": "2026-12-22"
    },
@@ -435,10 +435,6 @@
    "cuckleaks": {
     "posts": 2,
     "last": "2026-12-30"
-   },
-   "blackledger": {
-    "posts": 2,
-    "last": "2026-12-31"
    },
    "clop": {
     "posts": 1,
@@ -748,10 +744,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-156569",
-   "v": "Webmin",
-   "p": "Webmin",
-   "n": "Webmin Webmin Improper Authentication",
+   "c": "CVE-2026-137121",
+   "v": "techlabpro1",
+   "p": "Testimonial – Testimonial Slider and Showcase Plugin",
+   "n": "radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-139821",
+   "v": "Public Knowledge Project",
+   "p": "Open Preprint Systems",
+   "n": "public_knowledge_project open_journal_systems Incorrect Privilege Assignment",
    "a": "2026-12-29",
    "r": 1,
    "cisa": ""
@@ -766,28 +771,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-137121",
-   "v": "techlabpro1",
-   "p": "Testimonial – Testimonial Slider and Showcase Plugin",
-   "n": "radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-12-29",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-160620",
    "v": "PaperCut",
    "p": "PaperCut NG/MF",
    "n": "PaperCut papercut_ng Improper Handling of Unicode Encoding",
-   "a": "2026-12-29",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-139821",
-   "v": "Public Knowledge Project",
-   "p": "Open Preprint Systems",
-   "n": "public_knowledge_project open_journal_systems Incorrect Privilege Assignment",
    "a": "2026-12-29",
    "r": 1,
    "cisa": ""
@@ -806,6 +793,15 @@
    "v": "motioneye_project",
    "p": "motioneye",
    "n": "motioneye_project motioneye Improper Input Validation",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-156569",
+   "v": "Webmin",
+   "p": "Webmin",
+   "n": "Webmin Webmin Improper Authentication",
    "a": "2026-12-29",
    "r": 1,
    "cisa": ""
@@ -982,19 +978,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147790",
-   "v": "wpdevteam",
-   "p": "Essential Addons for Elementor",
-   "n": "WPDeveloper essential_addons_for_elementor Improper Neutralization of Input During Web Page Generation",
+   "c": "CVE-2026-110355",
+   "v": "pirobase-imperia",
+   "p": "imperia CMS",
+   "n": "  Improper Neutralization of Special Elements Used in a Template Engine",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-110355",
-   "v": "pirobase-imperia",
-   "p": "imperia CMS",
-   "n": "  Improper Neutralization of Special Elements Used in a Template Engine",
+   "c": "CVE-2026-147790",
+   "v": "wpdevteam",
+   "p": "Essential Addons for Elementor",
+   "n": "WPDeveloper essential_addons_for_elementor Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -1013,6 +1009,15 @@
    "v": "MIKO",
    "p": "MikoPBX",
    "n": "  Improper Limitation of a Pathname to a Restricted Directory",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-129713",
+   "v": "Danfoss",
+   "p": "AK-SM8xxA",
+   "n": "  Stack-based Buffer Overflow",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -1049,15 +1054,6 @@
    "v": "pickplugins",
    "p": "Post Grid and Gutenberg Blocks – ComboBlocks",
    "n": "pickplugins comboblocks Improper Privilege Management",
-   "a": "2026-12-28",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-129713",
-   "v": "Danfoss",
-   "p": "AK-SM8xxA",
-   "n": "  Stack-based Buffer Overflow",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -1540,19 +1536,19 @@
    "cisa": "2026-12-28"
   },
   {
-   "c": "CVE-2026-150101",
+   "c": "CVE-2026-151466",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-151466",
+   "c": "CVE-2026-150101",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -1675,28 +1671,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-116549",
-   "v": "hwk-fr",
-   "p": "Advanced Custom Fields: Extended",
-   "n": "acfextended advanced_custom_fields_extended Improper Privilege Management",
-   "a": "2026-12-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-109878",
-   "v": "Elementor",
-   "p": "Website Builder",
-   "n": "Elementor Website Builder Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-12-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-132624",
-   "v": "gpriday",
-   "p": "SiteOrigin Widgets Bundle",
-   "n": "siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program",
+   "c": "CVE-2026-89301",
+   "v": "rtCamp",
+   "p": "rtMedia for WordPress, BuddyPress and bbPress",
+   "n": "rtCamp buddypress_media Missing Authorization",
    "a": "2026-12-21",
    "r": 1,
    "cisa": ""
@@ -1711,19 +1689,37 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-152598",
-   "v": "United themes",
-   "p": "Brooklyn",
-   "n": "unitedthemes brooklyn Improper Neutralization of Input During Web Page Generation",
+   "c": "CVE-2026-116549",
+   "v": "hwk-fr",
+   "p": "Advanced Custom Fields: Extended",
+   "n": "acfextended advanced_custom_fields_extended Improper Privilege Management",
    "a": "2026-12-21",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-89301",
-   "v": "rtCamp",
-   "p": "rtMedia for WordPress, BuddyPress and bbPress",
-   "n": "rtCamp buddypress_media Missing Authorization",
+   "c": "CVE-2026-132624",
+   "v": "gpriday",
+   "p": "SiteOrigin Widgets Bundle",
+   "n": "siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program",
+   "a": "2026-12-21",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-109878",
+   "v": "Elementor",
+   "p": "Website Builder",
+   "n": "Elementor Website Builder Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-12-21",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-152598",
+   "v": "United themes",
+   "p": "Brooklyn",
+   "n": "unitedthemes brooklyn Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-21",
    "r": 1,
    "cisa": ""
@@ -1945,19 +1941,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-23537",
-   "v": "Feast",
-   "p": "Feast Feature Server",
-   "n": "  Missing Authorization",
+   "c": "CVE-2026-112346",
+   "v": "OpenHands",
+   "p": "OpenHands Software Agent SDK",
+   "n": "  Binding to an Unrestricted IP Address",
    "a": "2026-12-20",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-112346",
-   "v": "OpenHands",
-   "p": "OpenHands Software Agent SDK",
-   "n": "  Binding to an Unrestricted IP Address",
+   "c": "CVE-2026-23537",
+   "v": "Feast",
+   "p": "Feast Feature Server",
+   "n": "  Missing Authorization",
    "a": "2026-12-20",
    "r": 1,
    "cisa": ""
@@ -3052,15 +3048,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2021-27905",
-   "v": "Apache",
-   "p": "Solr",
-   "n": "Apache Solr Server-Side Request Forgery",
-   "a": "2026-12-11",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-144346",
    "v": "Crocoblock",
    "p": "JetAppointment",
@@ -3074,6 +3061,15 @@
    "v": "LiteLLM",
    "p": "LiteLLM",
    "n": "LiteLLM LiteLLM Exposure of Data Element to Wrong Session",
+   "a": "2026-12-11",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2021-27905",
+   "v": "Apache",
+   "p": "Solr",
+   "n": "Apache Solr Server-Side Request Forgery",
    "a": "2026-12-11",
    "r": 1,
    "cisa": ""
@@ -3115,19 +3111,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147683",
-   "v": "LiteLLM",
-   "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Exposure of Sensitive Information to an Unauthorized Actor",
+   "c": "CVE-2026-140098",
+   "v": "vitejs",
+   "p": "Vite",
+   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
    "a": "2026-12-11",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-140098",
-   "v": "vitejs",
-   "p": "Vite",
-   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "c": "CVE-2026-147683",
+   "v": "LiteLLM",
+   "p": "LiteLLM",
+   "n": "LiteLLM LiteLLM Exposure of Sensitive Information to an Unauthorized Actor",
    "a": "2026-12-11",
    "r": 1,
    "cisa": ""
@@ -3898,10 +3894,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2005-1921",
-   "v": "PHP",
-   "p": "xml_rpc",
-   "n": "PHP xml_rpc Improper Control of Generation of Code",
+   "c": "CVE-2026-77610",
+   "v": "semantic-mediawiki",
+   "p": "semantic_mediawiki",
+   "n": "semantic-mediawiki semantic_mediawiki Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-05",
    "r": 1,
    "cisa": ""
@@ -3916,10 +3912,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-77610",
-   "v": "semantic-mediawiki",
-   "p": "semantic_mediawiki",
-   "n": "semantic-mediawiki semantic_mediawiki Improper Neutralization of Input During Web Page Generation",
+   "c": "CVE-2005-1921",
+   "v": "PHP",
+   "p": "xml_rpc",
+   "n": "PHP xml_rpc Improper Control of Generation of Code",
    "a": "2026-12-05",
    "r": 1,
    "cisa": ""
@@ -4420,10 +4416,10 @@
    "cisa": "2026-12-23"
   },
   {
-   "c": "CVE-2026-133637",
-   "v": "Apache",
-   "p": "Struts",
-   "n": "Apache Struts Improper Neutralization of Special Elements used in an Expression Language Statement",
+   "c": "CVE-2025-32395",
+   "v": "vitejs",
+   "p": "Vite",
+   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
    "a": "2026-12-01",
    "r": 1,
    "cisa": ""
@@ -4438,10 +4434,10 @@
    "cisa": "2026-12-11"
   },
   {
-   "c": "CVE-2025-32395",
-   "v": "vitejs",
-   "p": "Vite",
-   "n": "vitejs Vite Exposure of Sensitive Information to an Unauthorized Actor",
+   "c": "CVE-2026-133637",
+   "v": "Apache",
+   "p": "Struts",
+   "n": "Apache Struts Improper Neutralization of Special Elements used in an Expression Language Statement",
    "a": "2026-12-01",
    "r": 1,
    "cisa": ""
