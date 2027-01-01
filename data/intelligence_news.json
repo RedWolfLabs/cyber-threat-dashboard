@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T09:53:56.788485+00:00",
+  "generatedAt": "2027-01-01T12:57:01.488122+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -537,6 +537,30 @@
     },
     {
       "source": "The Hacker News",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "published": "Fri, 01 Jan 2027 17:00:00 +0530",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "published": "Fri, 01 Jan 2027 16:50:28 +0530",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "published": "Fri, 01 Jan 2027 16:02:44 +0530",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "published": "Fri, 01 Jan 2027 12:32:29 +0530",
@@ -803,30 +827,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
       "published": "Tue, 29 Dec 2026 08:47:05 +0530",
       "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "published": "Tue, 29 Dec 2026 08:31:25 +0530",
-      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "published": "Mon, 28 Dec 2026 22:30:39 +0530",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "published": "Mon, 28 Dec 2026 21:57:40 +0530",
-      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
       "cves": []
     },
     {
@@ -4226,6 +4226,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-111497"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: CRITICAL)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "published": "2026-12-23T00:00:00.000Z",
@@ -4237,12 +4247,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-      "published": "2026-12-23T00:00:00.000Z",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-111497"
+        "CVE-2026-0332"
       ]
     },
     {
@@ -4253,16 +4263,6 @@
       "summary": "",
       "cves": [
         "CVE-2026-0340"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "published": "2026-12-19T00:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0332"
       ]
     },
     {
@@ -4307,22 +4307,22 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0334"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0333"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0334"
       ]
     },
     {
@@ -5203,6 +5203,15 @@
       "url": "https://www.americanbanker.com/payments/news/cyberattacks-hit-payments-in-china-amazon-cozies-up-with-instinct",
       "published": "Thu, 31 Dec 2026 01:00:00 GMT",
       "summary": "Hackers hit settlement accounts at more than 50 third-party payment providers in China; Amazon has opened up its e-commerce platform to Instinct, a personal assistant, after previously blocking most AI agents from browsing its massive catalogue of products; and more in this week’s global payments roundup.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "Banking Dive",
+      "title": "MoneyGram fined $5M over cyberattack",
+      "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+      "published": "Wed, 23 Dec 2026 11:25:46 -0500",
+      "summary": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
       "cves": [],
       "sector": "finance"
     },
@@ -6548,7 +6557,7 @@
     "SecurityWeek ICS/OT": 10,
     "BankInfoSecurity": 20,
     "American Banker": 2,
-    "Banking Dive": 1,
+    "Banking Dive": 2,
     "MS-ISAC Advisories": 35,
     "K12 SIX": 20,
     "StateScoop": 4,
