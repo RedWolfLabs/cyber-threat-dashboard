@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:10:13.243355+00:00",
+  "generatedAt": "2027-01-01T03:58:30.670874+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -122,6 +122,86 @@
       "cves": [
         "CVE-2026-81735"
       ]
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "url": "https://isc.sans.edu/diary/rss/33664",
+      "published": "Thu, 31 Dec 2026 12:39:55 GMT",
+      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "url": "https://isc.sans.edu/diary/rss/33662",
+      "published": "Wed, 30 Dec 2026 15:45:03 GMT",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J&#x21;&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33660",
+      "published": "Tue, 29 Dec 2026 15:39:31 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
+      "url": "https://isc.sans.edu/diary/rss/33658",
+      "published": "Tue, 29 Dec 2026 11:22:43 GMT",
+      "summary": "&#x5b;This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+      "url": "https://isc.sans.edu/diary/rss/33656",
+      "published": "Sun, 27 Dec 2026 09:37:43 GMT",
+      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "published": "Fri, 25 Dec 2026 10:15:10 GMT",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33650",
+      "published": "Wed, 23 Dec 2026 08:24:03 GMT",
+      "summary": "Wireshark has a new feature: process metadata capture.&#xd;",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "url": "https://isc.sans.edu/diary/rss/33652",
+      "published": "Wed, 23 Dec 2026 02:00:02 GMT",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33648",
+      "published": "Tue, 22 Dec 2026 06:48:16 GMT",
+      "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses&#x5b;1&#x5d;. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) mo",
+      "cves": []
+    },
+    {
+      "source": "SANS Internet Storm Center",
+      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+      "url": "https://isc.sans.edu/diary/rss/33646",
+      "published": "Tue, 22 Dec 2026 02:00:02 GMT",
+      "summary": "",
+      "cves": []
     },
     {
       "source": "CISA Advisories",
@@ -457,6 +537,14 @@
     },
     {
       "source": "The Hacker News",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "published": "Fri, 01 Jan 2027 07:33:26 +0530",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "cves": []
+    },
+    {
+      "source": "The Hacker News",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "published": "Thu, 31 Dec 2026 20:47:26 +0530",
@@ -737,14 +825,6 @@
       "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
       "published": "Mon, 28 Dec 2026 21:17:05 +0530",
       "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "published": "Mon, 28 Dec 2026 11:16:55 +0530",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
       "cves": []
     },
     {
@@ -4511,12 +4591,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
       "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0340"
+        "CVE-2026-0339"
       ]
     },
     {
@@ -4531,12 +4611,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0339"
+        "CVE-2026-0340"
       ]
     },
     {
@@ -4551,16 +4631,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-      "published": "2026-12-14T04:45:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0342"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
       "published": "2026-12-14T04:45:00.000Z",
@@ -4571,12 +4641,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "published": "2026-12-14T04:45:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0334"
+        "CVE-2026-0342"
       ]
     },
     {
@@ -4591,6 +4661,14 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
       "published": "2026-12-09T22:20:00.000Z",
@@ -4601,11 +4679,13 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
-      "cves": []
+      "cves": [
+        "CVE-2026-0334"
+      ]
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4686,6 +4766,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0329"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
       "published": "2026-11-11T17:00:00.000Z",
@@ -4706,22 +4796,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+      "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
       "published": "2026-11-11T17:00:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0328"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0329"
+        "CVE-2026-0324"
       ]
     },
     {
@@ -6425,90 +6505,11 @@
       "summary": "President Trump signed the Taxpayer Assistance and Service Act into law Tuesday as part of the SECURE 2.0 Technical Corrections Act of 2026, with a wide-ranging set of provisions affecting tax preparer regulation, IRS administration, retirement planning and fraud deterrence.",
       "cves": [],
       "sector": "professional"
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
-      "url": "https://isc.sans.edu/diary/rss/33664",
-      "published": "Thu, 31 Dec 2026 12:39:55 GMT",
-      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "url": "https://isc.sans.edu/diary/rss/33662",
-      "published": "Wed, 30 Dec 2026 15:45:03 GMT",
-      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J&#x21;&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33660",
-      "published": "Tue, 29 Dec 2026 15:39:31 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-      "url": "https://isc.sans.edu/diary/rss/33658",
-      "published": "Tue, 29 Dec 2026 11:22:43 GMT",
-      "summary": "&#x5b;This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program&#x5d;&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-      "url": "https://isc.sans.edu/diary/rss/33656",
-      "published": "Sun, 27 Dec 2026 09:37:43 GMT",
-      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
-      "url": "https://isc.sans.edu/diary/rss/33654",
-      "published": "Fri, 25 Dec 2026 10:15:10 GMT",
-      "summary": "Wireshark has a new, nifty feature: distribution statistics.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33650",
-      "published": "Wed, 23 Dec 2026 08:24:03 GMT",
-      "summary": "Wireshark has a new feature: process metadata capture.&#xd;",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-      "url": "https://isc.sans.edu/diary/rss/33652",
-      "published": "Wed, 23 Dec 2026 02:00:02 GMT",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33648",
-      "published": "Tue, 22 Dec 2026 06:48:16 GMT",
-      "summary": "Being based in Belgium, I&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare&#x27s public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses&#x5b;1&#x5d;. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) mo",
-      "cves": []
-    },
-    {
-      "source": "SANS Internet Storm Center",
-      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-      "url": "https://isc.sans.edu/diary/rss/33646",
-      "published": "Tue, 22 Dec 2026 02:00:02 GMT",
-      "summary": "",
-      "cves": []
     }
   ],
   "sourceCounts": {
     "BleepingComputer": 15,
+    "SANS Internet Storm Center": 10,
     "CISA Advisories": 10,
     "CISA ICS Advisories": 20,
     "The Hacker News": 35,
@@ -6554,7 +6555,5 @@
     "Huntress": 35,
     "Accounting Today": 1
   },
-  "errors": {
-    "SANS Internet Storm Center": "syntax error: line 1, column 0"
-  }
+  "errors": {}
 }
