@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:15:34.575580+00:00",
+  "generatedAt": "2027-01-01T09:53:56.788485+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -4247,22 +4247,22 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
-      "published": "2026-12-19T00:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0332"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0340"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "published": "2026-12-19T00:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0332"
       ]
     },
     {
@@ -4287,6 +4287,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "published": "2026-12-14T04:45:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0342"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0343",
       "published": "2026-12-14T04:45:00.000Z",
@@ -4297,12 +4307,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-      "published": "2026-12-14T04:45:00.000Z",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0342"
+        "CVE-2026-0334"
       ]
     },
     {
@@ -4327,23 +4337,11 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
-      "cves": [
-        "CVE-2026-0334"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0336"
-      ]
+      "cves": []
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4357,11 +4355,13 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
-      "cves": []
+      "cves": [
+        "CVE-2026-0336"
+      ]
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4442,22 +4442,22 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0329"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
       "published": "2026-11-11T17:00:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0328"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0329"
       ]
     },
     {
