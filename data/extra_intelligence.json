@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T13:40:28.745821+00:00",
+ "generatedAt": "2027-01-01T19:26:33.283920+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 115,
-  "vulncheck_kev": 474,
+  "vulncheck_kev": 493,
   "breaches": 20,
   "sec_incidents": 3
  },
@@ -37,7 +37,7 @@
     "last": "2026-12-30"
    },
    "the gentlemen": {
-    "posts": 166,
+    "posts": 165,
     "last": "2026-12-28"
    },
    "2027 dataleaks": {
@@ -45,7 +45,7 @@
     "last": "2026-12-30"
    },
    "qilin": {
-    "posts": 102,
+    "posts": 97,
     "last": "2026-12-30"
    },
    "brain cipher": {
@@ -73,7 +73,7 @@
     "last": "2027-01-01"
    },
    "everest": {
-    "posts": 30,
+    "posts": 29,
     "last": "2026-12-31"
    },
    "play": {
@@ -81,12 +81,16 @@
     "last": "2026-12-28"
    },
    "wasp": {
-    "posts": 28,
+    "posts": 29,
     "last": "2027-01-01"
    },
    "redwire": {
     "posts": 27,
     "last": "2026-12-28"
+   },
+   "lockbit5": {
+    "posts": 26,
+    "last": "2027-01-01"
    },
    "memory hole": {
     "posts": 25,
@@ -95,10 +99,6 @@
    "emperador": {
     "posts": 23,
     "last": "2026-12-29"
-   },
-   "lockbit5": {
-    "posts": 22,
-    "last": "2026-12-30"
    },
    "vortex": {
     "posts": 19,
@@ -120,10 +120,6 @@
     "posts": 18,
     "last": "2026-12-29"
    },
-   "whitearmor": {
-    "posts": 17,
-    "last": "2026-12-31"
-   },
    "metaencryptor": {
     "posts": 17,
     "last": "2026-12-23"
@@ -132,13 +128,13 @@
     "posts": 17,
     "last": "2026-12-31"
    },
+   "whitearmor": {
+    "posts": 15,
+    "last": "2026-12-31"
+   },
    "orova": {
     "posts": 15,
     "last": "2026-12-13"
-   },
-   "akira": {
-    "posts": 14,
-    "last": "2026-12-14"
    },
    "vexy": {
     "posts": 14,
@@ -176,9 +172,13 @@
     "posts": 13,
     "last": "2026-12-25"
    },
-   "ransomhouse": {
+   "redpipe": {
+    "posts": 13,
+    "last": "2027-01-01"
+   },
+   "akira": {
     "posts": 12,
-    "last": "2026-12-23"
+    "last": "2026-12-14"
    },
    "obsoft": {
     "posts": 12,
@@ -196,10 +196,6 @@
     "posts": 12,
     "last": "2026-12-18"
    },
-   "aoqin leaks": {
-    "posts": 11,
-    "last": "2026-12-22"
-   },
    "interlock": {
     "posts": 11,
     "last": "2026-12-26"
@@ -215,6 +211,10 @@
    "h4x0r laab": {
     "posts": 10,
     "last": "2026-12-10"
+   },
+   "ransomhouse": {
+    "posts": 10,
+    "last": "2026-12-23"
    },
    "falcon": {
     "posts": 10,
@@ -255,6 +255,10 @@
    "silentvault": {
     "posts": 9,
     "last": "2026-12-26"
+   },
+   "aoqin leaks": {
+    "posts": 8,
+    "last": "2026-12-22"
    },
    "takahashi": {
     "posts": 8,
@@ -311,6 +315,10 @@
    "soul": {
     "posts": 6,
     "last": "2026-12-18"
+   },
+   "handsome boy hacking club": {
+    "posts": 6,
+    "last": "2027-01-01"
    },
    "azur group": {
     "posts": 6,
@@ -388,10 +396,6 @@
     "posts": 3,
     "last": "2026-12-31"
    },
-   "handsome boy hacking club": {
-    "posts": 2,
-    "last": "2026-12-04"
-   },
    "leaknet": {
     "posts": 2,
     "last": "2026-12-22"
@@ -435,10 +439,6 @@
    "cuckleaks": {
     "posts": 2,
     "last": "2026-12-30"
-   },
-   "clop": {
-    "posts": 1,
-    "last": "2026-12-02"
    },
    "byod": {
     "posts": 1,
@@ -492,6 +492,168 @@
  },
  "vulncheck_kev": [
   {
+   "c": "CVE-2026-136240",
+   "v": "addonsorg",
+   "p": "PDF Invoice for WooCommerce + Drag and Drop Template Builder",
+   "n": "add-ons.org pdf_invoice_builder_for_woocommerce Deserialization of Untrusted Data",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-148132",
+   "v": "JS Morisset",
+   "p": "WPSSO Core",
+   "n": "jsmorisset wpsso_core Improper Neutralization of Input During Web Page Generation",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-160019",
+   "v": "Bas Elbers",
+   "p": "Invoices for WooCommerce",
+   "n": "baselbers invoices_for_woocommerce Deserialization of Untrusted Data",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-45829",
+   "v": "trychroma",
+   "p": "chromadb",
+   "n": "trychroma chromadb Improper Control of Generation of Code",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-109220",
+   "v": "addonsorg",
+   "p": "PDF Invoice for WooCommerce + Drag and Drop Template Builder",
+   "n": "add-ons.org pdf_invoice_builder_for_woocommerce Deserialization of Untrusted Data",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-131701",
+   "v": "JoomUnited",
+   "p": "WP Media Folder",
+   "n": "JoomUnited wp_media_folder Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-147722",
+   "v": "tivnet",
+   "p": "WPGlobus",
+   "n": "tivnet wpglobus Improper Neutralization of Input During Web Page Generation",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-42697",
+   "v": "Inisev",
+   "p": "Social Share Icons & Social Share Buttons",
+   "n": "socialsharepro social_share_icons_social_share_buttons Improper Neutralization of Input During Web Page Generation",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-120201",
+   "v": "dromara",
+   "p": "jpom",
+   "n": "dromara jpom Improper Neutralization of Special Elements in Data Query Logic",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-2329",
+   "v": "Grandstream",
+   "p": "gxp1610_firmware",
+   "n": "Grandstream gxp1610_firmware Stack-based Buffer Overflow",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-61550",
+   "v": "Icinga",
+   "p": "Icinga 2",
+   "n": "icinga icinga Missing Authorization",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2023-2780",
+   "v": "lfprojects",
+   "p": "MLflow",
+   "n": "lfprojects MLflow Path Traversal: '\\..\\filename'",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-16532",
+   "v": "jackdewey",
+   "p": "Link Library",
+   "n": "ylefebvre link_library Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-15090",
+   "v": "jackdewey",
+   "p": "Link Library",
+   "n": "ylefebvre link_library Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-159730",
+   "v": "Ruben Garcia",
+   "p": "AutomatorWP",
+   "n": "automatorwp automatorwp Deserialization of Untrusted Data",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2024-11150",
+   "v": "vanquish",
+   "p": "user_extra_fields",
+   "n": "vanquish user_extra_fields Improper Limitation of a Pathname to a Restricted Directory",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-12741",
+   "v": "Epsiloncool",
+   "p": "WP Fast Total Search – The Power of Indexed Search",
+   "n": "Epsiloncool wp_fast_total_search Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-150417",
+   "v": "MinIO",
+   "p": "MinIO",
+   "n": "MinIO MinIO Insufficient Verification of Data Authenticity",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-149411",
    "v": "wwbn",
    "p": "avideo",
@@ -505,15 +667,6 @@
    "v": "wwbn",
    "p": "avideo",
    "n": "wwbn avideo Improper Authentication",
-   "a": "2026-12-31",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-150654",
-   "v": "wwbn",
-   "p": "avideo",
-   "n": "wwbn avideo Missing Authorization",
    "a": "2026-12-31",
    "r": 1,
    "cisa": ""
@@ -541,6 +694,15 @@
    "v": "FlowiseAI",
    "p": "Flowise",
    "n": "FlowiseAI Flowise Missing Authorization",
+   "a": "2026-12-31",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-150654",
+   "v": "wwbn",
+   "p": "avideo",
+   "n": "wwbn avideo Missing Authorization",
    "a": "2026-12-31",
    "r": 1,
    "cisa": ""
@@ -591,6 +753,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-126718",
+   "v": "essekia",
+   "p": "Tablesome",
+   "n": "pauple tablesome Improper Privilege Management",
+   "a": "2026-12-31",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-133401",
    "v": "bitpressadmin",
    "p": "Bit Integrations",
@@ -600,10 +771,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-126718",
-   "v": "essekia",
-   "p": "Tablesome",
-   "n": "pauple tablesome Improper Privilege Management",
+   "c": "CVE-2024-10801",
+   "v": "vanquish",
+   "p": "WordPress User Extra Fields",
+   "n": "vanquish user_extra_fields Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-31",
    "r": 1,
    "cisa": ""
@@ -618,10 +789,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2024-10801",
-   "v": "vanquish",
-   "p": "WordPress User Extra Fields",
-   "n": "vanquish user_extra_fields Unrestricted Upload of File with Dangerous Type",
+   "c": "CVE-2026-132519",
+   "v": "Apple",
+   "p": "safari",
+   "n": "Apple safari Out-of-bounds Write",
    "a": "2026-12-31",
    "r": 1,
    "cisa": ""
@@ -744,27 +915,18 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-137121",
-   "v": "techlabpro1",
-   "p": "Testimonial – Testimonial Slider and Showcase Plugin",
+   "c": "CVE-2026-144079",
+   "v": "Mamunur Rashid",
+   "p": "Testimonial Slider",
    "n": "radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-29",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-139821",
-   "v": "Public Knowledge Project",
-   "p": "Open Preprint Systems",
-   "n": "public_knowledge_project open_journal_systems Incorrect Privilege Assignment",
-   "a": "2026-12-29",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-144079",
-   "v": "Mamunur Rashid",
-   "p": "Testimonial Slider",
+   "c": "CVE-2026-137121",
+   "v": "techlabpro1",
+   "p": "Testimonial – Testimonial Slider and Showcase Plugin",
    "n": "radiustheme testimonial_slider_and_showcase Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-29",
    "r": 1,
@@ -775,6 +937,15 @@
    "v": "PaperCut",
    "p": "PaperCut NG/MF",
    "n": "PaperCut papercut_ng Improper Handling of Unicode Encoding",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-139821",
+   "v": "Public Knowledge Project",
+   "p": "Open Preprint Systems",
+   "n": "public_knowledge_project open_journal_systems Incorrect Privilege Assignment",
    "a": "2026-12-29",
    "r": 1,
    "cisa": ""
@@ -915,15 +1086,6 @@
    "cisa": "2026-12-29"
   },
   {
-   "c": "CVE-2026-134637",
-   "v": "Webmin",
-   "p": "Webmin",
-   "n": "Webmin Webmin Cleartext Transmission of Sensitive Information",
-   "a": "2026-12-29",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-68524",
    "v": "Apache",
    "p": "OFBiz",
@@ -960,6 +1122,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-134637",
+   "v": "Webmin",
+   "p": "Webmin",
+   "n": "Webmin Webmin Cleartext Transmission of Sensitive Information",
+   "a": "2026-12-29",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2004-2687",
    "v": "Apple",
    "p": "xcode",
@@ -978,19 +1149,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-110355",
-   "v": "pirobase-imperia",
-   "p": "imperia CMS",
-   "n": "  Improper Neutralization of Special Elements Used in a Template Engine",
+   "c": "CVE-2026-147790",
+   "v": "wpdevteam",
+   "p": "Essential Addons for Elementor",
+   "n": "WPDeveloper essential_addons_for_elementor Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147790",
-   "v": "wpdevteam",
-   "p": "Essential Addons for Elementor",
-   "n": "WPDeveloper essential_addons_for_elementor Improper Neutralization of Input During Web Page Generation",
+   "c": "CVE-2026-110355",
+   "v": "pirobase-imperia",
+   "p": "imperia CMS",
+   "n": "  Improper Neutralization of Special Elements Used in a Template Engine",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -1608,6 +1779,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2024-13691",
+   "v": "undsgn",
+   "p": "uncode",
+   "n": "undsgn uncode Improper Input Validation",
+   "a": "2026-12-22",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-150102",
    "v": "yii2-grid",
    "p": "yii2-grid",
@@ -1630,15 +1810,6 @@
    "v": "Uncode",
    "p": "Uncode",
    "n": "uncode uncode Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-12-22",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2024-13691",
-   "v": "undsgn",
-   "p": "uncode",
-   "n": "undsgn uncode Improper Input Validation",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -1671,37 +1842,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-89301",
-   "v": "rtCamp",
-   "p": "rtMedia for WordPress, BuddyPress and bbPress",
-   "n": "rtCamp buddypress_media Missing Authorization",
-   "a": "2026-12-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-92174",
-   "v": "gpriday",
-   "p": "SiteOrigin Widgets Bundle",
-   "n": "siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program",
-   "a": "2026-12-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-116549",
    "v": "hwk-fr",
    "p": "Advanced Custom Fields: Extended",
    "n": "acfextended advanced_custom_fields_extended Improper Privilege Management",
-   "a": "2026-12-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-132624",
-   "v": "gpriday",
-   "p": "SiteOrigin Widgets Bundle",
-   "n": "siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program",
    "a": "2026-12-21",
    "r": 1,
    "cisa": ""
@@ -1716,10 +1860,37 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-132624",
+   "v": "gpriday",
+   "p": "SiteOrigin Widgets Bundle",
+   "n": "siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program",
+   "a": "2026-12-21",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-92174",
+   "v": "gpriday",
+   "p": "SiteOrigin Widgets Bundle",
+   "n": "siteorigin siteorigin_widgets_bundle Improper Control of Filename for Include/Require Statement in PHP Program",
+   "a": "2026-12-21",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-152598",
    "v": "United themes",
    "p": "Brooklyn",
    "n": "unitedthemes brooklyn Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-12-21",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-89301",
+   "v": "rtCamp",
+   "p": "rtMedia for WordPress, BuddyPress and bbPress",
+   "n": "rtCamp buddypress_media Missing Authorization",
    "a": "2026-12-21",
    "r": 1,
    "cisa": ""
@@ -1851,24 +2022,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-152407",
-   "v": "8theme.com",
-   "p": "XStore",
-   "n": "8theme Xstore Improper Neutralization of Special Elements used in an SQL Command",
-   "a": "2026-12-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-146673",
-   "v": "algolplus",
-   "p": "Advanced Order Export For WooCommerce",
-   "n": "algolplus advanced_order_export_for_woocommerce Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-12-21",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-118130",
    "v": "Gravity Forms",
    "p": "Gravity Forms",
@@ -1882,6 +2035,24 @@
    "v": "LoftOcean",
    "p": "CozyStay",
    "n": "loftocean cozystay Improper Control of Filename for Include/Require Statement in PHP Program",
+   "a": "2026-12-21",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-152407",
+   "v": "8theme.com",
+   "p": "XStore",
+   "n": "8theme Xstore Improper Neutralization of Special Elements used in an SQL Command",
+   "a": "2026-12-21",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-146673",
+   "v": "algolplus",
+   "p": "Advanced Order Export For WooCommerce",
+   "n": "algolplus advanced_order_export_for_woocommerce Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-21",
    "r": 1,
    "cisa": ""
@@ -1941,19 +2112,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-112346",
-   "v": "OpenHands",
-   "p": "OpenHands Software Agent SDK",
-   "n": "  Binding to an Unrestricted IP Address",
+   "c": "CVE-2026-23537",
+   "v": "Feast",
+   "p": "Feast Feature Server",
+   "n": "  Missing Authorization",
    "a": "2026-12-20",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-23537",
-   "v": "Feast",
-   "p": "Feast Feature Server",
-   "n": "  Missing Authorization",
+   "c": "CVE-2026-112346",
+   "v": "OpenHands",
+   "p": "OpenHands Software Agent SDK",
+   "n": "  Binding to an Unrestricted IP Address",
    "a": "2026-12-20",
    "r": 1,
    "cisa": ""
@@ -2139,6 +2310,15 @@
    "cisa": ""
   },
   {
+   "c": "CVE-2026-76790",
+   "v": "Estatik",
+   "p": "Estatik Real Estate Plugin",
+   "n": "estatik estatik Improper Neutralization of Input During Web Page Generation",
+   "a": "2026-12-18",
+   "r": 1,
+   "cisa": ""
+  },
+  {
    "c": "CVE-2026-81775",
    "v": "Estatik",
    "p": "Estatik",
@@ -2152,15 +2332,6 @@
    "v": "7oroof",
    "p": "Medcity",
    "n": "7oroof medcity Unrestricted Upload of File with Dangerous Type",
-   "a": "2026-12-18",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-76790",
-   "v": "Estatik",
-   "p": "Estatik Real Estate Plugin",
-   "n": "estatik estatik Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-18",
    "r": 1,
    "cisa": ""
@@ -2364,15 +2535,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-124075",
-   "v": "coder426",
-   "p": "Country and State Selection Addon for Gravity Forms",
-   "n": "coder426 gforms_addon_for_country_and_state_selection Improper Neutralization of Input During Web Page Generation",
-   "a": "2026-12-17",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-66710",
    "v": "E2Pdf.com",
    "p": "e2pdf",
@@ -2382,19 +2544,10 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-73690",
-   "v": "ICT Innovations",
-   "p": "ICTBroadcast",
-   "n": "  Improper Control of Generation of Code",
-   "a": "2026-12-17",
-   "r": 1,
-   "cisa": ""
-  },
-  {
-   "c": "CVE-2026-73691",
-   "v": "ICT Innovations",
-   "p": "ICTBroadcast",
-   "n": "  Improper Neutralization of Special Elements used in an OS Command",
+   "c": "CVE-2026-124075",
+   "v": "coder426",
+   "p": "Country and State Selection Addon for Gravity Forms",
+   "n": "coder426 gforms_addon_for_country_and_state_selection Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-17",
    "r": 1,
    "cisa": ""
@@ -2413,6 +2566,24 @@
    "v": "dcnetworks",
    "p": "dcme-720_firmware",
    "n": "dcnetworks dcme-720_firmware Improper Neutralization of Special Elements used in a Command",
+   "a": "2026-12-17",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-73690",
+   "v": "ICT Innovations",
+   "p": "ICTBroadcast",
+   "n": "  Improper Control of Generation of Code",
+   "a": "2026-12-17",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-73691",
+   "v": "ICT Innovations",
+   "p": "ICTBroadcast",
+   "n": "  Improper Neutralization of Special Elements used in an OS Command",
    "a": "2026-12-17",
    "r": 1,
    "cisa": ""
@@ -2670,15 +2841,6 @@
    "cisa": "2026-12-16"
   },
   {
-   "c": "CVE-2020-17526",
-   "v": "Apache",
-   "p": "Airflow",
-   "n": "Apache Airflow Incorrect Session Validation Vulnerability",
-   "a": "2026-12-16",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-142383",
    "v": "Fortinet",
    "p": "FortiWeb",
@@ -2692,6 +2854,15 @@
    "v": "trendnet",
    "p": "tew-432brp",
    "n": "trendnet tew-432brp Improper Neutralization of Special Elements in Output Used by a Downstream Component",
+   "a": "2026-12-16",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2020-17526",
+   "v": "Apache",
+   "p": "Airflow",
+   "n": "Apache Airflow Incorrect Session Validation Vulnerability",
    "a": "2026-12-16",
    "r": 1,
    "cisa": ""
@@ -2859,15 +3030,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2022-23944",
-   "v": "Apache",
-   "p": "shenyu",
-   "n": "Apache shenyu Missing Authorization",
-   "a": "2026-12-15",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-128867",
    "v": "Langflow",
    "p": "Langflow",
@@ -2881,6 +3043,15 @@
    "v": "FlowiseAI",
    "p": "Flowise",
    "n": "FlowiseAI Flowise Improper Input Validation",
+   "a": "2026-12-15",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2022-23944",
+   "v": "Apache",
+   "p": "shenyu",
+   "n": "Apache shenyu Missing Authorization",
    "a": "2026-12-15",
    "r": 1,
    "cisa": ""
@@ -3894,19 +4065,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-77610",
-   "v": "semantic-mediawiki",
-   "p": "semantic_mediawiki",
-   "n": "semantic-mediawiki semantic_mediawiki Improper Neutralization of Input During Web Page Generation",
+   "c": "CVE-2026-116000",
+   "v": "zylon",
+   "p": "privategpt",
+   "n": "zylon privategpt Server-Side Request Forgery",
    "a": "2026-12-05",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-116000",
-   "v": "zylon",
-   "p": "privategpt",
-   "n": "zylon privategpt Server-Side Request Forgery",
+   "c": "CVE-2026-77610",
+   "v": "semantic-mediawiki",
+   "p": "semantic_mediawiki",
+   "n": "semantic-mediawiki semantic_mediawiki Improper Neutralization of Input During Web Page Generation",
    "a": "2026-12-05",
    "r": 1,
    "cisa": ""
@@ -4713,19 +4884,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2023-31719",
-   "v": "frangoteam",
-   "p": "fuxa",
-   "n": "frangoteam fuxa Improper Neutralization of Special Elements used in an SQL Command",
+   "c": "CVE-2025-60174",
+   "v": "crmperks",
+   "p": "wp_gravity_forms_constant_contact_plugin",
+   "n": "crmperks wp_gravity_forms_constant_contact_plugin Deserialization of Untrusted Data",
    "a": "2026-11-27",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2025-60174",
-   "v": "crmperks",
-   "p": "wp_gravity_forms_constant_contact_plugin",
-   "n": "crmperks wp_gravity_forms_constant_contact_plugin Deserialization of Untrusted Data",
+   "c": "CVE-2023-31719",
+   "v": "frangoteam",
+   "p": "fuxa",
+   "n": "frangoteam fuxa Improper Neutralization of Special Elements used in an SQL Command",
    "a": "2026-11-27",
    "r": 1,
    "cisa": ""
