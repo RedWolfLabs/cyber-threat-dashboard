@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:52:24.431986+00:00",
+  "generatedAt": "2027-01-01T21:41:11.366309+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -5196,24 +5196,6 @@
       "sector": "finance"
     },
     {
-      "source": "American Banker",
-      "title": "Cyberattacks hit payments in China; Amazon cozies up with Instinct",
-      "url": "https://www.americanbanker.com/payments/news/cyberattacks-hit-payments-in-china-amazon-cozies-up-with-instinct",
-      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
-      "summary": "Hackers hit settlement accounts at more than 50 third-party payment providers in China; Amazon has opened up its e-commerce platform to Instinct, a personal assistant, after previously blocking most AI agents from browsing its massive catalogue of products; and more in this week’s global payments roundup.",
-      "cves": [],
-      "sector": "finance"
-    },
-    {
-      "source": "Banking Dive",
-      "title": "MoneyGram fined $5M over cyberattack",
-      "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
-      "published": "Wed, 23 Dec 2026 11:25:46 -0500",
-      "summary": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
-      "cves": [],
-      "sector": "finance"
-    },
-    {
       "source": "Banking Dive",
       "title": "BofA sharpens scam-fighting strategy",
       "url": "https://www.bankingdive.com/news/bofa-sharpens-scam-fighting-strategy-fraud-prevention-ai/886491/",
@@ -6554,8 +6536,8 @@
     "Industrial Cyber": 9,
     "SecurityWeek ICS/OT": 10,
     "BankInfoSecurity": 20,
-    "American Banker": 2,
-    "Banking Dive": 2,
+    "American Banker": 1,
+    "Banking Dive": 1,
     "MS-ISAC Advisories": 35,
     "K12 SIX": 20,
     "StateScoop": 4,
