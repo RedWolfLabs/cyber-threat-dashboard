@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:58:30.345628+00:00",
+  "generatedAt": "2027-01-01T01:39:27.529388+00:00",
   "items": [
     {
       "source": "Microsoft Security Response Center",
@@ -788,6 +788,14 @@
     },
     {
       "source": "Microsoft Security Blog",
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "published": "Thu, 31 Dec 2026 20:00:00 +0000",
+      "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+      "cves": []
+    },
+    {
+      "source": "Microsoft Security Blog",
       "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
       "published": "Wed, 30 Dec 2026 21:00:00 +0000",
@@ -824,14 +832,6 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
       "published": "Thu, 17 Dec 2026 21:07:16 +0000",
       "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
-      "cves": []
-    },
-    {
-      "source": "Microsoft Security Blog",
-      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-      "published": "Tue, 15 Dec 2026 19:15:00 +0000",
-      "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
       "cves": []
     }
   ],
