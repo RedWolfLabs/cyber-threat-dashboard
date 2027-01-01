@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:52:47.321669+00:00",
+  "generatedAt": "2027-01-01T18:52:24.431986+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -5026,19 +5026,19 @@
     },
     {
       "source": "BankInfoSecurity",
-      "title": "Cryptohack Roundup: North Korea's Estimated $7B Annual Haul",
-      "url": "https://www.bankinfosecurity.com/cryptohack-roundup-north-koreas-estimated-7b-annual-haul-a-33855",
+      "title": "ISMG Security Report: Cybersecurity Trends to Watch in 2027",
+      "url": "https://www.bankinfosecurity.com/ismg-security-report-cybersecurity-trends-to-watch-in-2027-a-33856",
       "published": "",
-      "summary": "Also: Coinbase Hack Tied to Deposit Verification, Bittensor Upgrade Ends in Theft This week, North Korea's illicit 2026 cryptocurrency haul pegged at $6.95 billion, Coinbase reveals hack attack details, and three other platforms get hit. Lido takes precautions, wallets face threats, Save and Initia wind down, Aave tackles debt, China flags malware and India pursues fraud cases.",
+      "summary": "AI-Driven Attacks, Agentic SOCs and Post-Quantum Readiness Reshape Security AI-driven software development, autonomous cyberattacks and the rise of the agentic SOC are reshaping cybersecurity. As pressure mounts to adopt post-quantum cryptography and governments push for AI sovereignty, ISMG's Anna Delaney examines what security leaders should prioritize in 2027.",
       "cves": [],
       "sector": "finance"
     },
     {
       "source": "BankInfoSecurity",
-      "title": "Ship Production Vector Search in Minutes",
-      "url": "https://www.bankinfosecurity.com/ship-production-vector-search-in-minutes-a-33852",
+      "title": "Cryptohack Roundup: North Korea's Estimated $7B Annual Haul",
+      "url": "https://www.bankinfosecurity.com/cryptohack-roundup-north-koreas-estimated-7b-annual-haul-a-33855",
       "published": "",
-      "summary": "An Elasticsearch Vector Database Workshop What if building production-ready vector search didn't require managing multiple retrieval pipelines? Watch this session to explore how Elasticsearch Vector Database simplifies semantic and hybrid search, reduces infrastructure overhead and provides a scalable foundation for RAG and agentic AI applications.",
+      "summary": "Also: Coinbase Hack Tied to Deposit Verification, Bittensor Upgrade Ends in Theft This week, North Korea's illicit 2026 cryptocurrency haul pegged at $6.95 billion, Coinbase reveals hack attack details, and three other platforms get hit. Lido takes precautions, wallets face threats, Save and Initia wind down, Aave tackles debt, China flags malware and India pursues fraud cases.",
       "cves": [],
       "sector": "finance"
     },
@@ -5116,6 +5116,15 @@
     },
     {
       "source": "BankInfoSecurity",
+      "title": "Don't Engage: How to Kill the Cyber Extortion Business Model",
+      "url": "https://www.bankinfosecurity.com/interviews/dont-engage-how-to-kill-cyber-extortion-business-model-i-5560",
+      "published": "",
+      "summary": "Cyber extortion victims risk further blackmail should they trust hacker promises to delete stolen data or keep breaches secret. Paying a ransom offers no guarantee of either outcome, said Allison Nixon, chief research officer at threat intelligence firm Unit 221B.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "BankInfoSecurity",
       "title": "UK's Cyber Action Plan Targets Threats, Resilience, Growth",
       "url": "https://www.bankinfosecurity.com/interviews/uks-cyber-action-plan-targets-threats-resilience-growth-i-5559",
       "published": "",
@@ -5138,15 +5147,6 @@
       "url": "https://www.bankinfosecurity.com/interviews/how-renown-health-reshaping-its-digital-id-strategy-i-5553",
       "published": "",
       "summary": "Renown Health is reshaping digital ID management with a strategy that reduces friction for clinicians, strengthens security and prepares the organization for emerging AI-driven identity challenges, said Steven Ramirez, Renown Health's chief information security and technology officer.",
-      "cves": [],
-      "sector": "finance"
-    },
-    {
-      "source": "BankInfoSecurity",
-      "title": "How Cloud Security Risks Grow With Home-Based Care",
-      "url": "https://www.bankinfosecurity.com/interviews/how-cloud-security-risks-grow-home-based-care-i-5552",
-      "published": "",
-      "summary": "As hospital-at-home programs expand and AI adoption accelerates, healthcare organizations face mounting cloud security demands. Anahi Santiago, CISO of ChristianaCare, discusses vendor accountability, identity management, clinical AI risks and the need for stronger cybersecurity foundations.",
       "cves": [],
       "sector": "finance"
     },
@@ -5201,6 +5201,15 @@
       "url": "https://www.americanbanker.com/payments/news/cyberattacks-hit-payments-in-china-amazon-cozies-up-with-instinct",
       "published": "Thu, 31 Dec 2026 01:00:00 GMT",
       "summary": "Hackers hit settlement accounts at more than 50 third-party payment providers in China; Amazon has opened up its e-commerce platform to Instinct, a personal assistant, after previously blocking most AI agents from browsing its massive catalogue of products; and more in this week’s global payments roundup.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "Banking Dive",
+      "title": "MoneyGram fined $5M over cyberattack",
+      "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+      "published": "Wed, 23 Dec 2026 11:25:46 -0500",
+      "summary": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
       "cves": [],
       "sector": "finance"
     },
@@ -6546,7 +6555,7 @@
     "SecurityWeek ICS/OT": 10,
     "BankInfoSecurity": 20,
     "American Banker": 2,
-    "Banking Dive": 1,
+    "Banking Dive": 2,
     "MS-ISAC Advisories": 35,
     "K12 SIX": 20,
     "StateScoop": 4,
