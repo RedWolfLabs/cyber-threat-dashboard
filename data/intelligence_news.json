@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2027-01-02T12:51:49.975267+00:00",
+  "generatedAt": "2027-01-02T15:40:01.190538+00:00",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "published": "Sat, 02 Jan 2027 10:11:21 -0500",
+      "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what BleepingComputer believes are the most impactful cybersecurity stories. [...]",
+      "cves": []
+    },
     {
       "source": "BleepingComputer",
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -111,14 +119,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
       "published": "Wed, 30 Dec 2026 03:14:11 -0500",
       "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-      "cves": []
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "published": "Tue, 29 Dec 2026 15:36:45 -0500",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
       "cves": []
     },
     {
@@ -562,10 +562,8 @@
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
       "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
       "published": "Sat, 02 Jan 2027 07:22:58 +0530",
-      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
-      "cves": [
-        "CVE-2026-132519"
-      ]
+      "summary": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code ree separate iOS 27 clustehas been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit",
+      "cves": []
     },
     {
       "source": "The Hacker News",
@@ -2480,86 +2478,6 @@
       "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/",
       "published": "Wed, 02 Dec 2026 23:00:38 +0000",
       "summary": "Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential. The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42 .",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "What happens after infection? A look at common C2 communication methods",
-      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
-      "published": "Mon, 28 Dec 2026 11:00:16 +0000",
-      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
-      "published": "Thu, 24 Dec 2026 08:00:08 +0000",
-      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
-      "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
-      "published": "Wed, 23 Dec 2026 10:00:34 +0000",
-      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "How I taught a fly to detect vishing emails",
-      "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
-      "published": "Tue, 22 Dec 2026 08:00:17 +0000",
-      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
-      "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
-      "published": "Mon, 21 Dec 2026 10:00:34 +0000",
-      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "A new Rekoobe variant seen in the wild",
-      "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
-      "published": "Fri, 18 Dec 2026 08:00:20 +0000",
-      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Threat landscape for industrial automation systems. Q3 2026",
-      "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
-      "published": "Thu, 17 Dec 2026 14:28:47 +0000",
-      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "published": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-      "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
-      "published": "Tue, 15 Dec 2026 08:48:06 +0000",
-      "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
-      "cves": []
-    },
-    {
-      "source": "Securelist",
-      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
-      "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
-      "published": "Mon, 14 Dec 2026 10:00:49 +0000",
-      "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
       "cves": []
     },
     {
@@ -5198,11 +5116,11 @@
       "sector": "finance"
     },
     {
-      "source": "Banking Dive",
-      "title": "MoneyGram fined $5M over cyberattack",
-      "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
-      "published": "Wed, 23 Dec 2026 11:25:46 -0500",
-      "summary": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
+      "source": "American Banker",
+      "title": "Cyberattacks hit payments in China; Amazon cozies up with Instinct",
+      "url": "https://www.americanbanker.com/payments/news/cyberattacks-hit-payments-in-china-amazon-cozies-up-with-instinct",
+      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
+      "summary": "Hackers hit settlement accounts at more than 50 third-party payment providers in China; Amazon has opened up its e-commerce platform to Instinct, a personal assistant, after previously blocking most AI agents from browsing its massive catalogue of products; and more in this week’s global payments roundup.",
       "cves": [],
       "sector": "finance"
     },
@@ -6163,6 +6081,86 @@
       "sector": "professional"
     },
     {
+      "source": "Securelist",
+      "title": "What happens after infection? A look at common C2 communication methods",
+      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/",
+      "published": "Mon, 28 Dec 2026 11:00:16 +0000",
+      "summary": "Kaspersky experts looked at how malware talks to C2 servers, from common methods to rare ones: proxies, beaconing, LOLC2, and dead drop resolvers. We explain how these methods are used in real attacks and how to detect them with KATA.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+      "url": "https://securelist.com/operation-system-vulnerability-management/122477/",
+      "published": "Thu, 24 Dec 2026 08:00:08 +0000",
+      "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+      "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/",
+      "published": "Wed, 23 Dec 2026 10:00:34 +0000",
+      "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "How I taught a fly to detect vishing emails",
+      "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/",
+      "published": "Tue, 22 Dec 2026 08:00:17 +0000",
+      "summary": "A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+      "url": "https://securelist.com/structured-approach-to-siem-operations/122372/",
+      "published": "Mon, 21 Dec 2026 10:00:34 +0000",
+      "summary": "Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "A new Rekoobe variant seen in the wild",
+      "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+      "published": "Fri, 18 Dec 2026 08:00:20 +0000",
+      "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Threat landscape for industrial automation systems. Q3 2026",
+      "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+      "published": "Thu, 17 Dec 2026 14:28:47 +0000",
+      "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+      "url": "https://securelist.com/python-pickle-exploitation/122317/",
+      "published": "Wed, 16 Dec 2026 08:00:30 +0000",
+      "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "published": "Tue, 15 Dec 2026 08:48:06 +0000",
+      "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+      "cves": []
+    },
+    {
+      "source": "Securelist",
+      "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+      "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+      "published": "Mon, 14 Dec 2026 10:00:49 +0000",
+      "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
+      "cves": []
+    },
+    {
       "source": "Zero Day Initiative",
       "title": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
       "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
@@ -6526,7 +6524,6 @@
     "The DFIR Report": 10,
     "Cisco Talos": 15,
     "Palo Alto Unit 42": 15,
-    "Securelist": 10,
     "ESET WeLiveSecurity": 35,
     "Cofense": 12,
     "FBI IC3": 5,
@@ -6547,8 +6544,8 @@
     "Industrial Cyber": 9,
     "SecurityWeek ICS/OT": 10,
     "BankInfoSecurity": 20,
-    "American Banker": 1,
-    "Banking Dive": 2,
+    "American Banker": 2,
+    "Banking Dive": 1,
     "MS-ISAC Advisories": 35,
     "K12 SIX": 20,
     "StateScoop": 4,
@@ -6557,6 +6554,7 @@
     "Accounting Today": 1
   },
   "errors": {
-    "Zero Day Initiative": "No RSS/Atom entries"
+    "Zero Day Initiative": "No RSS/Atom entries",
+    "Securelist": "<urlopen error timed out>"
   }
 }
