@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:30:00.650969+00:00",
+  "generatedAt": "2027-01-02T04:13:51.209582+00:00",
   "initialized": true,
   "baselineOnly": false,
   "thresholds": {
@@ -9,9 +9,9 @@
   "sourceCounts": {
     "kev": 1883,
     "nvd": 3237,
-    "epss": 4970
+    "epss": 4944
   },
-  "newAlerts": 2,
+  "newAlerts": 0,
   "history": [
     {
       "key": "CVSS_CRITICAL:CVE-2026-156503",
