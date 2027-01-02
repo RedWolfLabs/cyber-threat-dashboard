@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:41:11.366309+00:00",
+  "generatedAt": "2027-01-02T01:00:09.023773+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -4224,16 +4224,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-      "published": "2026-12-23T00:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-111497"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: CRITICAL)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "published": "2026-12-23T00:00:00.000Z",
@@ -4245,12 +4235,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-      "published": "2026-12-19T00:20:00.000Z",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "published": "2026-12-23T00:00:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0340"
+        "CVE-2026-111497"
       ]
     },
     {
@@ -4261,6 +4251,16 @@
       "summary": "",
       "cves": [
         "CVE-2026-0332"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "published": "2026-12-19T00:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0340"
       ]
     },
     {
@@ -4305,16 +4305,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0334"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
       "published": "2026-12-09T22:20:00.000Z",
@@ -4325,20 +4315,22 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": []
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0335"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0334"
       ]
     },
     {
@@ -4360,6 +4352,14 @@
       "cves": [
         "CVE-2026-0341"
       ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": []
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4420,26 +4420,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0328"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0329"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
       "published": "2026-11-11T17:00:00.000Z",
@@ -4456,6 +4436,26 @@
       "summary": "",
       "cves": [
         "CVE-2026-0325"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0329"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0328"
       ]
     },
     {
@@ -5192,6 +5192,15 @@
       "url": "https://www.americanbanker.com/news/gateway-names-wells-fargo-veteran-as-chief-banking-officer",
       "published": "Thu, 31 Dec 2026 20:00:00 GMT",
       "summary": "Gateway First Bank named Brice King as chief banking officer, Maybank in Singapore suffered a cybersecurity incident in the latest wave of cyberattacks targeting Asian lenders, Sumitomo Mitsui Financial Group announced plans to acquire a controlling stake in Yes Bank, and more in this week's banking news roundup.",
+      "cves": [],
+      "sector": "finance"
+    },
+    {
+      "source": "Banking Dive",
+      "title": "MoneyGram fined $5M over cyberattack",
+      "url": "https://www.bankingdive.com/news/moneygram-5-million-penalty-nydfs-cyberattack/886754/",
+      "published": "Wed, 23 Dec 2026 11:25:46 -0500",
+      "summary": "The money transfer company is expected to pay a $5 million penalty to New York authorities related to a cyberattack that exposed nonpublic information.",
       "cves": [],
       "sector": "finance"
     },
@@ -6537,7 +6546,7 @@
     "SecurityWeek ICS/OT": 10,
     "BankInfoSecurity": 20,
     "American Banker": 1,
-    "Banking Dive": 1,
+    "Banking Dive": 2,
     "MS-ISAC Advisories": 35,
     "K12 SIX": 20,
     "StateScoop": 4,
