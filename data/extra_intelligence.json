@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:41:17.855167+00:00",
+ "generatedAt": "2027-01-02T07:36:39.997698+00:00",
  "sources": {
   "ransomware": {
    "name": "RansomLook",
@@ -21,7 +21,7 @@
  "errors": {},
  "counts": {
   "ransomware": 115,
-  "vulncheck_kev": 479,
+  "vulncheck_kev": 480,
   "breaches": 20,
   "sec_incidents": 3
  },
@@ -37,8 +37,8 @@
     "last": "2026-12-30"
    },
    "the gentlemen": {
-    "posts": 165,
-    "last": "2026-12-28"
+    "posts": 166,
+    "last": "2027-01-02"
    },
    "2027 dataleaks": {
     "posts": 148,
@@ -69,7 +69,7 @@
     "last": "2026-12-29"
    },
    "inc ransom": {
-    "posts": 32,
+    "posts": 31,
     "last": "2027-01-01"
    },
    "everest": {
@@ -97,7 +97,7 @@
     "last": "2026-12-25"
    },
    "emperador": {
-    "posts": 23,
+    "posts": 22,
     "last": "2026-12-29"
    },
    "vortex": {
@@ -120,6 +120,10 @@
     "posts": 18,
     "last": "2026-12-29"
    },
+   "whitearmor": {
+    "posts": 17,
+    "last": "2027-01-02"
+   },
    "payload": {
     "posts": 17,
     "last": "2027-01-01"
@@ -131,10 +135,6 @@
    "bluewhale": {
     "posts": 17,
     "last": "2026-12-31"
-   },
-   "whitearmor": {
-    "posts": 16,
-    "last": "2027-01-02"
    },
    "orova": {
     "posts": 15,
@@ -252,10 +252,6 @@
     "posts": 9,
     "last": "2026-12-26"
    },
-   "aoqin leaks": {
-    "posts": 8,
-    "last": "2026-12-22"
-   },
    "takahashi": {
     "posts": 8,
     "last": "2026-12-26"
@@ -291,6 +287,10 @@
    "the cabal": {
     "posts": 7,
     "last": "2026-12-25"
+   },
+   "aoqin leaks": {
+    "posts": 7,
+    "last": "2026-12-22"
    },
    "endzone": {
     "posts": 7,
@@ -396,6 +396,10 @@
     "posts": 3,
     "last": "2026-12-26"
    },
+   "cuckleaks": {
+    "posts": 3,
+    "last": "2027-01-02"
+   },
    "nullset": {
     "posts": 3,
     "last": "2026-12-31"
@@ -435,10 +439,6 @@
    "atlas": {
     "posts": 2,
     "last": "2026-12-28"
-   },
-   "cuckleaks": {
-    "posts": 2,
-    "last": "2026-12-30"
    },
    "byod": {
     "posts": 1,
@@ -658,6 +658,15 @@
    "v": "Apache",
    "p": "ActiveMQ",
    "n": "Apache ActiveMQ Use of Externally-Controlled Input to Select Classes or Code",
+   "a": "2027-01-01",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-126260",
+   "v": "Fortinet",
+   "p": "FortiAnalyzer",
+   "n": "Fortinet fortimanager Server-Side Request Forgery",
    "a": "2027-01-01",
    "r": 1,
    "cisa": ""
@@ -1194,15 +1203,6 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-129713",
-   "v": "Danfoss",
-   "p": "AK-SM8xxA",
-   "n": "  Stack-based Buffer Overflow",
-   "a": "2026-12-28",
-   "r": 1,
-   "cisa": ""
-  },
-  {
    "c": "CVE-2026-6072",
    "v": "oliverpos",
    "p": "Oliver POS – A WooCommerce Point of Sale (POS)",
@@ -1234,6 +1234,15 @@
    "v": "pickplugins",
    "p": "Post Grid and Gutenberg Blocks – ComboBlocks",
    "n": "pickplugins comboblocks Improper Privilege Management",
+   "a": "2026-12-28",
+   "r": 1,
+   "cisa": ""
+  },
+  {
+   "c": "CVE-2026-129713",
+   "v": "Danfoss",
+   "p": "AK-SM8xxA",
+   "n": "  Stack-based Buffer Overflow",
    "a": "2026-12-28",
    "r": 1,
    "cisa": ""
@@ -1635,19 +1644,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-17633",
-   "v": "Langflow",
-   "p": "Langflow",
-   "n": "Langflow Langflow Improper Control of Generation of Code",
+   "c": "CVE-2026-22755",
+   "v": "Vivotek",
+   "p": "FD8365, FD8365v2, FD9165, FD9171, FD9187, FD9189, FD9365, FD9371, FD9381, FD9387, FD9389, FD9391, FE9180, FE9181, FE9191, FE9381, FE9382, FE9391, FE9582, IB9365, IB93587LPR, IB9371, IB9381, IB9387, IB9389, IB939, IP9165, IP9171, IP9172, IP9181, IP9191, IT9389, MA9321, MA9322, MS9321, MS9390, TB9330",
+   "n": "  Improper Neutralization of Special Elements used in a Command",
    "a": "2026-12-23",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-22755",
-   "v": "Vivotek",
-   "p": "FD8365, FD8365v2, FD9165, FD9171, FD9187, FD9189, FD9365, FD9371, FD9381, FD9387, FD9389, FD9391, FE9180, FE9181, FE9191, FE9381, FE9382, FE9391, FE9582, IB9365, IB93587LPR, IB9371, IB9381, IB9387, IB9389, IB939, IP9165, IP9171, IP9172, IP9181, IP9191, IT9389, MA9321, MA9322, MS9321, MS9390, TB9330",
-   "n": "  Improper Neutralization of Special Elements used in a Command",
+   "c": "CVE-2026-17633",
+   "v": "Langflow",
+   "p": "Langflow",
+   "n": "Langflow Langflow Improper Control of Generation of Code",
    "a": "2026-12-23",
    "r": 1,
    "cisa": ""
@@ -1716,19 +1725,19 @@
    "cisa": "2026-12-28"
   },
   {
-   "c": "CVE-2026-151466",
+   "c": "CVE-2026-150101",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
+   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-150101",
+   "c": "CVE-2026-151466",
    "v": "yii2-grid",
    "p": "yii2-grid",
-   "n": "yii2-grid yii2-grid Generation of Error Message Containing Sensitive Information",
+   "n": "yii2-grid yii2-grid Unrestricted Upload of File with Dangerous Type",
    "a": "2026-12-22",
    "r": 1,
    "cisa": ""
@@ -3579,19 +3588,19 @@
    "cisa": ""
   },
   {
-   "c": "CVE-2026-145672",
+   "c": "CVE-2026-147684",
    "v": "LiteLLM",
    "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM External Control of File Name or Path",
+   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
   },
   {
-   "c": "CVE-2026-147684",
+   "c": "CVE-2026-145672",
    "v": "LiteLLM",
    "p": "LiteLLM",
-   "n": "LiteLLM LiteLLM Insertion of Sensitive Information into Log File",
+   "n": "LiteLLM LiteLLM External Control of File Name or Path",
    "a": "2026-12-09",
    "r": 1,
    "cisa": ""
