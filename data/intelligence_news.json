@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T01:00:09.023773+00:00",
+  "generatedAt": "2027-01-02T03:51:26.235066+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -535,6 +535,16 @@
     },
     {
       "source": "The Hacker News",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "published": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "cves": [
+        "CVE-2026-132519"
+      ]
+    },
+    {
+      "source": "The Hacker News",
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "published": "Fri, 01 Jan 2027 17:00:00 +0530",
@@ -817,14 +827,6 @@
       "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
       "published": "Tue, 29 Dec 2026 08:48:00 +0530",
       "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
-      "cves": []
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "published": "Tue, 29 Dec 2026 08:47:05 +0530",
-      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
       "cves": []
     },
     {
@@ -4224,6 +4226,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-111497"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: CRITICAL)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "published": "2026-12-23T00:00:00.000Z",
@@ -4235,12 +4247,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-      "published": "2026-12-23T00:00:00.000Z",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-111497"
+        "CVE-2026-0340"
       ]
     },
     {
@@ -4251,16 +4263,6 @@
       "summary": "",
       "cves": [
         "CVE-2026-0332"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
-      "published": "2026-12-19T00:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0340"
       ]
     },
     {
@@ -4305,6 +4307,16 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0334"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
       "published": "2026-12-09T22:20:00.000Z",
@@ -4315,22 +4327,20 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": []
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0335",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
       "cves": [
         "CVE-2026-0335"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0334"
       ]
     },
     {
@@ -4352,14 +4362,6 @@
       "cves": [
         "CVE-2026-0341"
       ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": []
     },
     {
       "source": "Palo Alto Networks Security Advisories",
@@ -4420,6 +4422,26 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0328"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0329"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0330",
       "published": "2026-11-11T17:00:00.000Z",
@@ -4436,26 +4458,6 @@
       "summary": "",
       "cves": [
         "CVE-2026-0325"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0329"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0328"
       ]
     },
     {
