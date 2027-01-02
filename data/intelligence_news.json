@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:51:26.235066+00:00",
+  "generatedAt": "2027-01-02T06:57:52.194153+00:00",
   "items": [
     {
       "source": "BleepingComputer",
@@ -4226,16 +4226,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
-      "published": "2026-12-23T00:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-111497"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products  (Severity: CRITICAL)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "published": "2026-12-23T00:00:00.000Z",
@@ -4247,12 +4237,22 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "published": "2026-12-23T00:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-111497"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
       "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0340"
+        "CVE-2026-0339"
       ]
     },
     {
@@ -4267,12 +4267,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0340",
       "published": "2026-12-19T00:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0339"
+        "CVE-2026-0340"
       ]
     },
     {
@@ -4307,16 +4307,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "published": "2026-12-09T22:20:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0334"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0333",
       "published": "2026-12-09T22:20:00.000Z",
@@ -4345,12 +4335,12 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0334",
       "published": "2026-12-09T22:20:00.000Z",
       "summary": "",
       "cves": [
-        "CVE-2026-0336"
+        "CVE-2026-0334"
       ]
     },
     {
@@ -4361,6 +4351,16 @@
       "summary": "",
       "cves": [
         "CVE-2026-0341"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0336",
+      "published": "2026-12-09T22:20:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0336"
       ]
     },
     {
@@ -4422,16 +4422,6 @@
     },
     {
       "source": "Palo Alto Networks Security Advisories",
-      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
-      "url": "https://security.paloaltonetworks.com/CVE-2026-0328",
-      "published": "2026-11-11T17:00:00.000Z",
-      "summary": "",
-      "cves": [
-        "CVE-2026-0328"
-      ]
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
       "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
       "url": "https://security.paloaltonetworks.com/CVE-2026-0329",
       "published": "2026-11-11T17:00:00.000Z",
@@ -4458,6 +4448,16 @@
       "summary": "",
       "cves": [
         "CVE-2026-0325"
+      ]
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
+      "url": "https://security.paloaltonetworks.com/CVE-2026-0324",
+      "published": "2026-11-11T17:00:00.000Z",
+      "summary": "",
+      "cves": [
+        "CVE-2026-0324"
       ]
     },
     {
